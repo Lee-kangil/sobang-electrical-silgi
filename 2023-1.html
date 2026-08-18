@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2023년 1회 풀이 — 소방설비기사 전기 실기</title>
+  <link rel="stylesheet" href="common.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <span class="badge">W1</span>
+      <span class="badge">18문항</span>
+      <h1>2023년 1회 풀이</h1>
+      <p>로컬 PDF <code>2023 소방설비기사(전기) 1회 실기.pdf</code>를 옆에 둔다. 아래는 풀이만.</p>
+    </div>
+  </header>
+  <nav class="toc">
+    <div class="wrap">
+      <a href="index.html">목차</a>
+      <a href="index.html#cheatsheet">치트시트</a>
+      <a class="here" href="2023-1.html">2023-1</a>
+      <a href="2023-2.html">2023-2</a>
+    </div>
+  </nav>
+  <main>
+    <article class="q" id="q1">
+      <h3>1번 · 계산 · 축전지</h3>
+      <p class="q-meta">배점 7</p>
+      <ol class="steps">
+        <li>보수율 L은 용량 저하를 보는 여유 계수다. 보통 <strong>0.8</strong>.</li>
+        <li>공칭전압은 연축전지 <strong>2.0 V/cell</strong>, 알칼리 <strong>1.2 V/cell</strong>.</li>
+        <li>구간별로 표의 K를 집어 C = (1/L) Σ(K I) 한다. 알칼리라도 이 식의 L은 0.8이다.</li>
+        <li>30분·20 A → K=0.85 / 5분·45 A → K=0.45 / 0.1분·70 A → K=0.24</li>
+      </ol>
+      <div class="formula">C = 1/0.8 × (0.85×20 + 0.45×45 + 0.24×70) = 1.25 × 54.05 ≒ 67.56 Ah</div>
+      <div class="answer"><strong>답</strong> (1) 용량 저하 여유 계수, 0.8 &nbsp; (2) 2.0 V / 1.2 V &nbsp; (3) 67.56 Ah</div>
+      <div class="memo"><strong>외울 것</strong> C = (1/0.8) ΣKI. 연축 2.0·10시간율, 알칼리 1.2·5시간율. K는 온도와 종지전압 표에서 고른다.</div>
+    </article>
+
+    <article class="q" id="q2">
+      <h3>2번 · 단답 · 가스누설경보기</h3>
+      <p class="q-meta">배점 4</p>
+      <ol class="steps">
+        <li>누설·경계구역 위치 표시등은 <strong>황색</strong>.</li>
+        <li>구조는 <strong>단독형 / 분리형</strong>.</li>
+        <li>누설을 감지해 신호를 보내는 부분(또는 경보까지 같이 하는 부분)은 <strong>탐지부</strong>.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> 황색 · 단독형·분리형 · 탐지부</div>
+      <div class="memo"><strong>외울 것</strong> 가스누설 표시등 색은 황색. 화재 발신기 표시등은 적색과 섞지 말 것.</div>
+    </article>
+
+    <article class="q" id="q3">
+      <h3>3번 · 설치기준 · 시각경보</h3>
+      <p class="q-meta">배점 3</p>
+      <ol class="steps">
+        <li>청각장애인 등이 있는 특정소방대상물에 둔다. 기준에 열거된 용도에서 아무거나 3개.</li>
+        <li>자주 쓰는 예: 의료시설, 노유자시설, 숙박시설. 판매·위락·지하상가도 된다.</li>
+      </ol>
+      <div class="answer"><strong>답 예</strong> 의료시설 / 노유자시설 / 숙박시설</div>
+      <div class="memo"><strong>외울 것</strong> 설치 높이 바닥 2.0~2.5 m. 광원은 전용 축전지(수신기가 주면 예외).</div>
+    </article>
+
+    <article class="q" id="q4">
+      <h3>4번 · 설치기준 · 피난구유도등</h3>
+      <p class="q-meta">배점 5</p>
+      <ol class="steps">
+        <li>위치 3곳: 옥내에서 지상으로 나가는 출입구(부속실 포함), 직통계단·그 계단실·부속실 출입구, 안전구획 거실로 가는 출입구. (출입구에 이르는 복도·통로 출입구도 인정)</li>
+        <li>바닥에서 <strong>1.5 m 이상</strong>.</li>
+        <li>바탕 <strong>녹색</strong>, 문자 <strong>백색</strong>.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> 지상 출입구 · 직통계단 출입구 · 안전구획 거실 출입구 / 1.5 m 이상 / 녹색 바탕·백색 문자</div>
+      <div class="memo"><strong>외울 것</strong> 피난구는 위(1.5 m↑), 통로는 아래(1 m↓). 색은 녹+백.</div>
+    </article>
+
+    <article class="q" id="q5">
+      <h3>5번 · 설치기준 · 복도 통로유도등</h3>
+      <p class="q-meta">배점 8</p>
+      <ol class="steps">
+        <li>복도에 둔다.</li>
+        <li>구부러진 모퉁이와 보행거리 <strong>20 m</strong>마다.</li>
+        <li>바닥에서 <strong>1 m 이하</strong>.</li>
+        <li>바닥에 붙이면 하중에 안 깨지는 강도로.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> 복도 / 모퉁이·20 m마다 / 1 m 이하 / 바닥형은 하중 강도</div>
+      <div class="memo"><strong>외울 것</strong> 20 m · 1 m 이하 · 바닥 조도 1 lx. 비상전원은 일반 20분, 11층 이상은 60분.</div>
+    </article>
+
+    <article class="q" id="q6">
+      <h3>6번 · 빈칸 · 비상콘센트 배선</h3>
+      <p class="q-meta">배점 4</p>
+      <ol class="steps">
+        <li>한 전용회로 콘센트는 <strong>10개</strong> 이하.</li>
+        <li>전선 용량은 각 콘센트 공급용량의 합. 다만 3개 이상이면 <strong>3개</strong>분만 합해도 된다.</li>
+        <li>전원회로는 <strong>내화배선</strong>. 그 밖은 내화 또는 <strong>내열배선</strong>.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> 10 / 3 / 내화배선 / 내열배선</div>
+      <div class="memo"><strong>외울 것</strong> 전원=내화, 그 밖=내화 또는 내열. 콘센트 10개·1.5 kVA·단상 220 V.</div>
+    </article>
+
+    <article class="q" id="q7">
+      <h3>7번 · 단답+계산 · 비상콘센트</h3>
+      <p class="q-meta">배점 8</p>
+      <ol class="steps">
+        <li>목적: 소방대 조명·소화활동 장비의 전원.</li>
+        <li>단상 교류 220 V, 공급용량 <strong>1.5 kVA 이상</strong>.</li>
+        <li>플러그접속기는 <strong>접지극이 있는 2극</strong>으로 보호접지.</li>
+        <li>단상 전류 I = P / (V cosθ). P=1 kW=1000 W, V=220, cosθ=0.9.</li>
+      </ol>
+      <div class="formula">I = 1000 / (220 × 0.9) ≒ 5.05 A</div>
+      <div class="answer"><strong>답</strong> 소방대 전원 / 1.5 kVA / 접지극 있는 2극 / 5.05 A</div>
+      <div class="memo"><strong>외울 것</strong> 단상은 √3을 넣지 않는다. kW면 1000을 곱한다.</div>
+    </article>
+
+    <article class="q" id="q8">
+      <h3>8번 · 계산 · 펌프 전동기</h3>
+      <p class="q-meta">배점 5</p>
+      <ol class="steps">
+        <li>관례식 P = 0.163 Q H / η. Q[㎥/min], H[m]. 여유율을 곱한다.</li>
+        <li>Q=5, H=30, η=0.72, 여유 1.25.</li>
+        <li>0.163은 9.8/60 이므로 P = 9.8 Q H ×여유 / (η × 60) 과 같다.</li>
+      </ol>
+      <div class="formula">P = 0.163 × 5 × 30 / 0.72 × 1.25 ≒ 42.5 kW</div>
+      <div class="answer"><strong>답</strong> 약 42.5 kW (42.53 kW)</div>
+      <div class="memo"><strong>외울 것</strong> P = 0.163QH/η. 여유율 곱하는 것을 빠뜨리지 말 것.</div>
+    </article>
+
+    <article class="q" id="q9">
+      <h3>9번 · 서술 · P형 / R형 수신기</h3>
+      <p class="q-meta">배점 4</p>
+      <ol class="steps">
+        <li>둘 다 되는 것: 예비전원 자동전환, 예비전원 적부시험, 감지기회로 도통시험, 화재표시등·경보 작동시험.</li>
+        <li>R형만 강조: 경계구역을 자동으로 식별·기록하는 장치.</li>
+        <li>문제에서 각 2가지만 쓰면 된다. 겹쳐도 점수 나온다.</li>
+      </ol>
+      <div class="answer"><strong>답 예</strong> P형: 예비전원 자동전환, 도통시험. R형: 경계구역 자동 식별·기록, 작동시험.</div>
+      <div class="memo"><strong>외울 것</strong> P형은 전류 변화·배선 많음·종단저항. R형은 전송선로·주소·쉴드선.</div>
+    </article>
+
+    <article class="q" id="q10">
+      <h3>10번 · 단답 · 공기관 · 가닥 수</h3>
+      <p class="q-meta">배점 5</p>
+      <ol class="steps">
+        <li>공기관식 차동 분포형의 관 재질은 <strong>동관</strong> (중공 동관).</li>
+        <li>스포트 감지기를 전부 송배전(왕복)으로 배선하면, 가지로 올라가는 C는 왕복 2가닥이 한 번 더 겹쳐 <strong>4가닥</strong>.</li>
+        <li>직선 구간이 2가닥으로 그려져 있어도, 가지 C는 보내기+돌아오기가 추가로 탄다.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> 동관 / 4가닥</div>
+      <div class="memo"><strong>외울 것</strong> 감지기 상호 배선은 송배전식. 가지선 가닥 수는 왕복을 센다.</div>
+    </article>
+
+    <article class="q" id="q11">
+      <h3>11번 · 빈칸 · 비상조명등</h3>
+      <p class="q-meta">배점 5</p>
+      <ol class="steps">
+        <li>내장 예비전원이면 평상시 점등 확인용 <strong>점검스위치</strong>.</li>
+        <li>용량이 되는 <strong>축전지</strong>와 <strong>예비전원 충전장치</strong>를 내장.</li>
+        <li>일반 <strong>20분</strong>. 지하 제외 11층 이상(그 층~피난층), 지하·무창의 시장·터미널·지하역사·지하상가는 <strong>60분</strong>.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> 점검스위치 / 축전지 / 충전장치 / 20 / 60</div>
+      <div class="memo"><strong>외울 것</strong> 20분 기본, 11층·지하상가 등은 60분. “건물 전체 11층”이 아니라 그 층과 피난층까지.</div>
+    </article>
+
+    <article class="q" id="q12">
+      <h3>12번 · 단답 · 감지기 종류</h3>
+      <p class="q-meta">배점 4</p>
+      <ol class="steps">
+        <li>한 몸체에 종별·감도가 다르고, 시간 간격을 두고 화재신호 2개 이상 → <strong>다신호식</strong>.</li>
+        <li>온도·연기량에 따라 전류·전압 출력이 달라짐 → <strong>아날로그식</strong>.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> 다신호식 감지기 / 아날로그식 감지기</div>
+      <div class="memo"><strong>외울 것</strong> 교차회로에 쓰는 감지기는 축적 기능이 없는 것. 다신호·아날로그와 섞지 말 것.</div>
+    </article>
+
+    <article class="q" id="q13">
+      <h3>13번 · 단답 · 수신기·단독경보·증폭기·일제경보</h3>
+      <p class="q-meta">배점 8</p>
+      <ol class="steps">
+        <li>수신기 조작스위치 높이: 바닥 <strong>0.8~1.5 m</strong>.</li>
+        <li>단독경보형은 바닥면적 <strong>150㎡마다 1개</strong> → 600㎡면 올림 없이 4개 이상.</li>
+        <li>증폭기: 미약한 음성전류를 키워 음량을 크게 하는 장치.</li>
+        <li>일제경보인데 한 층 회로가 단선이면, 그 층을 빼고 나머지 층이 동작한다. 지하2~지상7에서 5층만 빠짐.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> 0.8~1.5 m / 4개 / 음성전류를 키우는 장치 / 지하2~지상4, 지상6·7층</div>
+      <div class="memo"><strong>외울 것</strong> 단독경보 150㎡당 1 · 85 dB. 일제경보 ≠ 발보층(발화층+직상층).</div>
+    </article>
+
+    <article class="q" id="q14">
+      <h3>14번 · 서술+계산 · 축전지 충전</h3>
+      <p class="q-meta">배점 6</p>
+      <ol class="steps">
+        <li>부동충전: AC → 충전기(정류기) → 축전지와 부하를 <strong>병렬</strong>.</li>
+        <li>과방전·방치 뒤 살리는 것은 <strong>회복충전</strong>.</li>
+        <li>연축 10시간율. I₂ = C/T + P/V. C=250 Ah, T=10, P=8 kW, V=100 V.</li>
+      </ol>
+      <div class="formula">I₂ = 250/10 + 8000/100 = 25 + 80 = 105 A</div>
+      <div class="answer"><strong>답</strong> 부동충전 병렬 회로 / 회복충전 / 105 A</div>
+      <div class="memo"><strong>외울 것</strong> I₂ = C/T + P/V. P는 W로. 알칼리 T=5.</div>
+    </article>
+
+    <article class="q" id="q15">
+      <h3>15번 · 단답 · 비상방송</h3>
+      <p class="q-meta">배점 5</p>
+      <ol class="steps">
+        <li>음량조절기: 가변저항으로 전류를 바꿔 음량을 조절하는 장치.</li>
+        <li>확성기 수평거리 <strong>25 m</strong> 이하. 음량조절기 배선은 <strong>3선식</strong>. 실내 확성기 음성입력 <strong>1 W</strong> 이상(일반 3 W 이상).</li>
+        <li>기동 후 유효 방송까지 <strong>10초 이하</strong>.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> 가변저항으로 음량 조절 / 25 · 3 · 1 / 10초 이하</div>
+      <div class="memo"><strong>외울 것</strong> 확성기 25 m · 3선식 · 10초. 비상전원은 탐·경·유·방(축전지).</div>
+    </article>
+
+    <article class="q" id="q16">
+      <h3>16번 · 계산 · 단상 2선 전압강하</h3>
+      <p class="q-meta">배점 5</p>
+      <ol class="steps">
+        <li>단상 2선은 왕복이므로 강하 e = <strong>2IR</strong>.</li>
+        <li>AB 구간 전류는 두 부하의 합 25 A, 전선 0.03 Ω.</li>
+        <li>BC 구간 전류는 끝 부하 10 A, 전선 0.06 Ω.</li>
+      </ol>
+      <div class="formula">V_B = 100 − 2×25×0.03 = 98.5 V</div>
+      <div class="formula">V_C = 98.5 − 2×10×0.06 = 97.3 V</div>
+      <div class="answer"><strong>답</strong> 98.5 V / 97.3 V</div>
+      <div class="memo"><strong>외울 것</strong> 2선은 ×2. 앞 구간 전류는 뒤 부하까지 더한 값.</div>
+    </article>
+
+    <article class="q" id="q17">
+      <h3>17번 · 빈칸 · 무선통신보조</h3>
+      <p class="q-meta">배점 8</p>
+      <ol class="steps">
+        <li>누설동축 끝은 <strong>무반사 종단저항</strong>.</li>
+        <li>지지간격 <strong>4 m</strong> 이하 (불연 천장 안은 예외).</li>
+        <li>특고압 송전선에서 <strong>1.5 m</strong> 이상 (차폐 있으면 예외).</li>
+        <li>증폭기 전면에 전원 정상 여부를 보는 <strong>표시등</strong>과 <strong>전압계</strong>.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> 무반사 종단저항 / 4 / 1.5 / 표시등 / 전압계</div>
+      <div class="memo"><strong>외울 것</strong> 증폭기 비상전원 30분. 종단은 “무반사”가 포인트.</div>
+    </article>
+
+    <article class="q" id="q18">
+      <h3>18번 · 결선 · P형 1급 수신기</h3>
+      <p class="q-meta">배점 6 · 그림은 PDF에서</p>
+      <ol class="steps">
+        <li>발신기 단자 왼쪽부터 응답 · 지구 · 지구공통.</li>
+        <li>수신기 <strong>응답</strong> → 발신기 응답.</li>
+        <li>수신기 <strong>지구·지구공통</strong>은 감지기 두 개를 송배전(4단자)으로 지나 발신기 지구·지구공통으로. <strong>종단저항</strong>은 발신기 쪽 지구–지구공통 사이.</li>
+        <li>위치표시등 · 지구경종은 수신기의 해당 단자와 경종표시등공통으로 왕복.</li>
+        <li>소화전기동표시등은 수신기의 두 기동표시등 단자에 그대로.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> PDF 정답 결선과 같이. 종단저항을 지구회로 끝에 넣는 것이 배점.</div>
+      <div class="memo"><strong>외울 것</strong> 종단저항 = 도통시험. 감지기는 송배전. 응답선은 감지기와 따로 발신기로.</div>
+    </article>
+
+    <div class="pager">
+      <a href="index.html">← 목차</a>
+      <a href="2023-2.html">2023년 2회 →</a>
+    </div>
+  </main>
+  <footer>수치는 NFTC 203·504가 우선한다. 문제 원문·도면은 이 파일에 없다.</footer>
+</body>
+</html>
