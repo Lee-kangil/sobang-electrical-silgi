@@ -10,29 +10,268 @@
   <header class="hero">
     <div class="wrap">
       <span class="badge">W3</span>
+      <span class="badge">18문항</span>
       <span class="badge">시행 2024-07-28</span>
+      <span class="badge">공개 기출 복원</span>
       <h1>2024년 2회 풀이</h1>
-      <p>로컬 PDF <code>2024 소방설비기사(전기) 2회 실기.pdf</code>를 옆에 둔다. 이 페이지는 아직 뼈대만 있다.</p>
+      <p>로컬 PDF <code>2024 소방설비기사(전기) 2회 실기.pdf</code>를 옆에 두고 푼다. 아래는 공개 기출 복원 기준의 풀이 18문항이다. 문제 원문은 올리지 않는다.</p>
     </div>
   </header>
   <nav class="toc">
     <div class="wrap">
       <a href="index.html">목차</a>
       <a href="index.html#cheatsheet">치트시트</a>
+      <a href="index.html#focus-2026">빈출 6대 영역</a>
       <a href="2023-1.html">2023-1</a>
       <a class="here" href="2024-2.html">2024년 2회</a>
     </div>
   </nav>
   <main>
-    <section>
-      <h2>이번 주차에 채움</h2>
-      <p class="stub">PDF를 먼저 풀고, 풀이는 이 회차 주차에 문항 순서대로 넣는다.<br>문제 원문은 올리지 않는다.</p>
+    <section id="source">
+      <h2>복원 기준 · 출처</h2>
+      <div class="warn">공개 기출 복원 기준 — 실제 시험지와 일부 수치·도면·순서가 다를 수 있으며, 개정 전 기준은 각 문항 메모에 표시했습니다.</div>
+      <p class="note">공개 기출 복원 기준. 18문항 전부 확보. 출처: 기출콕 <a href="https://gichulkok.com/sobang-seolbi-gisa-jeongi-silgi/2024-2">https://gichulkok.com/sobang-seolbi-gisa-jeongi-silgi/2024-2</a> (문항별 1~18 페이지, 배점·정답·해설), ybgray 티스토리 <a href="https://ybgray.tistory.com/entry/%EC%86%8C%EB%B0%A9%EC%84%A4%EB%B9%84%EA%B8%B0%EC%82%AC%EC%A0%84%EA%B8%B0-%EC%8B%A4%EA%B8%B0-2024%EB%85%84-2%ED%9A%8C-%EA%B8%B0%EC%B6%9C%EB%AC%B8%EC%A0%9C-%ED%95%B4%EC%84%A4">https://ybgray.tistory.com/entry/소방설비기사전기-실기-2024년-2회-기출문제-해설</a> (교차 확인). 문항 순서는 기출콕 복원 순서 기준(ybgray는 2~17번 순서가 다름). 15번은 해설 간 이견이 있어 memo 참고.</p>
     </section>
+
+    <article class="q" id="q1">
+      <h3>1번 · 빈칸 · 자탐 배선 절연저항·GP형 경계구역·종단저항 기준</h3>
+      <p class="q-summary">(1) 감지기회로·부속회로 절연저항 측정기 종류 ①과 기준값 ② (2) GP형 수신기 감지기회로의 공통선 1개에 접속 가능한 경계구역 수 ③ (3) 종단저항 설치기준 두 가지 ④.</p>
+      <ol class="steps">
+        <li>1경계구역마다 직류 250V 절연저항측정기로 0.1MΩ 이상.</li>
+        <li>GP형 수신기는 공통선 하나에 경계구역 7개 이하.</li>
+        <li>종단저항: 점검·관리 쉬운 장소, 감지기 회로의 끝부분 (전용함 시 바닥 1.5m 이내, 종단감지기 설치 시 표시).</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ① 직류 250V ② 0.1MΩ ③ 7개 ④ 점검·관리 쉬운 장소에 설치, 감지기 회로의 끝부분에 설치</div>
+      <div class="memo"><strong>외울 것</strong> GP형=7경계구역. 종단저항 기준은 2024-1 17번과 동일.</div>
+    </article>
+
+    <article class="q" id="q2">
+      <h3>2번 · 계산 · 펌프 전동기 용량과 V결선 단상변압기 용량</h3>
+      <p class="q-meta">배점 8</p>
+      <p class="q-summary">지상 25m 수조로 분당 20㎥ 양수, 3상 농형 유도전동기 펌프. 펌프효율 70%, 축동력의 15% 여유, 전동기 역률 85%. 단상 변압기 2대 V결선. ① 전동기 용량[kW] ② 단상변압기 1대 용량[kVA].</p>
+      <ol class="steps">
+        <li>Q = 20/60 = 0.3333㎥/s. 수동력 = 9.8QH = 9.8×0.3333×25 = 81.67kW.</li>
+        <li>축동력 = 81.67/0.70 = 116.67kW → 여유 15% → P = 116.67×1.15 = 134.17kW.</li>
+        <li>전동기 입력 피상전력 = 134.17/0.85 = 157.84kVA.</li>
+        <li>V결선 합성용량 = √3 × 변압기 1대 용량 → 1대 = 157.84/√3 = 91.13kVA.</li>
+      </ol>
+      <div class="formula">P = 9.8QH·K/η [kW], P_s = P/cosθ, V결선: P_s = √3·Pv</div>
+      <div class="answer"><strong>답</strong> ① 134.17kW ② 91.13kVA</div>
+      <div class="memo"><strong>외울 것</strong> V결선 이용률: 2대 합계 2Pv 중 출력 √3·Pv. '1대 용량 = 피상전력/√3'.</div>
+    </article>
+
+    <article class="q" id="q3">
+      <h3>3번 · 설치기준 · 비상콘센트 상용전원 분기 지점</h3>
+      <p class="q-meta">배점 4</p>
+      <p class="q-summary">비상콘센트설비 상용전원의 전용회로 분기 지점. 저압 수전 시 / 고압·특고압 수전 시.</p>
+      <ol class="steps">
+        <li>저압 수전: 인입개폐기의 직후.</li>
+        <li>고압·특고압 수전: 전력용 변압기 2차측 주차단기의 1차측 또는 2차측.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> 저압: 인입개폐기 직후 / 고압·특고압: 전력용 변압기 2차측 주차단기 1차측 또는 2차측</div>
+      <div class="memo"><strong>외울 것</strong> 저압=인입개폐기 직후, 고압=변압기 2차측 주차단기 1·2차측.</div>
+    </article>
+
+    <article class="q" id="q4">
+      <h3>4번 · 빈칸 · KEC 배선설비 관통부 밀폐 기준 빈칸</h3>
+      <p class="q-summary">배선설비가 구조체를 관통한 뒤 남은 틈은 관통 전 부재의 ①에 맞게 밀폐, 내화성능 부재를 지나는 ②는 내부도 밀폐. 자기소화성·최대 내부단면적 ③ 이하인 전선관, 케이블 트렁킹 및 ④은 IP33 조건이면 내부 밀폐 생략.</p>
+      <ol class="steps">
+        <li>관통부는 건축구조부재의 내화등급에 맞게 밀폐.</li>
+        <li>내화성능 규정 부재를 관통하는 배선설비는 내부까지 내화등급으로 밀폐.</li>
+        <li>자기소화성 분류·최대 내부단면적 710mm² 이하 전선관·케이블 트렁킹·케이블 덕팅시스템은 IP33 합격이면 내부 밀폐 생략.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ① 내화등급 ② 배선설비 ③ 710mm² ④ 케이블 덕팅시스템</div>
+      <div class="memo"><strong>외울 것</strong> KEC(한국전기설비규정) 관통부. 710mm²·IP33·25mm 매설 깊이와 함께 기억.</div>
+    </article>
+
+    <article class="q" id="q5">
+      <h3>5번 · 단답 · 공구손료 적용 범위</h3>
+      <p class="q-meta">배점 3</p>
+      <p class="q-summary">공구 사용에 따른 손실을 보전하는 공구손료의 적용 범위.</p>
+      <ol class="steps">
+        <li>직접노무비의 3% 이내.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> 직접노무비의 3% 이내</div>
+      <div class="memo"><strong>외울 것</strong> 공구손료 = 직접노무비의 3% 이내. 경과·기계경비와 섞지 말 것.</div>
+    </article>
+
+    <article class="q" id="q6">
+      <h3>6번 · 계산 · 감지기 수량과 경계구역 수 (층고 4.5m)</h3>
+      <p class="q-meta">배점 8</p>
+      <p class="q-summary">내화구조 건물 층고 4.5m, 차동식 스포트형 1종. 실별 치수(mm): A 15000×6000, B 12000×6000, C 10000×12000, D 12000×12000, E 5000×12000, F 10000×18000. 실별 감지기 수와 건물 전체 경계구역 수.</p>
+      <ol class="steps">
+        <li>부착높이 4m 이상 8m 미만·내화구조이므로 차동식 스포트형 1종 1개당 45㎡.</li>
+        <li>A 90/45=2개, B 72/45=1.6→2개, C 120/45=2.67→3개, D 144/45=3.2→4개, E 60/45=1.33→2개, F 180/45=4개.</li>
+        <li>전체 면적 합계 = 90+72+120+144+60+180 = 666㎡ → 666/600=1.11 → 올림 2경계구역.</li>
+      </ol>
+      <div class="formula">감지기 수 = ceil(면적/45), 경계구역 = ceil(전체 면적/600)</div>
+      <div class="answer"><strong>답</strong> A 2개, B 2개, C 3개, D 4개, E 2개, F 4개 / 경계구역 2개</div>
+      <div class="memo"><strong>외울 것</strong> 이번 회차는 층고 4.5m(4m 이상 8m 미만)이라 45㎡ 적용 → 높이별 표를 바꿔 출제하는 패턴 주의. 2026.3.1 NFTC 203 개정표로 대조.</div>
+    </article>
+
+    <article class="q" id="q7">
+      <h3>7번 · 설치기준 · 공기관식 차동식 분포형 감지기 설치기준 (도면 포함)</h3>
+      <p class="q-summary">내화구조 특정소방대상물에 공기관식 차동식 분포형 감지기 설치. (1) 공기관과 감지구역 각 변 수평거리, 공기관 상호간 거리 (2) 발신기에 종단저항 설치 시 검출부–발신기 배선수 (3) 노출부 길이 (4) 검출부 1개당 공기관 길이 (5) 검출부 경사 (6) 검출부 설치높이 (7) 공기관 재질 (8) 두께·바깥지름.</p>
+      <ol class="steps">
+        <li>수평거리 1.5m 이하, 공기관 상호간 9m 이하(내화구조).</li>
+        <li>발신기에 종단저항 → 송배선식으로 회로선·공통선 왕복 → 검출부–발신기 4가닥.</li>
+        <li>노출부분 감지구역마다 20m 이상, 검출부당 공기관 100m 이하.</li>
+        <li>검출부 경사 5도 이상 기울지 않게, 바닥 0.8m 이상 1.5m 이하.</li>
+        <li>재질 중공동관, 두께 0.3mm 이상, 바깥지름 1.9mm 이상.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> (1) 수평 1.5m 이하, 상호 9m 이하 (2) 4가닥 (3) 20m 이상 (4) 100m 이하 (5) 5도 (6) 0.8m 이상 1.5m 이하 (7) 중공동관 (8) 두께 0.3mm 이상, 바깥지름 1.9mm 이상</div>
+      <div class="memo"><strong>외울 것</strong> 2024-1 12번의 확장 세트. 1.5m·9m·20m·100m·5도·0.8~1.5m·중공동관·0.3/1.9mm.</div>
+    </article>
+
+    <article class="q" id="q8">
+      <h3>8번 · 빈칸 · 이산화탄소 소화설비 음향경보장치 빈칸</h3>
+      <p class="q-meta">배점 4</p>
+      <p class="q-summary">방호구역 각 부분에서 확성기까지 수평거리 ① 이하, 소화약제 방사 시작 후 ② 이상 경보.</p>
+      <ol class="steps">
+        <li>확성기까지 수평거리 25m 이하.</li>
+        <li>소화약제 방출개시 후 1분 이상 경보 계속.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ① 25m ② 1분</div>
+      <div class="memo"><strong>외울 것</strong> 2023-4 9번(수동식·자동식·자동·1분)과 세트. 확성기 25m·1분.</div>
+    </article>
+
+    <article class="q" id="q9">
+      <h3>9번 · 설치기준 · 옥내소화전설비 비상전원 설치기준 3가지</h3>
+      <p class="q-summary">옥내소화전설비 비상전원으로 자가발전설비·축전지설비·전기저장장치를 둘 때 설치기준 세 가지.</p>
+      <ol class="steps">
+        <li>점검에 편리하고 화재·침수 등 재해 우려가 없는 곳에 설치.</li>
+        <li>옥내소화전설비를 유효하게 20분 이상 작동.</li>
+        <li>상용전원 공급 중단 시 자동으로 비상전원으로 전환.</li>
+        <li>(참고) 다른 장소와 방화구획, 실내 설치 시 비상조명등.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ① 점검 편리·재해 우려 없는 곳 ② 유효하게 20분 이상 작동 ③ 상용전원 정전 시 자동 전환 (추가: 방화구획, 실내 비상조명등)</div>
+      <div class="memo"><strong>외울 것</strong> 옥내소화전 비상전원 20분. (2026 현재 '전기저장장치'도 포함)</div>
+    </article>
+
+    <article class="q" id="q10">
+      <h3>10번 · 단답 · 차동식 스포트형 감지기 구성 부분별 기능</h3>
+      <p class="q-meta">배점 5</p>
+      <p class="q-summary">차동식 스포트형 감지기의 구조 그림에서 리크공, 감열실, 다이어프램, 고정접점의 기능.</p>
+      <ol class="steps">
+        <li>리크공: 감지기 오동작 방지 (천천히 변하는 온도에서 공기 빼냄).</li>
+        <li>감열실: 열을 유효하게 받음.</li>
+        <li>다이어프램: 공기팽창에 의해 접점이 잘 밀려 올라가도록 함.</li>
+        <li>고정접점: 가동접점과 접촉하여 화재신호 발생.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> 리크공=오동작 방지 / 감열실=열을 유효하게 받음 / 다이어프램=공기팽창으로 접점 밀어올림 / 고정접점=가동접점과 접촉해 화재신호 발생</div>
+      <div class="memo"><strong>외울 것</strong> 리크공은 '천천히 오르는 온도'를 빼내는 역할.</div>
+    </article>
+
+    <article class="q" id="q11">
+      <h3>11번 · 단답 · 가스누설경보기 설치 대상 특정소방대상물 5가지</h3>
+      <p class="q-meta">배점 5</p>
+      <p class="q-summary">가스시설이 설치된 경우 가스누설경보기를 설치해야 하는 특정소방대상물 5가지.</p>
+      <ol class="steps">
+        <li>문화 및 집회시설, 종교시설, 판매시설, 운수시설, 의료시설, 노유자시설, 수련시설, 운동시설, 숙박시설, 창고시설 중 물류터미널, 장례시설 중 5가지.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> 예: 문화 및 집회시설, 종교시설, 판매시설, 운수시설, 의료시설 (그 외 노유자시설·수련시설·운동시설·숙박시설·창고시설 중 물류터미널·장례시설도 해당)</div>
+      <div class="memo"><strong>외울 것</strong> 설치 대상 목록은 시행령 별표 기준이라 최신 법령 대조.</div>
+    </article>
+
+    <article class="q" id="q12">
+      <h3>12번 · 빈칸 · 비상콘센트 보호함 설치기준 빈칸</h3>
+      <p class="q-meta">배점 5</p>
+      <p class="q-summary">보호함 쉽게 개폐할 수 있는 ①, 겉면 ② 표지, 위쪽 ③의 ④, 옥내소화전함 등과 접속 시 표시등 겸용 가능.</p>
+      <ol class="steps">
+        <li>① 문, ② 비상콘센트, ③ 적색, ④ 표시등, ⑤ 옥내소화전함.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ① 문 ② 비상콘센트 ③ 적색 ④ 표시등 ⑤ 옥내소화전함</div>
+      <div class="memo"><strong>외울 것</strong> 2024-1 7번(2) 표시등 적색과 연결.</div>
+    </article>
+
+    <article class="q" id="q13">
+      <h3>13번 · 빈칸 · 내화배선 공사방법 빈칸</h3>
+      <p class="q-meta">배점 5</p>
+      <p class="q-summary">금속관·2종 금속제 가요전선관 또는 ①에 넣어 내화구조 벽·바닥에 25mm 이상 깊이 매설. 다른 설비 배선과 ② 이상 이격 또는 배선지름의 ③ 이상 불연성 격벽. 내화전선은 ④ 방법.</p>
+      <ol class="steps">
+        <li>합성수지관.</li>
+        <li>다른 설비 배선과 15cm 이상 이격.</li>
+        <li>배선지름의 1.5배 이상 높이 불연성 격벽.</li>
+        <li>내화전선은 케이블 공사.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ① 합성수지관 ② 15cm ③ 1.5배 ④ 케이블공사</div>
+      <div class="memo"><strong>외울 것</strong> 25mm 매설·15cm 이격·1.5배 격벽·케이블공사.</div>
+    </article>
+
+    <article class="q" id="q14">
+      <h3>14번 · 서술 · 제벡효과·열전대·재료</h3>
+      <p class="q-meta">배점 5</p>
+      <p class="q-summary">(1) 제벡효과 설명 (2) 열전대 정의 (3) 열전대 재료로 가장 적합한 금속.</p>
+      <ol class="steps">
+        <li>제벡효과: 서로 다른 두 금속을 접합하고 두 접점에 온도차를 주면 기전력이 생겨 전류가 흐르는 현상.</li>
+        <li>열전대: 서로 다른 금속을 접속해 열전효과를 일으키는 금속선(온도 측정용).</li>
+        <li>재료: 백금(Pt).</li>
+      </ol>
+      <div class="answer"><strong>답</strong> (1) 두 금속 접합부에 온도차 → 기전력 발생·전류 흐름 (2) 열전효과를 일으키는 두 금속선 (3) 백금</div>
+      <div class="memo"><strong>외울 것</strong> 열전대식 차동식 분포형 감지기의 원리. 문제에 '제어백' 오타 표기 사례 있음(제벡).</div>
+    </article>
+
+    <article class="q" id="q15">
+      <h3>15번 · 계산 · 표시등·경종 소요전류·전압강하·경종 동작 판정</h3>
+      <p class="q-meta">배점 7</p>
+      <p class="q-summary">P형 수신기 감지기회로. 표시등 30mA·경종 50mA 회로마다 1개, 지하1층~지상5층 각 2회로 총 12회로, 최말단까지 600m, DC 24V, 2.5㎟. (1) 표시등·경종·전체 최대소요전류 (2) 표시등 12개 점등 상태에서 최말단 층 경종 2개 동작 시 전압강하 (3) 경종 작동 여부 (4) 음향장치 정격전압 %.</p>
+      <ol class="steps">
+        <li>표시등 30mA×12 = 0.36A, 경종 50mA×12 = 0.60A, 합계 0.96A.</li>
+        <li>전압강하 계산 시 전류 I = 표시등 0.36A + 최말단 경종 2개(0.05×2) = 0.46A.</li>
+        <li>e = 35.6LI/(1000A) = 35.6×600×0.46/(1000×2.5) = 3.93V (58 도전율식 2LI/(58A)로는 3.81V도 정답 인정).</li>
+        <li>최말단 경종 전압 = 24 − 3.93 = 20.07V, 기준 24×80% = 19.2V → 20.07V &gt; 19.2V → 작동한다.</li>
+        <li>음향장치는 정격전압의 80%에서 음향을 낼 수 있어야 함.</li>
+      </ol>
+      <div class="formula">e = 35.6LI/(1000A) [단상 2선식], 기준전압 = 0.8 × 24V = 19.2V</div>
+      <div class="answer"><strong>답</strong> (1) 표시등 0.36A, 경종 0.60A, 전체 0.96A (2) 3.93V (3) 작동한다 (20.07V ≥ 19.2V) (4) 80%</div>
+      <div class="memo"><strong>외울 것</strong> ⚠️ 해설 이견: ybgray·2018-1 유형 해설은 전체 소요전류 0.96A를 넣어 8.2V → 24−8.2=15.8V &lt; 19.2V → '작동하지 않는다'로 풀이. 다산에듀 이창선 교수 해설은 '최말단 경종만 작동'으로 보고 0.46A·3.93V·작동한다(2024년 실제 시험은 전선 단면적 단위 오류로 전원 정답 처리됐다는 언급). 시험에서는 문제 문구가 '최대 전압강하/화재 시'인지에 따라 갈리므로 둘 다 계산법을 익혀 둘 것.</div>
+    </article>
+
+    <article class="q" id="q16">
+      <h3>16번 · 시퀀스 · NOR 3개 논리회로 → 논리식·등가회로·유접점 회로</h3>
+      <p class="q-summary">A·B·C를 입력으로 하는 NOR, D·E·F를 입력으로 하는 NOR, 그 출력들과 G를 다시 NOR에 넣어 X를 만든다. (1) 논리식 간소화 (2) AND·OR·NOT 등가회로 (3) 유접점 회로.</p>
+      <ol class="steps">
+        <li>X = ¬(¬(A+B+C) + ¬(D+E+F) + G).</li>
+        <li>드모르간: X = (A+B+C)(D+E+F)G'.</li>
+        <li>(2) A·B·C OR, D·E·F OR, 두 OR 출력과 NOT G를 AND.</li>
+        <li>(3) A·B·C 접점 병렬, D·E·F 접점 병렬, 두 묶음 직렬 후 G의 b접점 직렬, 계전기 코일.</li>
+      </ol>
+      <div class="formula">X = (A+B+C)(D+E+F)G'</div>
+      <div class="answer"><strong>답</strong> (1) X = (A+B+C)(D+E+F)G' (2) (A+B+C) OR·(D+E+F) OR·G' NOT → 3입력 AND (3) A·B·C 병렬 + D·E·F 병렬 직렬 + G b접점 직렬</div>
+      <div class="memo"><strong>외울 것</strong> NOR 출력은 '안쪽 OR의 부정' → 최종 NOR의 부정이 드모르간으로 AND가 된다. G는 반전(G').</div>
+    </article>
+
+    <article class="q" id="q17">
+      <h3>17번 · 빈칸 · 누전경보기 형식승인·제품검사 기술기준 빈칸</h3>
+      <p class="q-summary">전구 사용전압의 ①인 교류전압 20시간 연속 시험, 전구 ② 병렬 접속, 공칭작동전류치 ③ 이하, 감도조정장치 최대 조정범위 ④.</p>
+      <ol class="steps">
+        <li>전구 사용전압의 130%, 20시간.</li>
+        <li>전구는 2개 이상 병렬 접속(방전등·LED 제외).</li>
+        <li>공칭작동전류치 200mA 이하.</li>
+        <li>감도조정장치 최대 조정범위 1A.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ① 130% ② 2개 이상 ③ 200mA ④ 1A</div>
+      <div class="memo"><strong>외울 것</strong> 2024.12.30 기술기준 개정으로 '표시등 전구 130%·20시간 시험' 기준은 삭제됨 → 2025년 이후 새 기준 대조.</div>
+    </article>
+
+    <article class="q" id="q18">
+      <h3>18번 · 계산 · 감지기 회로 감시전류와 동작전류</h3>
+      <p class="q-meta">배점 5</p>
+      <p class="q-summary">P형 1급 수신기·감지기 배선회로. 종단저항 4.7kΩ, 배선저항 28Ω, 릴레이저항 12Ω, DC 24V. (1) 감시상태 감시전류 (2) 감지기 동작 시 동작전류.</p>
+      <ol class="steps">
+        <li>감시 시 종단저항 포함 3개 직렬: I = 24/(4700+28+12) = 0.00506A = 5.06mA.</li>
+        <li>동작 시 종단저항 단락: I = 24/(28+12) = 0.6A = 600mA.</li>
+      </ol>
+      <div class="formula">I_감시 = V/(R_종단 + R_배선 + R_릴레이), I_동작 = V/(R_배선 + R_릴레이)</div>
+      <div class="answer"><strong>답</strong> (1) 5.06mA (2) 600mA</div>
+      <div class="memo"><strong>외울 것</strong> 2023-2 8번과 같은 유형. 감시 시 종단저항 포함, 동작 시 제외.</div>
+    </article>
+
     <div class="pager">
-      <a href="2024-1.html">← 이전</a>
-      <a href="2024-3.html">다음 →</a>
+      <a href="2024-1.html">← 2024년 1회</a>
+      <a href="2024-3.html">2024년 3회 →</a>
     </div>
   </main>
-  <footer>공개 사이트에는 풀이·공식만 둔다.</footer>
+  <footer>공개 기출 복원 해설 기준 — 실제 시험지와 일부 수치·도면·순서가 다를 수 있다. 수치는 NFTC 203·504 현행 기준이 우선한다. 문제 원문·도면은 올리지 않는다.</footer>
 </body>
 </html>

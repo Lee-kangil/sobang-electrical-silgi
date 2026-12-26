@@ -10,29 +10,276 @@
   <header class="hero">
     <div class="wrap">
       <span class="badge">W1</span>
+      <span class="badge">18문항</span>
       <span class="badge">시행 2023-07-22</span>
+      <span class="badge">공개 기출 복원</span>
       <h1>2023년 2회 풀이</h1>
-      <p>로컬 PDF <code>2023 소방설비기사(전기) 2회 실기.pdf</code>를 옆에 둔다. 이 페이지는 아직 뼈대만 있다.</p>
+      <p>로컬 PDF <code>2023 소방설비기사(전기) 2회 실기.pdf</code>를 옆에 두고 푼다. 아래는 공개 기출 복원 기준의 풀이 18문항이다. 문제 원문은 올리지 않는다.</p>
     </div>
   </header>
   <nav class="toc">
     <div class="wrap">
       <a href="index.html">목차</a>
       <a href="index.html#cheatsheet">치트시트</a>
+      <a href="index.html#focus-2026">빈출 6대 영역</a>
       <a href="2023-1.html">2023-1</a>
       <a class="here" href="2023-2.html">2023년 2회</a>
     </div>
   </nav>
   <main>
-    <section>
-      <h2>이번 주차에 채움</h2>
-      <p class="stub">PDF를 먼저 풀고, 풀이는 이 회차 주차에 문항 순서대로 넣는다.<br>문제 원문은 올리지 않는다.</p>
+    <section id="source">
+      <h2>복원 기준 · 출처</h2>
+      <div class="warn">공개 기출 복원 기준 — 실제 시험지와 일부 수치·도면·순서가 다를 수 있으며, 개정 전 기준은 각 문항 메모에 표시했습니다.</div>
+      <p class="note">공개 기출 복원 기준. 18문항 전부 확보. 출처: 기출콕 <a href="https://gichulkok.com/sobang-seolbi-gisa-jeongi-silgi/2023-2">https://gichulkok.com/sobang-seolbi-gisa-jeongi-silgi/2023-2</a> (문항별 1~18 페이지, 배점·정답·해설), ybgray 티스토리 <a href="https://ybgray.tistory.com/299">https://ybgray.tistory.com/299</a> 및 <a href="https://ybgray.tistory.com/213">https://ybgray.tistory.com/213</a> (교차 확인; 1번 B·C 실 수량이 기출콕과 다름 → ybgray 채택).</p>
     </section>
+
+    <article class="q" id="q1">
+      <h3>1번 · 계산 · 감지기 설치 수량과 경계구역 수</h3>
+      <p class="q-meta">배점 8</p>
+      <p class="q-summary">주요구조부 내화구조, 천장 부착높이 3.8m. 차동식 스포트형 2종 감지기를 A~E 5개 실에 설치. 실별 필요 감지기 수량과 건물 전체 경계구역 수를 구한다.</p>
+      <ol class="steps">
+        <li>부착높이 4m 미만·내화구조이므로 차동식 스포트형 2종 1개당 경계면적 70㎡.</li>
+        <li>실별 바닥면적을 70으로 나누고 소수는 올림(1개 이상).</li>
+        <li>실 면적(복원 도면·ybgray 213·299 기준): A 10×7=70㎡ → 1개, B 10×16=160㎡ → 3개, C 20×15=300㎡ → 5개, D 10×15=150㎡ → 3개, E 30×8=240㎡ → 4개.</li>
+        <li>전체 면적 920㎡를 600㎡로 나눈 1.53을 올림 → 경계구역 2개. 건물 긴 변 40m·짧은 변 23m로 한 변 50m 이하 조건도 만족.</li>
+      </ol>
+      <div class="formula">감지기 수 = ceil(실 면적 / 70) · 경계구역 수 = ceil(전체 면적 / 600), 한 변 50m 이하</div>
+      <div class="answer"><strong>답</strong> A 1개, B 3개, C 5개, D 3개, E 4개 / 경계구역 2개</div>
+      <div class="memo"><strong>외울 것</strong> 기출콕 해설은 실 라벨을 달리 잡아 B 20×15=300㎡→5개, C 10×15=150㎡→3개, D 10×16=160㎡→3개로 적음(합계·경계구역은 동일). ybgray 두 게시글(213, 299)과 2014·2021년 유사 기출 도면(10×7 / 10×16 / 20×15 / 10×15 / 30×8)이 일치하므로 위 답안을 채택. 부착높이별·구조별 감지기 경계면적표는 2026.3.1 시행 NFTC 203 개정 내용으로 최신 기준 대조 후 암기. 경계구역은 면적 600㎡ 이하 + 한 변 50m 이하 둘 다.</div>
+    </article>
+
+    <article class="q" id="q2">
+      <h3>2번 · 계산 · 자동화재탐지설비 경계구역 수</h3>
+      <p class="q-meta">배점 5</p>
+      <p class="q-summary">(1) 가로 60m·세로 40m 직사각형. (2) 가로 50m·세로 20m 직사각형에서 오른쪽 위 40m×10m를 뺀 'ㄱ'자 모양. 각각의 경계구역 수.</p>
+      <ol class="steps">
+        <li>(1) 면적 60×40=2,400㎡ → 2,400÷600=4경계구역. 60m 변은 50m 조건 때문에 나누지만 구역 수는 4개.</li>
+        <li>(2) 왼쪽 세로 10×20=200㎡ + 아래 가로 40×10=400㎡ = 600㎡ → 600÷600=1경계구역.</li>
+      </ol>
+      <div class="formula">경계구역 수 = ceil(면적/600), 한 변 50m 이하</div>
+      <div class="answer"><strong>답</strong> (1) 4경계구역, (2) 1경계구역</div>
+      <div class="memo"><strong>외울 것</strong> 면적 600㎡ 이하 + 한 변 50m 이하. 도형이 ㄱ자면 직사각형 2개로 쪼개 합산.</div>
+    </article>
+
+    <article class="q" id="q3">
+      <h3>3번 · 단답 · 소화설비별 비상전원의 종류</h3>
+      <p class="q-meta">배점 5</p>
+      <p class="q-summary">설비군별로 사용할 수 있는 비상전원을 모두 고른다. ①옥내소화전·물분무·CO2·할론·비상조명등·제연·연결송수관 ②스프링클러 ③자동화재탐지·비상경보·유도등·비상방송 ④비상콘센트</p>
+      <ol class="steps">
+        <li>① 일반 소화설비·제연·비상조명등·연결송수관 → 자가발전설비, 축전지설비 (비상전원수전설비는 인정 안 됨).</li>
+        <li>② 스프링클러설비 → 자가발전설비, 축전지설비, 비상전원수전설비 셋 다 가능.</li>
+        <li>③ 화재를 알리고 대피를 돕는 경보·유도·방송 계열 → 축전지설비.</li>
+        <li>④ 비상콘센트설비 → 자가발전설비, 비상전원수전설비.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ① 자가발전설비, 축전지설비 / ② 자가발전설비, 축전지설비, 비상전원수전설비 / ③ 축전지설비 / ④ 자가발전설비, 비상전원수전설비</div>
+      <div class="memo"><strong>외울 것</strong> 2026년 현재 화재안전기술기준: ①·②·④에 전기저장장치도 인정, 비상콘센트설비에는 축전지설비도 인정. 유도등은 축전지설비만.</div>
+    </article>
+
+    <article class="q" id="q4">
+      <h3>4번 · 단답 · 자동화재탐지설비 설치 대상 연면적 기준</h3>
+      <p class="q-meta">배점 5</p>
+      <p class="q-summary">모든 층에 자동화재탐지설비를 설치해야 하는 특정소방대상물의 연면적 기준. ①장례시설 ②묘지관련시설 ③근린생활시설(목욕장 제외) ④노유자 생활시설 ⑤노유자시설(노유자 생활시설 제외)</p>
+      <ol class="steps">
+        <li>소방시설 설치 및 관리에 관한 법률 시행령 별표 기준.</li>
+        <li>장례시설·근린생활시설(목욕장 제외) 600㎡, 묘지관련시설 2,000㎡, 노유자시설(생활시설 제외) 400㎡.</li>
+        <li>노유자 생활시설은 면적 기준 없이 전부 해당.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ① 600㎡ ② 2,000㎡ ③ 600㎡ ④ 전부해당 ⑤ 400㎡</div>
+      <div class="memo"><strong>외울 것</strong> 시행령 별표 4의 설치 대상 표. 400·600·2,000㎡ 숫자를 용도와 짝지어 외울 것.</div>
+    </article>
+
+    <article class="q" id="q5">
+      <h3>5번 · 서술 · 송배전식·교차회로방식 설명과 적용 설비</h3>
+      <p class="q-summary">송배전식과 교차회로방식의 뜻을 각각 쓰고, 교차회로방식을 적용하는 소화설비를 두 가지 이상 쓴다.</p>
+      <ol class="steps">
+        <li>송배전식: 배선 도중에 분기점을 두지 않아 도통시험을 쉽게 하는 배선 방식.</li>
+        <li>교차회로방식: 한 방호구역에 감지기 회로를 둘 이상 두고, 인접한 두 감지기가 모두 화재를 감지할 때 소화설비가 작동하는 방식.</li>
+        <li>적용 설비: 이산화탄소·할론·분말·할로겐화합물 및 불활성기체 소화설비, 준비작동식·일제살수식 스프링클러설비.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> 송배전식=분기 없는 배선으로 도통시험 용이 / 교차회로=방호구역 내 2 이상의 감지기회로 중 인접 2 이상 감지 시 작동 / 예: 이산화탄소소화설비, 준비작동식 스프링클러설비</div>
+      <div class="memo"><strong>외울 것</strong> 교차회로 적용 설비: '이·할·분·할로겐 + 준비작동·일제살수'로 묶어서 외운다.</div>
+    </article>
+
+    <article class="q" id="q6">
+      <h3>6번 · 빈칸 · 제연설비 제연구역 설치기준 빈칸</h3>
+      <p class="q-summary">제연구역 면적, 통로상 제연구역 보행중심선 길이, 원의 직경, 걸칠 수 있는 층수, 구획 재질 2가지, 제연경계 폭·수직거리 빈칸.</p>
+      <ol class="steps">
+        <li>제연구역 면적 1,000㎡ 이내, 통로상 보행중심선 길이 60m 이하, 직경 60m 원 안.</li>
+        <li>하나의 제연구역은 2개 이상 층에 미치지 않게(층 구분 불분명한 부분은 별도 구획).</li>
+        <li>구획 재질: 내화재료, 불연재료 또는 성능 인정 제연경계벽.</li>
+        <li>제연경계 폭 0.6m 이상, 수직거리 2m 이내.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ① 1,000㎡ ② 60m ③ 60m ④ 2개 ⑤ 내화재료 ⑥ 불연재료 ⑦ 0.6m ⑧ 2m</div>
+      <div class="memo"><strong>외울 것</strong> 숫자 3쌍: 1,000㎡ / 60m·60m / 0.6m·2m. 구획 재질은 '내화재료·불연재료' (개정 기준에서 '내화성능·불연재료' 표현으로 바뀐 해설도 있으니 최신 NFTC 504 대조).</div>
+    </article>
+
+    <article class="q" id="q7">
+      <h3>7번 · 설치기준 · 광원점등방식 피난유도선 설치기준</h3>
+      <p class="q-meta">배점 4</p>
+      <p class="q-summary">광원점등방식 피난유도선의 설치기준을 세 가지 쓴다.</p>
+      <ol class="steps">
+        <li>구획된 각 실에서 주출입구 또는 비상구까지 설치.</li>
+        <li>피난유도 표시부는 바닥에서 높이 1m 이하 또는 바닥면에, 50cm 이내 간격으로 연속 설치(실내장식물 등으로 곤란하면 1m 이내).</li>
+        <li>수신기의 화재신호·수동조작으로 광원 점등, 비상전원 상시 충전 유지.</li>
+        <li>바닥 설치 피난유도 표시부는 매립 방식, 피난유도 제어부는 바닥 0.8m 이상 1.5m 이하.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> 예: ① 각 실에서 주출입구 또는 비상구까지 설치 ② 표시부는 바닥 1m 이하 또는 바닥면에 50cm 이내 간격으로 연속 설치 ③ 수신기 화재신호·수동조작으로 광원 점등(비상전원 상시 충전 유지·바닥 설치부 매립·제어부 0.8~1.5m)</div>
+      <div class="memo"><strong>외울 것</strong> 50cm(곤란 시 1m) / 1m 이하 / 0.8~1.5m / 매립. 3가지만 쓰라고 하면 앞의 세 가지가 무난.</div>
+    </article>
+
+    <article class="q" id="q8">
+      <h3>8번 · 계산 · 종단저항값과 감지기 동작전류</h3>
+      <p class="q-summary">P형 수신기 감지기 선로. 선로저항 50Ω, 릴레이저항 1,000Ω, 회로전압 DC 24V, 감시전류 2mA. (1) 전체저항과 종단저항 (2) 감지기 동작 시 흐르는 전류[mA].</p>
+      <ol class="steps">
+        <li>전체저항 = 24V ÷ 2mA = 12,000Ω.</li>
+        <li>종단저항 = 12,000 − 50 − 1,000 = 10,950Ω.</li>
+        <li>감지기 동작 시 종단저항이 단락 → I = 24 ÷ (50+1,000) = 0.022857A ≈ 22.86mA.</li>
+      </ol>
+      <div class="formula">R_total = V / I_감시, R_end = R_total − R_선로 − R_릴레이, I_동작 = V / (R_선로 + R_릴레이)</div>
+      <div class="answer"><strong>답</strong> ① 12,000Ω ② 10,950Ω ③ 22.86mA</div>
+      <div class="memo"><strong>외울 것</strong> 감시 시에는 종단저항 포함 3개 직렬, 동작 시 종단저항은 빠지고 선로+릴레이만. mA 변환(×1000) 실수 주의.</div>
+    </article>
+
+    <article class="q" id="q9">
+      <h3>9번 · 빈칸 · 연기감지기 설치기준 빈칸</h3>
+      <p class="q-summary">부착높이별(4m 미만 / 4m 이상 20m 미만) 연기감지기 1·2종, 3종의 경계면적과 복도·통로 보행거리, 계단·경사로 수직거리, 벽 이격거리 빈칸.</p>
+      <ol class="steps">
+        <li>1·2종: 4m 미만 150㎡, 4m 이상 20m 미만 75㎡.</li>
+        <li>3종: 4m 미만 50㎡ (4m 이상은 기준 없음).</li>
+        <li>복도·통로 보행거리 30m(3종 20m), 계단·경사로 수직거리 15m(3종 10m).</li>
+        <li>벽 또는 보로부터 0.6m 이상 이격.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ① 150㎡ ② 50㎡ ③ 75㎡ ④ 30m ⑤ 20m ⑥ 15m ⑦ 10m ⑧ 0.6m</div>
+      <div class="memo"><strong>외울 것</strong> 2026.3.1 시행 NFTC 203 개정으로 감지기 설치기준이 바뀐 부분이 있으므로 최신 표로 대조 후 암기. 3종은 1·2종의 거리·면적 절반 수준으로 기억.</div>
+    </article>
+
+    <article class="q" id="q10">
+      <h3>10번 · 단답 · 소방시설 그림기호 명칭</h3>
+      <p class="q-meta">배점 4</p>
+      <p class="q-summary">약호 RM, SVP, PAC, AMP의 명칭을 쓴다.</p>
+      <ol class="steps">
+        <li>RM = 수동조작함.</li>
+        <li>SVP = 프리액션밸브 수동조작함.</li>
+        <li>PAC = 소화가스패키지.</li>
+        <li>AMP = 증폭기.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ① 수동조작함 ② 프리액션밸브 수동조작함 ③ 소화가스패키지 ④ 증폭기</div>
+      <div class="memo"><strong>외울 것</strong> AMP=증폭기, SVP=프리액션밸브(수동조작함), PAC=소화가스패키지, RM=수동조작함.</div>
+    </article>
+
+    <article class="q" id="q11">
+      <h3>11번 · 계산 · 단상 2선식 전선 최소 단면적</h3>
+      <p class="q-meta">배점 5</p>
+      <p class="q-summary">단상 2선식 220V, 2.2kW 부하를 60m 떨어진 전기히터에 공급. 전압강하 1% 이내로 하는 전선의 최소 단면적[㎟].</p>
+      <ol class="steps">
+        <li>부하전류 I = 2,200W ÷ 220V = 10A.</li>
+        <li>허용 전압강하 e = 220 × 0.01 = 2.2V.</li>
+        <li>단상 2선식: A = 2LI / (58e) = 2×60×10 / (58×2.2) = 9.4㎟ (35.6LI/(1000e)로 풀어도 9.71㎟).</li>
+        <li>계산값보다 작지 않은 표준 단면적 10㎟ 선택.</li>
+      </ol>
+      <div class="formula">e = 2LI/(58A) = 35.6LI/(1000A) [단상 2선식] → A = 35.6LI/(1000e)</div>
+      <div class="answer"><strong>답</strong> 10㎟</div>
+      <div class="memo"><strong>외울 것</strong> 단상 2선식 계수 35.6(전선 1가닥당 17.8). 계산값 9.4~9.7을 올려 표준 규격 10㎟을 고른다.</div>
+    </article>
+
+    <article class="q" id="q12">
+      <h3>12번 · 단답 · 금속관 공사 부속품 명칭</h3>
+      <p class="q-meta">배점 4</p>
+      <p class="q-summary">① 박스 안 금속관 끝에서 전선 피복을 보호하는 부품 ② 고정되지 않은 금속관끼리 연결하는 부품 ③ 매입 금속관을 직각으로 굽히는 부품 ④ 노출 금속관을 곧게/직각으로 연결하는 부품.</p>
+      <ol class="steps">
+        <li>① 부싱 ② 커플링 ③ 노멀밴드 ④ 유니버셜 엘보.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> (1) 부싱 (2) 커플링 (3) 노멀밴드 (4) 유니버셜 엘보</div>
+      <div class="memo"><strong>외울 것</strong> 부싱=박스 끝 피복 보호, 커플링=비고정관 접속, 노멀밴드=매입관 굽힘, 유니버셜엘보=노출관 연결·직각.</div>
+    </article>
+
+    <article class="q" id="q13">
+      <h3>13번 · 가닥수 · 자탐·프리액션설비 계통도 배선 가닥수</h3>
+      <p class="q-meta">배점 8</p>
+      <p class="q-summary">수신기와 프리액션밸브(SVP)가 그려진 계통도의 ①~⑧ 구간 배선 가닥 수. 감지기 공통선과 전원 공통선 분리, 발신기 단락 대비 조치, 수신기~SVP 사이 전화선 없음, 프리액션밸브 압력·탬퍼·솔레노이드 공통선 1가닥.</p>
+      <ol class="steps">
+        <li>감지기 회로 1개 = 회로+회로공통 2가닥, 2회로면 4가닥.</li>
+        <li>발신기·수신기 주선: 회로, 회로공통, 경종, 표시등, 공통(경종·표시등), 응답 = 6가닥.</li>
+        <li>프리액션 측: 압력스위치, 탬퍼스위치, 솔레노이드밸브, 공통 1가닥 = 4가닥. 사이렌+공통 2가닥.</li>
+        <li>SVP 구간 ⑧: 전원(+)(−), 감지기 A·B, 감지기공통, 사이렌, 압력스위치, 탬퍼스위치, 솔레노이드밸브 = 9가닥.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ① 2가닥(회로, 회로공통) ② 4가닥(회로·회로공통 ×2) ③ 6가닥(회로, 회로공통, 경종, 표시등, 공통, 응답) ④ 4가닥(회로2, 회로공통2) ⑤ 8가닥(4가닥×2) ⑥ 2가닥(사이렌, 공통) ⑦ 4가닥(압력, 탬퍼, 솔레노이드, 공통) ⑧ 9가닥(전원+·−, 감지기 A·B, 감지기공통, 사이렌, 압력, 탬퍼, 솔레노이드)</div>
+      <div class="memo"><strong>외울 것</strong> 전화선은 자탐 화재안전기준에서 삭제되어 제외. 감지기 공통선과 전원 공통선은 분리 계산. 다산에듀 Q&amp;A에서도 ⑬ '마' 구간 전화선 제외 확인.</div>
+    </article>
+
+    <article class="q" id="q14">
+      <h3>14번 · 서술 · 무선통신보조설비 용어 정의</h3>
+      <p class="q-summary">분배기, 분파기, 혼합기의 정의.</p>
+      <ol class="steps">
+        <li>분배기: 신호 전송로가 분기되는 곳에 설치, 임피던스 매칭과 신호 균등 분배 장치.</li>
+        <li>분파기: 서로 다른 주파수가 합성된 신호를 분리하는 장치.</li>
+        <li>혼합기: 2 이상의 입력신호를 원하는 비율로 조합해 출력하는 장치.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> (1) 전송로 분기 지점에서 임피던스 매칭·신호 균등 분배 장치 (2) 주파수 합성 신호를 분리하는 장치 (3) 2 이상 입력신호를 원하는 비율로 조합한 출력을 만드는 장치</div>
+      <div class="memo"><strong>외울 것</strong> 분배(나누기·임피던스), 분파(주파수 분리), 혼합(입력 조합)으로 키워드 구분.</div>
+    </article>
+
+    <article class="q" id="q15">
+      <h3>15번 · 시퀀스 · 상용·예비전원 자동 절환 시퀀스 완성</h3>
+      <p class="q-meta">배점 6</p>
+      <p class="q-summary">MCCB 투입 후 PB1 → MC1 여자·자기유지(MC1-a)·인터록(MC1-b) → 상용전원으로 전동기 M 회전, RL 점등. PB3 → 정지. 정전 시 PB2 → MC2 여자·자기유지(MC2-a)·인터록(MC2-b) → 예비전원으로 M 회전, GL 점등. PB4 → 정지.</p>
+      <ol class="steps">
+        <li>MC1 회로: 상용전원 퓨즈 다음에서 전원, PB1과 MC1-a를 병렬(자기유지), PB3·MC2-b(인터록)·THR1과 직렬로 MC1 코일. RL은 MC1 코일에 병렬.</li>
+        <li>MC2 회로: 예비전원 쪽에서 전원, PB2와 MC2-a를 병렬, PB4·MC1-b(인터록)·THR2와 직렬로 MC2 코일. GL은 MC2 코일에 병렬.</li>
+        <li>정전 중 MC2가 동작해야 하므로 MC2 회로 전원은 예비전원 쪽에서 받는다.</li>
+        <li>THR1·THR2는 각 전자접촉기 코일 회로에 직렬로 넣어 과부하 시 해당 접촉기를 떨어뜨린다.</li>
+      </ol>
+      <div class="formula">MC1 = (PB1 ∥ MC1-a) · PB3 · MC2-b · THR1 / MC2 = (PB2 ∥ MC2-a) · PB4 · MC1-b · THR2</div>
+      <div class="answer"><strong>답</strong> MC1 코일 회로: (PB1 ∥ MC1-a) 직렬 (PB3 · MC2-b · THR1), RL 병렬 / MC2 코일 회로: 예비전원에서 (PB2 ∥ MC2-a) 직렬 (PB4 · MC1-b · THR2), GL 병렬</div>
+      <div class="memo"><strong>외울 것</strong> 자기유지 a접점(병렬), 인터록 b접점(상대 코일 회로에 직렬), THR 직렬. MC2는 반드시 예비전원 측에서 전원.</div>
+    </article>
+
+    <article class="q" id="q16">
+      <h3>16번 · 계산 · 연축전지 셀 수·설페이션·가스</h3>
+      <p class="q-meta">배점 4</p>
+      <p class="q-summary">연축전지 정격용량 200Ah, 비상용 조명부하 6kW, 사용전압 100V, 공칭전압 2V/cell. (1) 여유 셀 1개 포함 셀 수 (2) 방전 방치·불순물 혼입 시 음극판 현상 (3) 그때 발생 가스.</p>
+      <ol class="steps">
+        <li>셀 수 = 100V ÷ 2V/cell = 50셀 + 여유 1셀 = 51셀.</li>
+        <li>음극판 황산납 굳음 = 설페이션 현상.</li>
+        <li>충전 시 물 분해로 수소가스 발생.</li>
+      </ol>
+      <div class="formula">셀 수 = 사용전압 / 공칭전압(2V) + 여유 1셀</div>
+      <div class="answer"><strong>답</strong> (1) 51 cell (2) 설페이션 현상 (3) 수소가스</div>
+      <div class="memo"><strong>외울 것</strong> 연축전지 공칭전압 2V/cell(알칼리 1.2V/cell). 여유 셀은 '1개'를 더한다.</div>
+    </article>
+
+    <article class="q" id="q17">
+      <h3>17번 · 단답 · P형 1급 수신기 경계구역 단자 명칭</h3>
+      <p class="q-meta">배점 4</p>
+      <p class="q-summary">P형 1급 수신기의 한 경계구역 결선도에서 ①~⑥ 단자의 명칭.</p>
+      <ol class="steps">
+        <li>① 경종 ② 경종 및 표시등 공통 ③ 표시등 ④ 회로 ⑤ 회로공통 ⑥ 응답.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ① 경종 ② 경종 및 표시등 공통 ③ 표시등 ④ 회로 ⑤ 회로공통 ⑥ 응답</div>
+      <div class="memo"><strong>외울 것</strong> P형 1급 단자 순서: 경종 – 경종·표시등 공통 – 표시등 – 회로 – 회로공통 – 응답.</div>
+    </article>
+
+    <article class="q" id="q18">
+      <h3>18번 · 시퀀스 · 논리식 간소화와 유·무접점 회로</h3>
+      <p class="q-meta">배점 8</p>
+      <p class="q-summary">Y = ABC + AB'C + ABC'를 간단히 하고, 접점이 가장 적은 유접점 시퀀스회로와 무접점 논리회로로 나타낸다.</p>
+      <ol class="steps">
+        <li>A를 공통으로 묶으면 A(BC + B'C + BC').</li>
+        <li>BC + B'C = C(B + B') = C, C + BC' = C + B = B + C.</li>
+        <li>따라서 Y = A(B + C).</li>
+        <li>유접점: A 접점에 B·C 병렬 회로를 직렬로 연결(접점 3개).</li>
+        <li>무접점: B·C를 OR 게이트에, 그 출력과 A를 AND 게이트에 입력.</li>
+      </ol>
+      <div class="formula">Y = ABC + AB'C + ABC' = A(BC + B'C + BC') = A(B + C)</div>
+      <div class="answer"><strong>답</strong> (1) Y = A(B + C) (2) A 접점 직렬 + (B ∥ C) 병렬 (3) B·C → OR → A와 AND</div>
+      <div class="memo"><strong>외울 것</strong> A를 묶고 흡수정리(C + BC' = B + C)로 정리. 유접점 접점 수 최소 = 3개.</div>
+    </article>
+
     <div class="pager">
-      <a href="2023-1.html">← 이전</a>
-      <a href="2023-4.html">다음 →</a>
+      <a href="2023-1.html">← 2023년 1회</a>
+      <a href="2023-4.html">2023년 4회 →</a>
     </div>
   </main>
-  <footer>공개 사이트에는 풀이·공식만 둔다.</footer>
+  <footer>공개 기출 복원 해설 기준 — 실제 시험지와 일부 수치·도면·순서가 다를 수 있다. 수치는 NFTC 203·504 현행 기준이 우선한다. 문제 원문·도면은 올리지 않는다.</footer>
 </body>
 </html>

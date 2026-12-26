@@ -10,29 +10,286 @@
   <header class="hero">
     <div class="wrap">
       <span class="badge">W5</span>
+      <span class="badge">18문항</span>
       <span class="badge">시행 2025-11-01</span>
+      <span class="badge">공개 기출 복원</span>
       <h1>2025년 3회 풀이</h1>
-      <p>로컬 PDF <code>소방설비기사_전기_실기기출_25년3회.pdf</code>를 옆에 둔다. 이 페이지는 아직 뼈대만 있다.</p>
+      <p>로컬 PDF <code>소방설비기사_전기_실기기출_25년3회.pdf</code>를 옆에 두고 푼다. 아래는 공개 기출 복원 기준의 풀이 18문항이다. 문제 원문은 올리지 않는다.</p>
     </div>
   </header>
   <nav class="toc">
     <div class="wrap">
       <a href="index.html">목차</a>
       <a href="index.html#cheatsheet">치트시트</a>
+      <a href="index.html#focus-2026">빈출 6대 영역</a>
       <a href="2023-1.html">2023-1</a>
       <a class="here" href="2025-3.html">2025년 3회</a>
     </div>
   </nav>
   <main>
-    <section>
-      <h2>이번 주차에 채움</h2>
-      <p class="stub">PDF를 먼저 풀고, 풀이는 이 회차 주차에 문항 순서대로 넣는다.<br>문제 원문은 올리지 않는다.</p>
+    <section id="source">
+      <h2>복원 기준 · 출처</h2>
+      <div class="warn">공개 기출 복원 기준 — 실제 시험지와 일부 수치·도면·순서가 다를 수 있으며, 개정 전 기준은 각 문항 메모에 표시했습니다.</div>
+      <p class="note">공개 기출 복원 기준 (18문항 전체 확보). 출처: 기출콕 2025년 3회 복원 <a href="https://gichulkok.com/sobang-seolbi-gisa-jeongi-silgi/2025-3">https://gichulkok.com/sobang-seolbi-gisa-jeongi-silgi/2025-3</a> (문항별 /2025-3/1 ~ /2025-3/18, 문제·정답·해설). 교차 확인: 도라이몬 25년 3회 실기 후기·복원 <a href="https://ddoongg.tistory.com/167">https://ddoongg.tistory.com/167</a> · 진스파파 2025년 3회 소방전기기사 실기 리스트 <a href="https://m.blog.naver.com/hoonarch/224063638621">https://m.blog.naver.com/hoonarch/224063638621</a>. 시행일은 기출콕 표기(2025.11.01) 기준이며, 2025년 제3회 기사 필답형 실기는 11.02(일)·11.08(토) 분산 시행(Q-net 공고)으로 후기 블로그(도라이몬)는 11.02 응시로 기록 — 실제 응시일 기준으로는 2025-11-02일 수 있음. 응시자 복원·재구성이므로 실제 시험과 수치·표현이 일부 다를 수 있음. 배점은 출처에 표시된 문항만 적고 나머지는 null.</p>
     </section>
+
+    <article class="q" id="q1">
+      <h3>1번 · 서술 · 제백효과(열전대식 감지기 원리)</h3>
+      <p class="q-meta">배점 4</p>
+      <p class="q-summary">열전대식 감지기의 동작 원리는 제백효과(Seebeck effect)로 설명된다. 제백효과가 무엇인지 설명하시오.</p>
+      <ol class="steps">
+        <li>서로 다른 두 금속을 접합하고 두 접합점에 온도차를 주면 열기전력이 생겨 회로에 전류가 흐르는 현상</li>
+      </ol>
+      <div class="answer"><strong>답</strong> 서로 다른 두 금속을 접합하고 두 접합점에 온도차를 주면 열기전력이 생겨 회로에 전류가 흐르는 현상</div>
+      <div class="memo"><strong>외울 것</strong> 제백효과 = 서로 다른 두 금속 접합 + 온도차 → 열기전력. 2024년 1회에도 출제(열전대식 감지기).</div>
+    </article>
+
+    <article class="q" id="q2">
+      <h3>2번 · 단답 · 소방시설 도시기호(연기감지기·통로유도등)</h3>
+      <p class="q-meta">배점 6</p>
+      <p class="q-summary">① S자 위에 가로선이 있고 오른쪽 아래에 I가 붙은 기호 ② S자 위에 가로선이 있고 오른쪽 아래에 P가 붙은 기호 ③ 직사각형 안에 오른쪽을 향한 화살표가 들어간 기호</p>
+      <ol class="steps">
+        <li>① 이온화식 스포트형 연기감지기</li>
+        <li>② 광전식 스포트형 연기감지기</li>
+        <li>③ 통로유도등</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ① 이온화식 스포트형 연기감지기 ② 광전식 스포트형 연기감지기 ③ 통로유도등</div>
+      <div class="memo"><strong>외울 것</strong> S = 연기감지기, 아래 첨자 I = 이온화식 / P = 광전식. 화살표가 들어간 기호는 피난구유도등이 아니라 통로유도등(신출 도시기호).</div>
+    </article>
+
+    <article class="q" id="q3">
+      <h3>3번 · 계산 · 보호도체 최소 단면적</h3>
+      <p class="q-meta">배점 4</p>
+      <p class="q-summary">보호장치 하나로 흘러들어갈 수 있다고 예상되는 고장전류 실효값 1300A, 보호도체 절연물의 상수 140, 보호장치의 순시차단시간 0.4초. 보호도체 단면적(mm², 2.5·4·6·10·16·25·35 중 선택)</p>
+      <ol class="steps">
+        <li>S ≥ √(I²t)/K = √(1300² × 0.4)/140</li>
+        <li>1300² × 0.4 = 676,000 → √676,000 ≈ 822.2</li>
+        <li>822.2 / 140 ≈ 5.87mm² → 규격 단면적 6mm² 선택</li>
+      </ol>
+      <div class="formula">S ≥ √(I²t)/K  (I: 고장전류 실효값, t: 차단시간, K: 도체·절연물 상수)</div>
+      <div class="answer"><strong>답</strong> 6 mm² (계산값 약 5.87mm² → 규격 상향)</div>
+      <div class="memo"><strong>외울 것</strong> 계산값을 그대로 쓰지 말고 규격 단면적(2.5, 4, 6, 10, 16, 25, 35)으로 올려 선택. 신출(전기공사) 유형.</div>
+    </article>
+
+    <article class="q" id="q4">
+      <h3>4번 · 빈칸 · 연기감지기 설치기준 빈칸(면적표·거리)</h3>
+      <p class="q-meta">배점 8</p>
+      <p class="q-summary">(1) 4m 미만: 1·2종 (①)m², 3종 (②)m² / 4m 이상 (③)m 미만: 1·2종 75m², 3종 불가 (2) 복도·통로 보행거리 (④)m(3종 (⑤)m), 계단·경사로 수직거리 (⑥)m(3종 (⑦)m)마다 (3) 벽·보로부터 (⑧)m 이상</p>
+      <ol class="steps">
+        <li>① 150 m²</li>
+        <li>② 50 m²</li>
+        <li>③ 20 m</li>
+        <li>④ 30 m</li>
+        <li>⑤ 20 m</li>
+        <li>⑥ 15 m</li>
+        <li>⑦ 10 m</li>
+        <li>⑧ 0.6 m</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ① 150m² ② 50m² ③ 20m ④ 30m ⑤ 20m ⑥ 15m ⑦ 10m ⑧ 0.6m</div>
+      <div class="memo"><strong>외울 것</strong> ① 150 ② 50 ③ 20 ④ 30 ⑤ 20 ⑥ 15 ⑦ 10 ⑧ 0.6.</div>
+    </article>
+
+    <article class="q" id="q5">
+      <h3>5번 · 계산 · 90m 복도 연기감지기 2종·3종 배치</h3>
+      <p class="q-summary">90m 길이로 구부러진 복도(세로 30m+가로 60m)에 연기감지기 2종과 3종을 각각 설치. 소방도시기호와 복도 끝~첫 감지기 거리, 감지기 상호간 설치간격[m]을 도면에 표기</p>
+      <ol class="steps">
+        <li>2종(30m마다): 90÷30 = 3개 → 양 끝 15m, 상호 30m (15-30-30-15)</li>
+        <li>3종(20m마다): 90÷20 = 4.5 → 5개 → 상호간 90÷5 = 18m, 양 끝 9m (9-18-18-18-18-9)</li>
+        <li>3종 조건: 끝에서 첫 감지기 10m 이내, 상호간 20m 이하 모두 충족</li>
+      </ol>
+      <div class="formula">n = ceil(L / 보행거리), 상호간격 = L/n, 양 끝 = 간격/2</div>
+      <div class="answer"><strong>답</strong> (1) 2종: 3개, 15m-30m-30m-15m (2) 3종: 5개, 9m-18m-18m-18m-18m-9m</div>
+      <div class="memo"><strong>외울 것</strong> 2종 30m마다 / 3종 20m마다. 3종은 5개 배치 시 끝 9m로 10m 이내 조건 만족.</div>
+    </article>
+
+    <article class="q" id="q6">
+      <h3>6번 · 빈칸 · 자동화재탐지설비·시각경보장치 배선기준</h3>
+      <p class="q-summary">(1) 전원회로는 (①)배선, 감지기회로를 뺀 나머지 배선은 (①)배선 또는 (②)배선 (2) 감지기회로에는 통전 확인용 (③) (3) P형·GP형 수신기 감지기회로 공통선 1개에 접속하는 경계구역은 (④)개 이하 (4) 감지기회로 전로저항 (⑤)Ω 이하, 종단 감지기 전압은 정격전압의 (⑥)% 이상</p>
+      <ol class="steps">
+        <li>① 내화</li>
+        <li>② 내열</li>
+        <li>③ 종단저항</li>
+        <li>④ 7개</li>
+        <li>⑤ 50 Ω</li>
+        <li>⑥ 80 %</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ① 내화 ② 내열 ③ 종단저항 ④ 7개 ⑤ 50Ω ⑥ 80%</div>
+      <div class="memo"><strong>외울 것</strong> 내화 / 내열 / 종단저항 / 7 / 50 / 80.</div>
+    </article>
+
+    <article class="q" id="q7">
+      <h3>7번 · 단답 · 차동식 분포형 감지기 3종</h3>
+      <p class="q-meta">배점 4</p>
+      <p class="q-summary">차동식 분포형 감지기에는 어떤 종류가 있는지 3가지</p>
+      <ol class="steps">
+        <li>공기관식 차동식 분포형 감지기</li>
+        <li>열전대식 차동식 분포형 감지기</li>
+        <li>열반도체식 차동식 분포형 감지기</li>
+      </ol>
+      <div class="answer"><strong>답</strong> 공기관식, 열전대식, 열반도체식 차동식 분포형 감지기</div>
+      <div class="memo"><strong>외울 것</strong> 공기관·열전대·열반도체. (참고: 산업기사 2025-3에는 공기관식 구성 4가지도 출제 — 접점·공기관·다이어프램·리크홀)</div>
+    </article>
+
+    <article class="q" id="q8">
+      <h3>8번 · 서술 · 축적기능 수신기 설치 대상 3가지</h3>
+      <p class="q-summary">일시적으로 생긴 열·연기·먼지 때문에 화재신호를 보낼 우려가 있는 장소는 축적기능이 있는 수신기를 설치해야 한다. 축적형 감지기를 두지 않은 경우 해당 장소 3가지</p>
+      <ol class="steps">
+        <li>지하층·무창층 등으로서 환기가 잘 되지 않는 장소</li>
+        <li>실내면적이 40m² 미만인 장소</li>
+        <li>감지기의 부착면과 실내 바닥과의 거리가 2.3m 이하인 장소</li>
+      </ol>
+      <div class="answer"><strong>답</strong> 지하층·무창층 등 환기 불량 장소 / 실내면적 40m² 미만 / 감지기 부착면~바닥 거리 2.3m 이하</div>
+      <div class="memo"><strong>외울 것</strong> NFTC 203 2.2.2 그대로. 축적형 감지기가 이미 설치된 장소는 제외.</div>
+    </article>
+
+    <article class="q" id="q9">
+      <h3>9번 · 빈칸 · 옥내소화전설비 감시제어반 기능</h3>
+      <p class="q-meta">배점 5</p>
+      <p class="q-summary">(1) 각 펌프 작동 여부를 알 수 있는 (①)과 (②)기능 (2) 수조·물올림수조가 (③)가 되면 표시등·음향으로 경보 (3) 압력스위치회로·저수위감시회로·개폐밸브 폐쇄확인회로마다 (④)시험과 (⑤)시험 가능</p>
+      <ol class="steps">
+        <li>① 표시등</li>
+        <li>② 음향경보</li>
+        <li>③ 저수위</li>
+        <li>④ 도통</li>
+        <li>⑤ 작동</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ① 표시등 ② 음향경보 ③ 저수위 ④ 도통 ⑤ 작동</div>
+      <div class="memo"><strong>외울 것</strong> 표시등 / 음향경보 / 저수위 / 도통 / 작동.</div>
+    </article>
+
+    <article class="q" id="q10">
+      <h3>10번 · 빈칸 · 옥내소화전설비 비상전원 기준</h3>
+      <p class="q-summary">(1) 상용전원회로는 (㉮)배선 (2) 층수 7층 이상·연면적 (㉯)m² 이상 / 지하층 바닥면적 합계 (㉰)m² 이상이면 비상전원 설치 (3) ㉱분 이상 유효 작동, 설치장소는 다른 장소와 (㉲), 실내 설치 시 (㉳) 설치</p>
+      <ol class="steps">
+        <li>㉮ 전용</li>
+        <li>㉯ 2,000 m²</li>
+        <li>㉰ 3,000 m²</li>
+        <li>㉱ 20 분</li>
+        <li>㉲ 방화구획</li>
+        <li>㉳ 비상조명등</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ㉮ 전용 ㉯ 2,000m² ㉰ 3,000m² ㉱ 20분 ㉲ 방화구획 ㉳ 비상조명등</div>
+      <div class="memo"><strong>외울 것</strong> 7층 이상 &amp; 2,000m² 이상 / 지하층 바닥면적 합계 3,000m² 이상 / 20분 이상 / 방화구획 / 비상조명등.</div>
+    </article>
+
+    <article class="q" id="q11">
+      <h3>11번 · 계산 · 조도계산 등기구 수(광속법)</h3>
+      <p class="q-meta">배점 5</p>
+      <p class="q-summary">가로 30m, 세로 25m 방재센터, 조명률 60%, 전광속 2400lm 40W 형광등, 바닥면 조도 150lx 이상, 층고 4m, 조명유지율 80%. 최소 등기구 수</p>
+      <ol class="steps">
+        <li>바닥면적 A = 30×25 = 750m², 감광보상율 D = 1/0.8 = 1.25</li>
+        <li>N = E·A·D / (F·U) = 150×750×1.25 / (2400×0.6) = 140,625 / 1,440 = 97.66</li>
+        <li>올림 → 98개</li>
+      </ol>
+      <div class="formula">N = E·A·D / (F·U)  (D = 1/유지율)</div>
+      <div class="answer"><strong>답</strong> 98개</div>
+      <div class="memo"><strong>외울 것</strong> 광속법 N = EAD/FU. 유지율의 역수 = 감광보상율.</div>
+    </article>
+
+    <article class="q" id="q12">
+      <h3>12번 · 계산 · 단상 2선식 전압강하 계수 a</h3>
+      <p class="q-meta">배점 5</p>
+      <p class="q-summary">단상 2선식 전압강하 식 e = aLI/(1000A)에 쓰이는 a 값. 연동선 고유저항 1/58 Ω·mm²/m, 경동선 도전율 97%</p>
+      <ol class="steps">
+        <li>a = 2 × 1000 / (58 × 0.97) = 2000 / 56.26</li>
+        <li>≈ 35.6</li>
+      </ol>
+      <div class="formula">e = 35.6LI/(1000A) [단상 2선·직류 2선] / 단상 3선·3상 4선 17.8 / 3상 3선 30.8</div>
+      <div class="answer"><strong>답</strong> 35.6</div>
+      <div class="memo"><strong>외울 것</strong> 단상 2선식은 왕로·귀로 2가닥 → 계수 2. 연동선 1/58에 경동선 도전율 97% 보정. 도전율 보정을 빼면 34.5가 되니 주의.</div>
+    </article>
+
+    <article class="q" id="q13">
+      <h3>13번 · 시퀀스 · 양수펌프 수동·자동 제어회로 완성·약호</h3>
+      <p class="q-meta">배점 7</p>
+      <p class="q-summary">옥상 탱크로 물을 퍼 올리는 양수펌프 제어회로. (1) 미완성 회로 완성 — 자동·수동 모두 가능, 자동은 저수위에서 FLS가 MC를 여자시켜 전동기 기동(RL 점등·GL 소등), 수동은 기동 버튼으로 MC 여자(RL 점등·GL 소등), 과부하·과열 시 THR 동작으로 정지(자동운전 중도 같음) (2) ① MCCB ② THR 명칭</p>
+      <ol class="steps">
+        <li>전환스위치 수동 쪽: 정지버튼 직렬 + [기동버튼 ∥ MC-a] 자기유지</li>
+        <li>자동 쪽: 저수위에서 닫히는 FLS 접점</li>
+        <li>두 회로 끝을 한 점에 모아 THR-b → 전자접촉기 MC 코일</li>
+        <li>RL은 MC 코일과 병렬로 점등, GL은 전원에서 갈라 MC-b 거쳐 정지 중 점등</li>
+        <li>(2) ① 배선용 차단기 ② 열동계전기</li>
+      </ol>
+      <div class="answer"><strong>답</strong> (1) 전환스위치(수동: 정지버튼 직렬+[기동버튼∥MC-a]) / (자동: FLS) → 공통 THR-b → MC 코일, RL=MC 병렬, GL=MC-b / (2) ① 배선용 차단기 ② 열동계전기</div>
+      <div class="memo"><strong>외울 것</strong> FLS = 저수위 검출 접점. GL은 MC-b로 정지 중에만 점등. THR은 자동·수동 공통으로 MC 코일을 끊음.</div>
+    </article>
+
+    <article class="q" id="q14">
+      <h3>14번 · 계산 · 경계구역 수(ㄷ자·ㄴ자 평면)</h3>
+      <p class="q-summary">(1) 가로 60m, 세로 40m, 폭 10m인 ㄷ자 평면 (2) 세로 60m, 가로 50m, 폭 10m인 ㄴ자 평면의 자동화재탐지설비 경계구역 수</p>
+      <ol class="steps">
+        <li>(1) 두 날개 60×10 = 600m² × 2 + 연결부 (40−20)×10 = 200m² → 합계 1,400m² → 1,400÷600 = 2.33 → 3경계구역</li>
+        <li>(2) 60×10 = 600m² + (50−10)×10 = 400m² → 합계 1,000m² → 1,000÷600 = 1.67 → 2경계구역</li>
+        <li>한 변 50m 조건: (1) 50×10 두 구역 + 40×10 한 구역 / (2) 50×10 두 구역으로 충족</li>
+      </ol>
+      <div class="formula">경계구역 수 = ceil(면적/600), 한 변 50m 이하</div>
+      <div class="answer"><strong>답</strong> (1) 3경계구역 (2) 2경계구역</div>
+      <div class="memo"><strong>외울 것</strong> 면적 600m² 이하와 한 변 50m 이하를 둘 다 확인.</div>
+    </article>
+
+    <article class="q" id="q15">
+      <h3>15번 · 단답 · 열감지기 내부 구조(차동식·보상식·정온식)</h3>
+      <p class="q-meta">배점 6</p>
+      <p class="q-summary">열감지기 내부 구조 그림의 ①, ②, ③에 해당하는 감지기 종류: ① 감열실 공기가 다이어프램을 밀어 접점이 닫히고 리크구멍·작동표시장치 ② 팽창계수가 큰/작은 두 금속판을 겹쳐 다이어프램 위에 얹음 ③ 접점과 바이메탈만 있음</p>
+      <ol class="steps">
+        <li>① 차동식 스포트형 감지기</li>
+        <li>② 보상식 스포트형 감지기</li>
+        <li>③ 정온식 스포트형 감지기</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ① 차동식 스포트형 감지기 ② 보상식 스포트형 감지기 ③ 정온식 스포트형 감지기</div>
+      <div class="memo"><strong>외울 것</strong> 리크구멍·다이어프램=차동식 / 팽창계수 다른 2금속판=보상식 / 바이메탈=정온식.</div>
+    </article>
+
+    <article class="q" id="q16">
+      <h3>16번 · 단답 · 하자보수 보증기간 2년 소방시설 6가지</h3>
+      <p class="q-meta">배점 6</p>
+      <p class="q-summary">소방시설공사업법 시행령에서 정한 하자보수 보증기간 중 2년에 해당하는 소방시설 6가지</p>
+      <ol class="steps">
+        <li>비상경보설비</li>
+        <li>비상방송설비</li>
+        <li>피난기구</li>
+        <li>유도등</li>
+        <li>비상조명등</li>
+        <li>무선통신보조설비</li>
+      </ol>
+      <div class="answer"><strong>답</strong> 비상경보설비, 비상방송설비, 피난기구, 유도등, 비상조명등, 무선통신보조설비</div>
+      <div class="memo"><strong>외울 것</strong> 3년: 자동소화장치, 옥내소화전설비, 스프링클러설비등, 물분무등소화설비, 옥외소화전설비, 자동화재탐지설비, 화재알림설비, 소화용수설비, 소화활동설비(무선통신보조설비 제외). 2025년 1월 개정으로 유도표지가 2년 대상에서 빠짐.</div>
+    </article>
+
+    <article class="q" id="q17">
+      <h3>17번 · 시퀀스 · 릴레이 접점회로 논리식·NAND 무접점회로</h3>
+      <p class="q-meta">배점 5</p>
+      <p class="q-summary">릴레이 접점회로: 위 세 접점(Ā·B·C̄) 병렬 묶음과 아래 세 접점(A·B̄·C) 병렬 묶음이 직렬. (1) 논리식 (2) NAND 게이트만 사용해 무접점회로로 그리기</p>
+      <ol class="steps">
+        <li>(1) Y = (Ā + B + C̄)(A + B̄ + C)</li>
+        <li>(2) B를 NAND로 반전 → (A, B̄, C) NAND → P / A·C를 먼저 NAND 반전 → (Ā, B, C̄) NAND → Q</li>
+        <li>P와 Q를 NAND로 묶고 그 출력을 다시 NAND로 반전 → Y (게이트 7개)</li>
+      </ol>
+      <div class="formula">Y = (Ā+B+C̄)(A+B̄+C)</div>
+      <div class="answer"><strong>답</strong> (1) (Ā+B+C̄)(A+B̄+C) (2) NAND 게이트 7개 구성 (입력 반전 3 + P·Q용 2 + 묶음 1 + 출력 반전 1)</div>
+      <div class="memo"><strong>외울 것</strong> 병렬 = OR, 직렬 = AND. NAND만으로 만들려면 이중 부정 사용.</div>
+    </article>
+
+    <article class="q" id="q18">
+      <h3>18번 · 빈칸 · 습식 스프링클러설비 작동 순서</h3>
+      <p class="q-meta">배점 5</p>
+      <p class="q-summary">화재발생 → (가) → 2차측 압력저하 → (나) → [배관 내 유수 → 소화수 방수, 그리고 (다) → 수신기 신호 / 배관 내 감압 → (라) → 펌프 기동 → 수신기 신호] → 수신기 신호 → (마). [보기]에서 골라 적기</p>
+      <ol class="steps">
+        <li>(가) 폐쇄형헤드 개방</li>
+        <li>(나) 습식밸브 개방</li>
+        <li>(다) 경보용 압력스위치(S/W) 작동</li>
+        <li>(라) 압력챔버 압력스위치(S/W) 작동</li>
+        <li>(마) 경보발생(사이렌 작동)</li>
+      </ol>
+      <div class="answer"><strong>답</strong> (가) 폐쇄형헤드 개방 (나) 습식밸브 개방 (다) 경보용 압력스위치(S/W) 작동 (라) 압력챔버 압력스위치(S/W) 작동 (마) 경보발생(사이렌 작동)</div>
+      <div class="memo"><strong>외울 것</strong> 배관 내 유수 → 경보용 압력스위치 작동 / 배관 내 감압 → 압력챔버 압력스위치 작동 → 펌프 기동.</div>
+    </article>
+
     <div class="pager">
-      <a href="2025-2.html">← 이전</a>
-      <a href="2026-1.html">다음 →</a>
+      <a href="2025-2.html">← 2025년 2회</a>
+      <a href="2026-1.html">2026년 1회 →</a>
     </div>
   </main>
-  <footer>공개 사이트에는 풀이·공식만 둔다.</footer>
+  <footer>공개 기출 복원 해설 기준 — 실제 시험지와 일부 수치·도면·순서가 다를 수 있다. 수치는 NFTC 203·504 현행 기준이 우선한다. 문제 원문·도면은 올리지 않는다.</footer>
 </body>
 </html>

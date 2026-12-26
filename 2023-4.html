@@ -10,29 +10,268 @@
   <header class="hero">
     <div class="wrap">
       <span class="badge">W2</span>
+      <span class="badge">18문항</span>
       <span class="badge">시행 2023-11-11</span>
+      <span class="badge">공개 기출 복원</span>
       <h1>2023년 4회 풀이</h1>
-      <p>로컬 PDF <code>2023 소방설비기사(전기) 4회 실기.pdf</code>를 옆에 둔다. 이 페이지는 아직 뼈대만 있다.</p>
+      <p>로컬 PDF <code>2023 소방설비기사(전기) 4회 실기.pdf</code>를 옆에 두고 푼다. 아래는 공개 기출 복원 기준의 풀이 18문항이다. 문제 원문은 올리지 않는다.</p>
     </div>
   </header>
   <nav class="toc">
     <div class="wrap">
       <a href="index.html">목차</a>
       <a href="index.html#cheatsheet">치트시트</a>
+      <a href="index.html#focus-2026">빈출 6대 영역</a>
       <a href="2023-1.html">2023-1</a>
       <a class="here" href="2023-4.html">2023년 4회</a>
     </div>
   </nav>
   <main>
-    <section>
-      <h2>이번 주차에 채움</h2>
-      <p class="stub">PDF를 먼저 풀고, 풀이는 이 회차 주차에 문항 순서대로 넣는다.<br>문제 원문은 올리지 않는다.</p>
+    <section id="source">
+      <h2>복원 기준 · 출처</h2>
+      <div class="warn">공개 기출 복원 기준 — 실제 시험지와 일부 수치·도면·순서가 다를 수 있으며, 개정 전 기준은 각 문항 메모에 표시했습니다.</div>
+      <p class="note">공개 기출 복원 기준. 18문항 전부 확보. 출처: 기출콕 <a href="https://gichulkok.com/sobang-seolbi-gisa-jeongi-silgi/2023-4">https://gichulkok.com/sobang-seolbi-gisa-jeongi-silgi/2023-4</a> (문항별 1~18 페이지, 배점·정답·해설), ybgray 티스토리 <a href="https://ybgray.tistory.com/300">https://ybgray.tistory.com/300</a> (교차 확인).</p>
     </section>
+
+    <article class="q" id="q1">
+      <h3>1번 · 계산 · 극수변환 유도전동기 저속측 극수·정격출력</h3>
+      <p class="q-meta">배점 8</p>
+      <p class="q-summary">극수변환식 3상 농형 유도전동기. 고속측 4극·정격출력 90kW, 저속측은 고속측 속도의 1/3로 운전, 슬립과 정격토크는 양측 동일. 저속측의 극수와 정격출력.</p>
+      <ol class="steps">
+        <li>동기속도 Ns = 120f/P → 같은 주파수에서 극수 P는 속도에 반비례. 속도가 1/3이면 극수는 3배 → 4×3 = 12극.</li>
+        <li>정격토크가 같으면 출력 P = T×ω이므로 속도에 비례 → 90kW × 1/3 = 30kW.</li>
+      </ol>
+      <div class="formula">Ns = 120f/P, P = T·ω</div>
+      <div class="answer"><strong>답</strong> (1) 12극 (2) 30kW</div>
+      <div class="memo"><strong>외울 것</strong> 속도 1/3 → 극수 3배·출력 1/3. 토크 일정이면 출력은 속도에 비례.</div>
+    </article>
+
+    <article class="q" id="q2">
+      <h3>2번 · 단답 · 20m 이상 높이에 설치 가능한 감지기</h3>
+      <p class="q-meta">배점 4</p>
+      <p class="q-summary">거실 바닥에서 높이가 20m 이상인 장소에 설치할 수 있는 감지기 두 가지.</p>
+      <ol class="steps">
+        <li>① 불꽃감지기.</li>
+        <li>② 광전식(분리형·공기흡입형) 중 아날로그방식 감지기.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ① 불꽃감지기 ② 광전식(분리형, 공기흡입형) 중 아날로그방식</div>
+      <div class="memo"><strong>외울 것</strong> 20m 이상 = 불꽃 + 광전식 아날로그(분리형·공기흡입형).</div>
+    </article>
+
+    <article class="q" id="q3">
+      <h3>3번 · 단답 · 누설동축케이블 표시기호 해석</h3>
+      <p class="q-meta">배점 6</p>
+      <p class="q-summary">LCX-FR-SS-20D-146 표시에서 ①~⑦에 해당하는 명칭을 보기에서 고른다.</p>
+      <ol class="steps">
+        <li>LCX=누설동축케이블, FR=난연성(내열성), SS=자기지지.</li>
+        <li>20=절연체 외경, D=특성임피던스.</li>
+        <li>14=사용주파수, 6=결합손실표시.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ① 누설동축케이블 ② 난연성(내열성) ③ 자기지지 ④ 절연체 외경 ⑤ 특성임피던스 ⑥ 사용주파수 ⑦ 결합손실표시</div>
+      <div class="memo"><strong>외울 것</strong> LCX-FR-SS-외경-D(임피던스)-주파수-결합손실 순서로 외운다.</div>
+    </article>
+
+    <article class="q" id="q4">
+      <h3>4번 · 단답 · 착공신고 면제 긴급 교체·보수 대상 소방시설</h3>
+      <p class="q-meta">배점 3</p>
+      <p class="q-summary">고장·파손 등으로 작동할 수 없는 소방시설을 긴급히 교체·보수할 때 착공신고를 하지 않을 수 있는 대상 세 가지.</p>
+      <ol class="steps">
+        <li>수신반, 소화펌프, 동력(감시)제어반.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> 수신반, 소화펌프, 동력(감시)제어반</div>
+      <div class="memo"><strong>외울 것</strong> 긴급 교체·보수 신고 면제 3종: 수신반·소화펌프·동력(감시)제어반.</div>
+    </article>
+
+    <article class="q" id="q5">
+      <h3>5번 · 물량산출 · 자탐 배선도 로크너트·부싱 수량과 가닥수</h3>
+      <p class="q-summary">자동화재탐지설비 배선 공사 도면. 각 실 이중천장 없음, 16mm 후강스틸전선관 콘크리트 매입. (1) 로크너트·부싱 소요 개수 (2) 감지기~발신기 구간 배선 가닥수.</p>
+      <ol class="steps">
+        <li>전선관 인출개소를 세면 22개소.</li>
+        <li>로크너트는 인출개소당 2개 → 22×2 = 44개. 부싱은 인출개소당 1개 → 22개.</li>
+        <li>감지기 회로는 송배선식 → 한 줄 구간은 2가닥(회로·공통).</li>
+        <li>왼쪽·오른쪽 실 아래 줄에서 가운데 벽 쪽 막다른 감지기 구간만 들어갔다 나오므로 4가닥.</li>
+      </ol>
+      <div class="formula">로크너트 = 인출개소×2, 부싱 = 인출개소×1</div>
+      <div class="answer"><strong>답</strong> (1) 로크너트 44개, 부싱 22개 (2) 막다른 감지기 구간 4가닥, 나머지 구간 2가닥</div>
+      <div class="memo"><strong>외울 것</strong> 로크너트는 부싱 수의 2배. 송배선식이므로 되돌아 나오는 끝 구간만 4가닥.</div>
+    </article>
+
+    <article class="q" id="q6">
+      <h3>6번 · 설치기준 · 광원점등방식 피난유도선 설치기준</h3>
+      <p class="q-meta">배점 5</p>
+      <p class="q-summary">유도등·유도표지 관련, 광원점등방식 피난유도선의 설치기준을 쓴다(2023-2 7번 반복 출제).</p>
+      <ol class="steps">
+        <li>구획된 각 실에서 주출입구 또는 비상구까지 설치.</li>
+        <li>피난유도표시부는 바닥에서 1m 이하 또는 바닥면에, 50cm 이내 간격으로 연속 설치(곤란하면 1m 이내).</li>
+        <li>수신기 화재신호·수동조작으로 광원 점등, 비상전원 상시 충전 유지.</li>
+        <li>바닥 설치부는 매립, 피난유도제어부는 바닥 0.8m 이상 1.5m 이하.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> 각 실~주출입구/비상구 설치 · 표시부 바닥 1m 이하 또는 바닥면에 50cm 이내 간격(곤란 시 1m) · 수신기 화재신호·수동조작으로 점등 · 비상전원 상시 충전 · 바닥부 매립 · 제어부 0.8~1.5m</div>
+      <div class="memo"><strong>외울 것</strong> 2023년 2회와 같은 문항 반복. 숫자(1m·50cm·0.8~1.5m)와 매립을 세트로 암기.</div>
+    </article>
+
+    <article class="q" id="q7">
+      <h3>7번 · 설치기준 · 유도등·비상조명등 비상전원 60분 대상</h3>
+      <p class="q-meta">배점 4</p>
+      <p class="q-summary">유도등 및 비상조명등에 비상전원을 둘 때 60분 이상 작동을 유지해야 하는 특정소방대상물 두 가지.</p>
+      <ol class="steps">
+        <li>지하층을 제외한 층수가 11층 이상인 층.</li>
+        <li>지하층 또는 무창층으로 용도가 도매시장·소매시장·여객자동차터미널·지하역사·지하상가.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ① 지하층을 제외한 층수 11층 이상 ② 지하층 또는 무창층으로서 도매시장·소매시장·여객자동차터미널·지하역사·지하상가</div>
+      <div class="memo"><strong>외울 것</strong> 일반 20분, 위 대상은 60분. '11층 이상(지하 제외)' + '지하·무창 + 시장·터미널·지하역사·지하상가'.</div>
+    </article>
+
+    <article class="q" id="q8">
+      <h3>8번 · 빈칸 · 감지기 설치 제외 장소 빈칸</h3>
+      <p class="q-meta">배점 8</p>
+      <p class="q-summary">자동화재탐지설비·시각경보장치의 감지기 설치 제외 장소 기준 빈칸 8개.</p>
+      <ol class="steps">
+        <li>천장·반자 높이 20m 이상(적응성 있는 감지기 제외), 기류로 화재발생을 감지 못하는 곳.</li>
+        <li>부식성가스 체류 장소, 고온도 및 저온도, 목욕실·욕조·샤워 화장실.</li>
+        <li>파이프덕트 등 2개 층마다 방화구획 또는 수평단면적 5㎡ 이하.</li>
+        <li>먼지·가루·수증기 다량(연기감지기 한함), 프레스·주조공장 등 화재 발생 위험이 적은 장소.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ① 20m ② 화재발생 ③ 부식성가스 ④ 저온도 ⑤ 2개 ⑥ 5㎡ ⑦ 수증기 ⑧ 화재발생의 위험이 적은 장소</div>
+      <div class="memo"><strong>외울 것</strong> 2026.3.1 시행 NFTC 203 개정으로 제외 장소 조항이 손질되었을 수 있으니 최신 기준 대조. 숫자 20m·2개층·5㎡.</div>
+    </article>
+
+    <article class="q" id="q9">
+      <h3>9번 · 빈칸 · 이산화탄소 소화설비 음향경보장치 기준 빈칸</h3>
+      <p class="q-meta">배점 4</p>
+      <p class="q-summary">CO2 소화설비 음향경보장치 설치기준 빈칸 4개.</p>
+      <ol class="steps">
+        <li>수동식 기동장치: 조작 과정에서 경보.</li>
+        <li>자동식 기동장치: 화재감지기와 연동하여 자동으로 경보.</li>
+        <li>소화약제 방출개시 후 1분 이상 경보 계속.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ① 수동식 ② 자동식 ③ 자동 ④ 1분 이상</div>
+      <div class="memo"><strong>외울 것</strong> 가스계 소화설비 음향경보는 방출개시 후 1분 이상. (확성기 수평거리 25m 이하는 2024-2 8번 참고)</div>
+    </article>
+
+    <article class="q" id="q10">
+      <h3>10번 · 설치기준 · 무선통신보조설비 증폭기 기준</h3>
+      <p class="q-meta">배점 5</p>
+      <p class="q-summary">(1) 증폭기 전원의 종류와 배선 방법 (2) 전면에 두는 것 2가지 (3) 비상전원 용량.</p>
+      <ol class="steps">
+        <li>상용전원: 축전지설비, 전기저장장치 또는 교류전압의 옥내 간선. 전원까지의 배선은 전용.</li>
+        <li>전면에 표시등과 전압계.</li>
+        <li>비상전원은 30분 이상 유효하게 작동.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> (1) 상용전원=축전지설비·전기저장장치 또는 교류전압의 옥내간선, 전원까지의 배선은 전용 (2) 표시등, 전압계 (3) 30분 이상</div>
+      <div class="memo"><strong>외울 것</strong> 증폭기 비상전원 30분. 전면 표시등·전압계.</div>
+    </article>
+
+    <article class="q" id="q11">
+      <h3>11번 · 빈칸 · 자탐·시각경보장치 배선 기준 빈칸</h3>
+      <p class="q-meta">배점 5</p>
+      <p class="q-summary">감지기회로 배선의 전자파 차폐, 송배선식, 절연저항, 전로저항, 종단 감지기 전압 빈칸 6개.</p>
+      <ol class="steps">
+        <li>아날로그·R형 수신기용 배선은 전자파의 방해를 받지 않게, 일반배선은 내화 또는 내열배선.</li>
+        <li>감지기 사이 회로는 송배선식.</li>
+        <li>절연저항: 1경계구역마다 직류 250V 절연저항측정기로 0.1MΩ 이상.</li>
+        <li>감지기회로 전로저항 50Ω 이하, 종단 감지기 전압은 정격전압의 80% 이상.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ① 전자파 ② 송배선식 ③ 직류 250V ④ 0.1MΩ ⑤ 50Ω 이하 ⑥ 80%</div>
+      <div class="memo"><strong>외울 것</strong> DC 250V·0.1MΩ·50Ω·80% 4종 세트.</div>
+    </article>
+
+    <article class="q" id="q12">
+      <h3>12번 · 서술 · 경보설비의 정의와 종류</h3>
+      <p class="q-summary">(1) 경보설비의 정의 (2) 경보설비의 종류 10가지.</p>
+      <ol class="steps">
+        <li>정의: 화재가 발생한 사실을 통보하는 기계·기구 또는 설비.</li>
+        <li>종류 10: 단독경보형 감지기, 비상경보설비, 자동화재탐지설비, 시각경보기, 화재알림설비, 비상방송설비, 자동화재속보설비, 통합감시시설, 누전경보기, 가스누설경보기.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> (1) 화재발생 사실을 통보하는 기계·기구 또는 설비 (2) 단독경보형감지기·비상경보설비·자동화재탐지설비·시각경보기·화재알림설비·비상방송설비·자동화재속보설비·통합감시시설·누전경보기·가스누설경보기</div>
+      <div class="memo"><strong>외울 것</strong> 10종을 '단·비·자·시·화·비·자·통·누·가'로 묶어 외운다(비상경보설비와 비상방송설비 구분).</div>
+    </article>
+
+    <article class="q" id="q13">
+      <h3>13번 · 시퀀스 · 교차회로 논리식·무접점 회로·진리표</h3>
+      <p class="q-meta">배점 5</p>
+      <p class="q-summary">CO2 소화설비 자동식 기동장치의 감지기 A·B를 교차회로방식으로 설치. 출력 C. (1) 논리식 (2) 무접점 회로 (3) 진리표 C값.</p>
+      <ol class="steps">
+        <li>교차회로는 A·B 두 감지기가 모두 작동해야 출력 → 논리곱 C = A·B.</li>
+        <li>무접점 회로: A·B를 입력으로 하는 AND 게이트 1개, 출력 C.</li>
+        <li>진리표: (0,0)→0, (0,1)→0, (1,0)→0, (1,1)→1.</li>
+      </ol>
+      <div class="formula">C = A·B (AND)</div>
+      <div class="answer"><strong>답</strong> (1) C = A·B (2) AND 게이트 1개 (3) ① 0 ② 0 ③ 0 ④ 1</div>
+      <div class="memo"><strong>외울 것</strong> 교차회로 = 방호구역 내 2 이상 감지기회로 중 인접 2 이상 동작 시 작동 → AND.</div>
+    </article>
+
+    <article class="q" id="q14">
+      <h3>14번 · 단답 · 정온식 스포트형 감지기 열감지방식 5가지</h3>
+      <p class="q-meta">배점 5</p>
+      <p class="q-summary">정온식 스포트형 감지기의 열감지방식 다섯 가지.</p>
+      <ol class="steps">
+        <li>① 바이메탈의 활곡·반전 ② 금속의 팽창계수차 ③ 액체(기체)의 팽창 ④ 가용절연물 ⑤ 감열반도체소자.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> 바이메탈의 활곡·반전 / 금속의 팽창계수차 / 액체(기체)의 팽창 / 가용절연물 / 감열반도체소자</div>
+      <div class="memo"><strong>외울 것</strong> 다섯 방식의 키워드만 쓰면 된다.</div>
+    </article>
+
+    <article class="q" id="q15">
+      <h3>15번 · 가닥수 · 옥내소화전함+발신기 세트 가닥수·수신기 회로수·음향장치</h3>
+      <p class="q-meta">배점 9</p>
+      <p class="q-summary">옥내소화전함에 발신기 세트를 추가한 도면. 가압송수장치는 기동용 수압개폐방식, 발신기 단락 대비 조치. (1) ①~⑥ 배선 가닥수 (2) 수신기 회로 수 (3) 음향장치 정격전압 %·1m에서 dB.</p>
+      <ol class="steps">
+        <li>발신기 세트+옥내소화전함: 회로, 회로공통, 경종, 표시등, 공통(경종·표시등), 응답, 기동확인표시등 2가닥.</li>
+        <li>도면 ①~⑥ = 9, 10, 14, 16, 12, 8가닥 (세부: ① 회로2·회로공통·경종·표시등·공통·응답·기동확인표시등2).</li>
+        <li>발신기 세트 23개(7+8+8) → 23회로 → 5회로 단위 수신기 25회로용.</li>
+        <li>음향장치: 정격전압의 80%에서 음향, 중심 1m에서 90dB 이상.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> (1) ① 9 ② 10 ③ 14 ④ 16 ⑤ 12 ⑥ 8가닥 (2) 25회로용 (3)① 80% (3)② 90dB 이상</div>
+      <div class="memo"><strong>외울 것</strong> 가닥수 구성: 회로 n + 회로공통 + 경종 + 표시등 + 공통(경종·표시등) + 응답 + 기동확인표시등 2. 수신기 회로는 5단위. 음향장치 80%·90dB.</div>
+    </article>
+
+    <article class="q" id="q16">
+      <h3>16번 · 계산 · 최대전력전달 조건과 최대전력</h3>
+      <p class="q-meta">배점 4</p>
+      <p class="q-summary">중계기 회로에서 내부저항 Rs와 부하저항 RL이 직렬. (1) RL에 최대전력이 걸리는 조건식 (2) 최대전력 식.</p>
+      <ol class="steps">
+        <li>I = Vs/(Rs+RL), P = I²RL. RL에 대해 미분해 0이 되는 조건이 RL = Rs.</li>
+        <li>이때 I = Vs/(2Rs) → Pmax = (Vs/2Rs)² × Rs = Vs²/(4Rs).</li>
+      </ol>
+      <div class="formula">RL = Rs, Pmax = Vs² / (4Rs)</div>
+      <div class="answer"><strong>답</strong> (1) Rs = RL (2) Pmax = Vs²/(4Rs)</div>
+      <div class="memo"><strong>외울 것</strong> 내부저항과 부하저항이 같을 때 최대전력. 4Rs로 나누는 것을 기억.</div>
+    </article>
+
+    <article class="q" id="q17">
+      <h3>17번 · 시퀀스 · Y-Δ 기동 시퀀스 회로</h3>
+      <p class="q-meta">배점 5</p>
+      <p class="q-summary">3상 농형 유도전동기 Y-Δ 기동 시퀀스. (1) Y-Δ 기동 이유 (2) 기호 ①·②의 우리말 명칭 (3) Y-Δ 결선과 시퀀스 회로 완성.</p>
+      <ol class="steps">
+        <li>(1) 기동 시 Y결선으로 기동전류를 줄인다(Δ 기동전류의 1/3).</li>
+        <li>(2) ① 열동계전기 b접점(THR-b), ② 한시동작 순시복귀 a접점(타이머 a접점).</li>
+        <li>(3) MCD 주접점을 MB 상·하단 세 단자에 서로 다른 상끼리 엇갈리게 Δ 결선.</li>
+        <li>MCY 코일 앞에는 타이머 한시동작 b접점(T-b)과 MCD b접점을 직렬로 넣는다. 설정시간 후 T-b가 열려 MCY 소자, 타임 a접점으로 MCD 여자. MCY·MCD에 서로 b접점 인터록.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> (1) 기동전류 최소화 (2) ① 열동계전기 b접점 ② 한시동작 순시복귀 a접점 (3) MCD 주접점을 Δ 결선, MCY 코일 앞에 T-b와 MCD-b 직렬</div>
+      <div class="memo"><strong>외울 것</strong> Y 기동전류는 Δ의 1/3. 시퀀스 순서: PB1 → MCY+T → (T-b 열림) MCY 소자 → (T-a 닫힘) MCD 여자.</div>
+    </article>
+
+    <article class="q" id="q18">
+      <h3>18번 · 계산 · 감지기 설치 수량과 배치</h3>
+      <p class="q-meta">배점 8</p>
+      <p class="q-summary">자탐 배치도. 각 실 이중천장 없음, 부착높이 3.4m, 내화구조. 차동식 스포트형 1종 90㎡당 1개, 복도 연기감지기 2종 보행거리 30m마다 1개. A(10×20) B(30×18) C(32×10) D(10×10) 실별 감지기 수와 보행거리 50m 복도의 연기감지기 수, 배치.</p>
+      <ol class="steps">
+        <li>면적÷90을 올림: A 200/90=2.22→3개, B 540/90=6개, C 320/90=3.56→4개, D 100/90=1.11→2개.</li>
+        <li>복도 50m÷30m=1.67→올림 2개.</li>
+        <li>배치는 벽·보에서 0.6m 이상 떨어지고 감지기 사이를 고르게.</li>
+      </ol>
+      <div class="formula">감지기 수 = ceil(면적/90) · 복도 연기감지기 = ceil(보행거리/30)</div>
+      <div class="answer"><strong>답</strong> (1) A 3개, B 6개, C 4개, D 2개 (2) 2개 (3) 각 실에 고르게, 복도 연기감지기 2개를 30m 이하 간격·벽 0.6m 이상 이격</div>
+      <div class="memo"><strong>외울 것</strong> 부착높이 4m 미만 내화구조 → 차동식 1종 90㎡. 소수는 항상 올림.</div>
+    </article>
+
     <div class="pager">
-      <a href="2023-2.html">← 이전</a>
-      <a href="2024-1.html">다음 →</a>
+      <a href="2023-2.html">← 2023년 2회</a>
+      <a href="2024-1.html">2024년 1회 →</a>
     </div>
   </main>
-  <footer>공개 사이트에는 풀이·공식만 둔다.</footer>
+  <footer>공개 기출 복원 해설 기준 — 실제 시험지와 일부 수치·도면·순서가 다를 수 있다. 수치는 NFTC 203·504 현행 기준이 우선한다. 문제 원문·도면은 올리지 않는다.</footer>
 </body>
 </html>

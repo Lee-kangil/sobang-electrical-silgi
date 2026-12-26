@@ -10,29 +10,278 @@
   <header class="hero">
     <div class="wrap">
       <span class="badge">W3</span>
+      <span class="badge">18문항</span>
       <span class="badge">시행 2024-10-19</span>
+      <span class="badge">공개 기출 복원</span>
       <h1>2024년 3회 풀이</h1>
-      <p>로컬 PDF <code>2024 소방설비기사(전기) 3회 실기.pdf</code>를 옆에 둔다. 이 페이지는 아직 뼈대만 있다.</p>
+      <p>로컬 PDF <code>2024 소방설비기사(전기) 3회 실기.pdf</code>를 옆에 두고 푼다. 아래는 공개 기출 복원 기준의 풀이 18문항이다. 문제 원문은 올리지 않는다.</p>
     </div>
   </header>
   <nav class="toc">
     <div class="wrap">
       <a href="index.html">목차</a>
       <a href="index.html#cheatsheet">치트시트</a>
+      <a href="index.html#focus-2026">빈출 6대 영역</a>
       <a href="2023-1.html">2023-1</a>
       <a class="here" href="2024-3.html">2024년 3회</a>
     </div>
   </nav>
   <main>
-    <section>
-      <h2>이번 주차에 채움</h2>
-      <p class="stub">PDF를 먼저 풀고, 풀이는 이 회차 주차에 문항 순서대로 넣는다.<br>문제 원문은 올리지 않는다.</p>
+    <section id="source">
+      <h2>복원 기준 · 출처</h2>
+      <div class="warn">공개 기출 복원 기준 — 실제 시험지와 일부 수치·도면·순서가 다를 수 있으며, 개정 전 기준은 각 문항 메모에 표시했습니다.</div>
+      <p class="note">공개 기출 복원 기준 (18문항 전체 확보). 출처: 기출콕 2024년 3회 복원 페이지 <a href="https://gichulkok.com/sobang-seolbi-gisa-jeongi-silgi/2024-3">https://gichulkok.com/sobang-seolbi-gisa-jeongi-silgi/2024-3</a> 및 문항별 페이지 /2024-3/1 ~ /2024-3/18 (문제·정답·해설 수록). 시행일 2024.10.19. 문제가 공개되지 않는 시험이라 응시자 복원·재구성 내용이며, 실제 시험과 수치·표현이 일부 다를 수 있음. 배점은 출처에 표시된 문항만 적고 나머지는 null.</p>
     </section>
+
+    <article class="q" id="q1">
+      <h3>1번 · 시퀀스 · 유도전동기 제어회로 완성·THR 동작 조건</h3>
+      <p class="q-summary">MCCB, 전자접촉기 MC, 기동표시등 GL, 정지표시등 RL, ON/OFF 푸시버튼, 열동계전기 THR로 구성된 유도전동기 제어회로. (1) 제어회로의 미완성 부분을 완성하시오. (2) 열동계전기가 동작하는 경우를 3가지 쓰시오.</p>
+      <ol class="steps">
+        <li>(1) 전원 측에서 THR의 b접점과 정지 버튼(PB-OFF) b접점을 직렬로 연결</li>
+        <li>기동 버튼(PB-ON) a접점과 MC-a 접점을 병렬 접속해 MC 코일을 거쳐 전원으로 복귀 (자기유지)</li>
+        <li>MC-a 접점으로 기동표시등 GL, MC-b 접점으로 정지표시등 RL을 접속 — 전원 투입 시 RL 점등, 기동 시 GL 점등·RL 소등, 정지/THR 동작 시 초기 상태 복귀</li>
+        <li>(2) ① 전동기에 과부하 전류가 흐를 때 ② 열동계전기 단자 접촉이 불량해 과열될 때 ③ 전류조정 다이얼을 적정 전류보다 낮게 설정했을 때</li>
+      </ol>
+      <div class="answer"><strong>답</strong> (1) THR-b·PB-OFF를 직렬, PB-ON과 MC-a를 병렬로 MC 코일 연결, MC-a→GL, MC-b→RL (2) 과부하 전류 / 단자 접촉불량 발열 / 전류조정 다이얼 저설정</div>
+      <div class="memo"><strong>외울 것</strong> 자기유지 = 기동 a접점에 MC-a 접점을 병렬, 정지는 b접점 직렬. THR은 바이메탈이 휘어 b접점을 열어 MC 코일 전원을 차단.</div>
+    </article>
+
+    <article class="q" id="q2">
+      <h3>2번 · 설치기준 · 광전식 감지기 작동원리·설치장소</h3>
+      <p class="q-meta">배점 8</p>
+      <p class="q-summary">(1) 산란광을 이용하는 스포트형은 어떤 현상으로 화재를 알아내는지 (2) 분리형인 감광식은 어떤 변화로 알아내는지 (3) 스포트형 광전식 감지기를 두어야 하는 장소를 6가지</p>
+      <ol class="steps">
+        <li>(1) 연기 입자에 의한 빛의 난반사로 수광부에 들어오는 빛의 양이 늘어나는 것을 감지</li>
+        <li>(2) 연기 입자에 의해 수광부에 도달하는 빛의 양이 줄어드는 것(감광)을 감지</li>
+        <li>(3) 회의실·응접실·휴게실·노래연습실·오락실·다방·음식점·대합실 등 객실 / 집회장·연회장 / 호텔 객실·여관·수면실 / 복도·통로 / 로비·교회·관람장·옥탑 기계실 / 계단·경사로 / 전화기기실·통신기기실·전산실·기계제어실</li>
+      </ol>
+      <div class="answer"><strong>답</strong> (1) 연기 입자에 의한 난반사로 수광량이 늘어나는 현상 (2) 연기 입자로 수광량이 줄어드는 변화 (3) 위 6가지 장소</div>
+      <div class="memo"><strong>외울 것</strong> 산란광식=수광량 증가 / 감광식(분리형)=수광량 감소. 설치장소는 연기 체류·취침·먼지·바람·원거리 이동·훈소 우려로 묶어 암기. 2026.3.1 시행 NFTC 203 개정: 지하주차장 전기차 충전구역은 아날로그식 연기감지기 의무(2.4.2.6), 지하주차장 보 깊이 30cm 이상 등이면 보로 구획된 부분마다 1개 이상(2.4.3.2).</div>
+    </article>
+
+    <article class="q" id="q3">
+      <h3>3번 · 단답 · 누전경보기 기준(감도조정·개폐시험·절연저항)</h3>
+      <p class="q-summary">누전경보기에 대하여 (1) 감도조정장치로 조정할 수 있는 범위의 최대값 (2) 전로개폐시험에서 경계전로를 반복 개폐하는 횟수 (3) DC 500V 절연저항계로 재어 5MΩ 이상이어야 하는 대상 3가지</p>
+      <ol class="steps">
+        <li>(1) 감도조정장치 조정범위 최대값 = 1A</li>
+        <li>(2) 경계전로를 반복 개폐하는 횟수 = 5회</li>
+        <li>(3) 1차권선과 2차권선 사이 / 1차권선과 외부금속부 사이 / 2차권선과 외부금속부 사이의 절연저항</li>
+      </ol>
+      <div class="answer"><strong>답</strong> (1) 1A (2) 5회 (3) 1차권선-2차권선 사이, 1차권선-외부금속부 사이, 2차권선-외부금속부 사이의 절연저항</div>
+      <div class="memo"><strong>외울 것</strong> 누전경보기 감도조정 최대 1A, 전로개폐시험 5회. 변류기 1차·2차·외부금속부 상호간 절연저항(직류 500V 절연저항계로 5MΩ 이상).</div>
+    </article>
+
+    <article class="q" id="q4">
+      <h3>4번 · 빈칸 · 단독경보형 감지기 설치기준</h3>
+      <p class="q-summary">각 실마다 설치하되 바닥면적 (①)m²를 넘으면 (②)m²마다 (③)개 이상. 이웃한 실의 바닥면적이 각각 (④)m² 미만이고 벽 윗부분이 트여 공기가 오갈 때는 하나의 실로 봄. 계단실은 최상층 (⑤) 천장에 설치. 상용전원을 주전원으로 쓸 때 (⑥)는 제품검사 합격품.</p>
+      <ol class="steps">
+        <li>① 150 m²</li>
+        <li>② 150 m²</li>
+        <li>③ 1 개</li>
+        <li>④ 30 m²</li>
+        <li>⑤ 계단실</li>
+        <li>⑥ 2차 전지</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ① 150 ② 150 ③ 1 ④ 30 ⑤ 계단실 ⑥ 2차전지</div>
+      <div class="memo"><strong>외울 것</strong> 150/150/1/30/계단실/2차전지. 150m² 초과 시 150m²마다 1개 이상.</div>
+    </article>
+
+    <article class="q" id="q5">
+      <h3>5번 · 계산 · 축전지 용량·충전방식·공칭전압</h3>
+      <p class="q-summary">(1) 자기방전량을 충전하는 방식 (2) 200V 비상조명 부하로 50W 등기구 80개, 30W 등기구 70개. HS형 100cell, 방전시간 30분, 최저축전지온도 5℃, 최저허용전압 195V, 경년용량저하율 0.8, 용량환산시간계수 1.2일 때 축전지 용량[Ah] (3) 연축전지와 알칼리축전지의 공칭전압[V]</p>
+      <ol class="steps">
+        <li>조명부하 전력 = 50×80 + 30×70 = 6,100W → 200V에서 전류 I = 6,100 ÷ 200 = 30.5A</li>
+        <li>C = (1/L) × K × I = 30.5 × 1.2 ÷ 0.8 = 45.75Ah</li>
+        <li>(1) 자기방전량 충전 = 세류충전방식</li>
+        <li>(3) 연축전지 2V/cell, 알칼리축전지 1.2V/cell</li>
+      </ol>
+      <div class="formula">C = (1/L)·K·I  (L = 경년용량저하율(보수율), K = 용량환산시간계수)</div>
+      <div class="answer"><strong>답</strong> (1) 세류충전방식 (2) 45.75Ah (3) 연축전지 2V, 알칼리축전지 1.2V</div>
+      <div class="memo"><strong>외울 것</strong> 방전시간 30분·최저온도 5℃·최저허용전압 195V는 용량환산시간계수 K=1.2를 정하는 조건이므로 따로 곱하지 않음. 공칭전압은 셀당 연축 2V, 알칼리 1.2V. 자기방전량 충전=세류충전(부동충전과 구분).</div>
+    </article>
+
+    <article class="q" id="q6">
+      <h3>6번 · 빈칸 · 옥내소화전설비 전원 기준</h3>
+      <p class="q-meta">배점 4</p>
+      <p class="q-summary">옥내소화전설비 전원 기준. ①·②는 자가발전설비·축전지설비·전기저장장치를 비상전원으로 둘 때 기준, ③은 상용전원 기준. 옥내소화전설비를 유효하게 (①)분 이상 작동. 비상전원을 실내에 설치하면 그 실내에 (②)을 설치. 상용전원이 저압 수전이면 (③)의 직후에서 분기하여 전용 배선.</p>
+      <ol class="steps">
+        <li>① 20분 이상</li>
+        <li>② 비상조명등</li>
+        <li>③ 인입개폐기 직후에서 분기</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ① 20분 ② 비상조명등 ③ 인입개폐기</div>
+      <div class="memo"><strong>외울 것</strong> 저압 수전 → 인입개폐기 직후에서 분기 / 특고압·고압 수전 → 전력용 변압기 2차측 주차단기 1차측 또는 2차측. 옥내소화전 비상전원 20분 이상.</div>
+    </article>
+
+    <article class="q" id="q7">
+      <h3>7번 · 물량산출 · 자동화재탐지설비 물량(전선 길이·감지면적·전선관)</h3>
+      <p class="q-meta">배점 8</p>
+      <p class="q-summary">자동화재탐지설비 도면 물량 산출. (1) P형 발신기세트와 수신기 사이 배선 길이 15m일 때 필요 전선 길이[m] (6가닥 배선) (2) 연기감지기 2종 8개가 최대로 감지할 수 있는 감지구역 바닥면적 합계[m²], 천장 높이 5m (3) 감지기↔감지기 8구간·감지기↔발신기 1구간이 각각 10m일 때 16C 전선관 길이와 2.5mm² 전선 길이(감지기간 2가닥, 감지기-발신기 4가닥, 할증·여유율 없음)</p>
+      <ol class="steps">
+        <li>(1) 15m × 6가닥 = 90m — 6가닥은 지구, 지구공통, 경종, 표시등, 경종·표시등 공통, 응답선</li>
+        <li>(2) 천장 5m(4m 이상 20m 미만)에서 연기감지기 2종 1개당 75m² → 8 × 75 = 600m²</li>
+        <li>(3) 전선관: (8+1)구간 × 10m = 90m</li>
+        <li>(3) 전선: 10×(8×2) + 10×4 = 200m</li>
+      </ol>
+      <div class="formula">발신기↔수신기 6가닥 = 지구·지구공통·경종·표시등·경종및표시등공통·응답선</div>
+      <div class="answer"><strong>답</strong> (1) 90m (2) 600m² (3)① 90m ② 200m</div>
+      <div class="memo"><strong>외울 것</strong> 연기감지기 2종 1개당 면적: 4m 미만 150m² / 4m 이상 20m 미만 75m²(3종은 4m 미만 50m²만 가능). P형 발신기세트↔수신기 6가닥.</div>
+    </article>
+
+    <article class="q" id="q8">
+      <h3>8번 · 계산 · Y-Δ 기동전류·기동토크</h3>
+      <p class="q-meta">배점 4</p>
+      <p class="q-summary">3상 380V 유도전동기를 Y-Δ 기동방식으로 기동. Δ결선 직접 기동 시 기동전류 135A, 기동토크 150%. (1) Y-Δ 기동 시 기동전류[A] (2) Y-Δ 기동 시 기동토크[%]</p>
+      <ol class="steps">
+        <li>Y-Δ 기동은 Y결선으로 상전압을 1/√3로 낮춤 → 기동전류·기동토크 모두 1/3</li>
+        <li>(1) 135 ÷ 3 = 45A</li>
+        <li>(2) 150 ÷ 3 = 50%</li>
+      </ol>
+      <div class="formula">I_Y = (1/3)·I_Δ, T_Y = (1/3)·T_Δ</div>
+      <div class="answer"><strong>답</strong> (1) 45A (2) 50%</div>
+      <div class="memo"><strong>외울 것</strong> Y-Δ 기동: 전류·토크 모두 직입의 1/3.</div>
+    </article>
+
+    <article class="q" id="q9">
+      <h3>9번 · 빈칸 · KEC 금속관·금속제 가요전선관 공사 기준</h3>
+      <p class="q-summary">한국전기설비규정(KEC) 금속관 및 금속제 가요전선관 공사 시설기준. (1) 전선은 절연전선일 것, 다만 (①)은 제외 (2) 전선은 (②)일 것, 짧고 가는 금속관·단면적 (③)(알루미늄선 16mm²) 이하는 예외 (3) 금속관 안에서 전선에 (④)이 생기지 않게 (4) 관 끝에서 전선 피복이 상하지 않도록 (⑤)을 끼울 것</p>
+      <ol class="steps">
+        <li>① 옥외용 비닐절연전선(OW)</li>
+        <li>② 연선</li>
+        <li>③ 10 mm²</li>
+        <li>④ 접속점</li>
+        <li>⑤ 부싱</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ① 옥외용 비닐절연전선(OW) ② 연선 ③ 10mm² ④ 접속점 ⑤ 부싱</div>
+      <div class="memo"><strong>외울 것</strong> 10mm² 이하(알루미늄선 16mm²)는 연선 예외. 금속관 안 접속점 금지, 관 끝 부싱.</div>
+    </article>
+
+    <article class="q" id="q10">
+      <h3>10번 · 계산 · 유도전동기 동손·철손(효율 80%)</h3>
+      <p class="q-summary">전부하 출력 8kW, 출력 2kW일 때 효율이 모두 80%인 유도전동기. (1) 8kW 운전 시 동손은 2kW 운전 시 동손의 몇 배 (2) 전부하 시 동손과 철손 각각[kW]</p>
+      <ol class="steps">
+        <li>2kW 운전: 입력 2/0.8 = 2.5kW → 전체 손실 0.5kW = 철손 + 동손(2kW)</li>
+        <li>8kW 운전: 입력 8/0.8 = 10kW → 전체 손실 2kW = 철손 + 동손(8kW)</li>
+        <li>동손은 전류²에 비례 → 출력 4배면 16배: 16Pc2 + Pi = 2, Pc2 + Pi = 0.5 → 15Pc2 = 1.5 → Pc2 = 0.1kW</li>
+        <li>8kW 동손 = 1.6kW, 철손 = 0.4kW</li>
+      </ol>
+      <div class="formula">동손 ∝ I² (출력 4배 → 동손 16배), 철손은 부하와 무관하게 일정. 효율 = 출력/입력</div>
+      <div class="answer"><strong>답</strong> (1) 16배 (2) 동손 1.6kW, 철손 0.4kW</div>
+      <div class="memo"><strong>외울 것</strong> 전체 손실 = 입력 − 출력 = 철손 + 동손.</div>
+    </article>
+
+    <article class="q" id="q11">
+      <h3>11번 · 서술 · 경보설비 정의·종류</h3>
+      <p class="q-meta">배점 5</p>
+      <p class="q-summary">경보설비에 대하여 (1) 경보설비의 정의 (2) 경보설비의 종류 8가지</p>
+      <ol class="steps">
+        <li>(1) 화재가 발생한 사실을 통보하는 기계·기구 또는 설비</li>
+        <li>(2) 단독경보형 감지기, 비상경보설비, 자동화재탐지설비, 시각경보기, 화재알림설비, 비상방송설비, 자동화재속보설비, 통합감시시설 (소방시설법 시행령 별표1의 10종 중 8가지, 누전경보기·가스누설경보기 포함 가능)</li>
+      </ol>
+      <div class="answer"><strong>답</strong> (1) 화재 발생 사실을 통보하는 기계·기구 또는 설비 (2) 단독경보형감지기, 비상경보설비, 자동화재탐지설비, 시각경보기, 화재알림설비, 비상방송설비, 자동화재속보설비, 통합감시시설</div>
+      <div class="memo"><strong>외울 것</strong> 경보설비 10종 = 위 8종 + 누전경보기 + 가스누설경보기.</div>
+    </article>
+
+    <article class="q" id="q12">
+      <h3>12번 · 설치기준 · 비상조명등 조도·점등확인장치·비상전원 기준</h3>
+      <p class="q-summary">(1) 비상조명등을 두는 장소 각 부분 바닥 조도 (①)lx 이상, 예비전원 내장형 비상조명등에 붙이는 평상시 점등 상태 확인 장치 (②) (2) 비상조명등의 비상전원 설치기준 4가지</p>
+      <ol class="steps">
+        <li>(1)① 1 lx 이상 ② 점검스위치</li>
+        <li>(2) 점검에 편리하고 화재·침수 등 재해 우려가 없는 곳에 설치</li>
+        <li>상용전원 공급이 중단되면 자동으로 비상전원으로부터 전력 공급</li>
+        <li>비상전원 설치장소는 다른 장소와 방화구획</li>
+        <li>비상전원을 실내에 설치할 때 그 실내에 비상조명등 설치</li>
+      </ol>
+      <div class="answer"><strong>답</strong> (1)① 1lx (1)② 점검스위치 (2) 위 4가지</div>
+      <div class="memo"><strong>외울 것</strong> 비상조명등 바닥조도 1lx 이상, 예비전원 내장형=점검스위치.</div>
+    </article>
+
+    <article class="q" id="q13">
+      <h3>13번 · 단답 · 소방시설공사 착공신고 대상</h3>
+      <p class="q-meta">배점 4</p>
+      <p class="q-summary">특정소방대상물에 딸린 소방시설 설비의 전부·일부를 새로 만들거나 옮기거나 손보는 공사 중 착공신고를 해야 하는 대상 3가지 (고장·파손 등의 긴급 교체·보수는 제외)</p>
+      <ol class="steps">
+        <li>수신반</li>
+        <li>소화펌프</li>
+        <li>동력(감시)제어반</li>
+      </ol>
+      <div class="answer"><strong>답</strong> 수신반, 소화펌프, 동력(감시)제어반</div>
+      <div class="memo"><strong>외울 것</strong> 핵심 기능부(수신반·소화펌프·동력(감시)제어반)를 개설·이전·정비하는 공사가 대상.</div>
+    </article>
+
+    <article class="q" id="q14">
+      <h3>14번 · 계산 · CO2 소화설비실 연기감지기 수(교차회로)</h3>
+      <p class="q-meta">배점 4</p>
+      <p class="q-summary">이산화탄소 소화설비가 설치된 실: 가로 15m, 세로 5m, 높이 5m. 이 실에 연기감지기를 설치할 때 필요 감지기 수</p>
+      <ol class="steps">
+        <li>바닥면적 = 15×5 = 75m²</li>
+        <li>높이 5m → 4m 이상 20m 미만 → 연기감지기 1개당 75m² → 75÷75 = 1개</li>
+        <li>이산화탄소 소화설비실은 교차회로방식 → 2배 → 1×2 = 2개</li>
+      </ol>
+      <div class="formula">N = (바닥면적 / 1개당 면적) × 2 (교차회로)</div>
+      <div class="answer"><strong>답</strong> 2개</div>
+      <div class="memo"><strong>외울 것</strong> 가스계 소화설비(이산화탄소·할론·분말 등) 설치장소는 교차회로방식 → 감지기 2배.</div>
+    </article>
+
+    <article class="q" id="q15">
+      <h3>15번 · 서술 · 수신기 동시작동시험 목적</h3>
+      <p class="q-meta">배점 3</p>
+      <p class="q-summary">자동화재탐지설비 수신기의 동시작동시험 목적</p>
+      <ol class="steps">
+        <li>감지기 회로가 동시에 여러 회선 작동하더라도 수신기의 기능에 이상이 없는지 확인하기 위해서</li>
+      </ol>
+      <div class="answer"><strong>답</strong> 감지기 회로가 동시에 여러 회선 작동하더라도 수신기의 기능에 이상이 없는지 확인하기 위해서</div>
+      <div class="memo"><strong>외울 것</strong> 동시작동시험 = 여러 감지기 회로가 동시에 화재신호를 보낼 때 수신기의 전원 용량·신호 처리 능력 확인.</div>
+    </article>
+
+    <article class="q" id="q16">
+      <h3>16번 · 계산 · 합성역률·역률 개선 콘덴서 용량</h3>
+      <p class="q-meta">배점 6</p>
+      <p class="q-summary">수용가에서 역률 80%, 100kVA 부하에 역률 60%, 50kVA 부하를 더 사용. 콘덴서로 역률을 90%로 개선할 때 (1) 합성역률[%] (2) 필요한 콘덴서 용량[kvar]</p>
+      <ol class="steps">
+        <li>100kVA·80% → P=80kW, Q=60kvar / 50kVA·60% → P=30kW, Q=40kvar</li>
+        <li>합계 P = 110kW, Q = 100kvar</li>
+        <li>합성역률 = 110/√(110²+100²) = 110/148.66 ≈ 0.7399 → 약 74%</li>
+        <li>역률 90%일 때 무효전력 = 110×tan(acos0.9) = 110×0.4843 = 53.3kvar → Qc = 100 − 53.3 = 46.7kvar</li>
+      </ol>
+      <div class="formula">cosθ = P/√(P²+Q²), Qc = P(tanθ1 − tanθ2)</div>
+      <div class="answer"><strong>답</strong> (1) 74% (2) 46.7kvar</div>
+      <div class="memo"><strong>외울 것</strong> 유효전력·무효전력을 각각 더한 뒤 합성. tan(acos 0.9) ≈ 0.4843.</div>
+    </article>
+
+    <article class="q" id="q17">
+      <h3>17번 · 계산 · 휘트스톤 브리지 평형조건(커패시터)</h3>
+      <p class="q-meta">배점 4</p>
+      <p class="q-summary">그림의 휘트스톤 브리지가 평형을 이룰 때 저항 R2를 C1, C2, R1으로 나타내시오. 그림에서 Z1=C1, Z2=C2, Z3=R1, Z4=R2이다.</p>
+      <ol class="steps">
+        <li>평형조건: Z1·Z4 = Z2·Z3</li>
+        <li>1/(jωC1)·R2 = 1/(jωC2)·R1</li>
+        <li>R2/C1 = R1/C2 → R2 = R1·C1/C2</li>
+      </ol>
+      <div class="formula">Z1·Z4 = Z2·Z3</div>
+      <div class="answer"><strong>답</strong> R2 = R1C1/C2</div>
+      <div class="memo"><strong>외울 것</strong> 휘트스톤 브리지 평형 = 마주 보는 임피던스의 곱이 같다. 커패시터 임피던스 Z = 1/(jωC).</div>
+    </article>
+
+    <article class="q" id="q18">
+      <h3>18번 · 계산 · 차동식 스포트형 2종 감지기 수(경계구역)</h3>
+      <p class="q-meta">배점 6</p>
+      <p class="q-summary">주요구조부가 내화구조인 건물, 바닥면적 700m². 차동식 스포트형 감지기 2종 설치, 층고 4.5m, 주된 출입구에서 내부 전체가 보이지 않는 구조. 필요한 감지기 수</p>
+      <ol class="steps">
+        <li>부착높이 4.5m(4m 이상 8m 미만), 내화구조, 차동식 스포트형 2종 → 1개당 35m²</li>
+        <li>700m²는 600m² 초과 → 경계구역 350m²씩 2개</li>
+        <li>350÷35 = 10개 × 2 = 20개 (700÷35 = 20개)</li>
+      </ol>
+      <div class="formula">N = ceil(바닥면적 / 1개당 경계면적)</div>
+      <div class="answer"><strong>답</strong> 20개</div>
+      <div class="memo"><strong>외울 것</strong> 차동식 스포트형 2종, 내화구조·4m 이상 8m 미만 = 35m². 한 경계구역 600m² 이하(주된 출입구에서 내부 전체가 보이면 1,000m²까지 가능하나 여기선 불가).</div>
+    </article>
+
     <div class="pager">
-      <a href="2024-2.html">← 이전</a>
-      <a href="2025-1.html">다음 →</a>
+      <a href="2024-2.html">← 2024년 2회</a>
+      <a href="2025-1.html">2025년 1회 →</a>
     </div>
   </main>
-  <footer>공개 사이트에는 풀이·공식만 둔다.</footer>
+  <footer>공개 기출 복원 해설 기준 — 실제 시험지와 일부 수치·도면·순서가 다를 수 있다. 수치는 NFTC 203·504 현행 기준이 우선한다. 문제 원문·도면은 올리지 않는다.</footer>
 </body>
 </html>

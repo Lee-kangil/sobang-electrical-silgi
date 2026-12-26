@@ -10,29 +10,269 @@
   <header class="hero">
     <div class="wrap">
       <span class="badge">W4</span>
+      <span class="badge">17문항</span>
       <span class="badge">시행 2025-04-19</span>
+      <span class="badge">공개 기출 복원</span>
       <h1>2025년 1회 풀이</h1>
-      <p>로컬 PDF <code>소방설비기사_전기_실기기출_25년1회.pdf</code>를 옆에 둔다. 이 페이지는 아직 뼈대만 있다.</p>
+      <p>로컬 PDF <code>소방설비기사_전기_실기기출_25년1회.pdf</code>를 옆에 두고 푼다. 아래는 공개 기출 복원 기준의 풀이 17문항이다. 문제 원문은 올리지 않는다.</p>
     </div>
   </header>
   <nav class="toc">
     <div class="wrap">
       <a href="index.html">목차</a>
       <a href="index.html#cheatsheet">치트시트</a>
+      <a href="index.html#focus-2026">빈출 6대 영역</a>
       <a href="2023-1.html">2023-1</a>
       <a class="here" href="2025-1.html">2025년 1회</a>
     </div>
   </nav>
   <main>
-    <section>
-      <h2>이번 주차에 채움</h2>
-      <p class="stub">PDF를 먼저 풀고, 풀이는 이 회차 주차에 문항 순서대로 넣는다.<br>문제 원문은 올리지 않는다.</p>
+    <section id="source">
+      <h2>복원 기준 · 출처</h2>
+      <div class="warn">공개 기출 복원 기준 — 실제 시험지와 일부 수치·도면·순서가 다를 수 있으며, 개정 전 기준은 각 문항 메모에 표시했습니다.</div>
+      <p class="note">공개 기출 복원 기준 (17문항 전체 확보). 출처: 기출콕 2025년 1회 복원 <a href="https://gichulkok.com/sobang-seolbi-gisa-jeongi-silgi/2025-1">https://gichulkok.com/sobang-seolbi-gisa-jeongi-silgi/2025-1</a> (문항별 /2025-1/1 ~ /2025-1/17, 문제·정답·해설) · ybgray 티스토리 「소방설비기사(전기) 실기 2025년 1회 기출문제 &amp; 해설」 <a href="https://ybgray.tistory.com/506">https://ybgray.tistory.com/506</a>. 시행일 2025.04.19. 문제가 공개되지 않는 시험의 응시자 복원·재구성이므로 실제 시험과 수치·표현이 일부 다를 수 있음. 배점은 출처에 표시된 문항만 적고 나머지는 null.</p>
     </section>
+
+    <article class="q" id="q1">
+      <h3>1번 · 시퀀스 · 현장·제어실 어디서나 기동·정지 회로</h3>
+      <p class="q-summary">유도전동기를 현장과 제어실 어느 쪽에서도 기동·정지할 수 있도록 제어회로 구성. [보기] 기동용 푸시버튼(PB-ON) 2개, 정지용 푸시버튼(PB-OFF) 2개, 열동계전기 b접점(THR-b) 1개, 전자접촉기 a접점 1개(자기유지용) 모두 사용</p>
+      <ol class="steps">
+        <li>전원 2차측에서 THR-b 접점과 PB-OFF 2개를 차례로 직렬로 연결 (어느 쪽이든 하나만 눌러도 정지)</li>
+        <li>PB-ON 2개를 서로 병렬로 접속 (어느 쪽이든 하나만 눌러도 기동)</li>
+        <li>PB-ON 병렬 묶음 전체에 MC a접점을 다시 병렬로 접속해 자기유지</li>
+        <li>MC 코일을 거쳐 전원의 다른 극으로 복귀</li>
+      </ol>
+      <div class="answer"><strong>답</strong> THR-b·PB-OFF(2개) 직렬 → (PB-ON 2개 병렬 + MC-a 자기유지 병렬) → 전자접촉기 MC 코일</div>
+      <div class="memo"><strong>외울 것</strong> 정지는 직렬(하나만 눌러도 회로 끊김), 기동은 병렬(하나만 눌러도 연결). 자기유지 a접점은 기동 버튼 병렬 묶음 전체에 병렬.</div>
+    </article>
+
+    <article class="q" id="q2">
+      <h3>2번 · 서술 · 축적기능 없는 감지기 사용 경우</h3>
+      <p class="q-summary">자동화재탐지설비에서 감지기를 축적기능이 없는 것으로 설치하여야 하는 경우 3가지</p>
+      <ol class="steps">
+        <li>① 축적기능이 있는 수신기에 연결하여 사용하는 감지기</li>
+        <li>② 교차회로방식에 사용하는 감지기</li>
+        <li>③ 급속한 연소 확대가 우려되는 장소에 설치하는 감지기</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ① 축적기능이 있는 수신기에 연결하여 사용하는 감지기 ② 교차회로방식에 사용하는 감지기 ③ 급속한 연소 확대가 우려되는 장소에 설치하는 감지기</div>
+      <div class="memo"><strong>외울 것</strong> NFTC 203 2.4.3 단서. '축적 수신기 연결지 / 교차회로지 / 급속연소지'로 암기.</div>
+    </article>
+
+    <article class="q" id="q3">
+      <h3>3번 · 계산 · 유도전동기 토크[kgf·m]</h3>
+      <p class="q-meta">배점 5</p>
+      <p class="q-summary">50Hz, 4극, 35kW의 3상 유도전동기가 1000rpm으로 회전할 때 이 전동기의 토크[kgf·m]</p>
+      <ol class="steps">
+        <li>각속도 ω = 2πN/60 = 2π×1000/60 ≈ 104.7 rad/s</li>
+        <li>τ = P/ω = 35,000/104.7 ≈ 334 N·m</li>
+        <li>kgf·m 환산: 334/9.81 ≈ 34.1 kgf·m (또는 τ = 975×35/1000 = 34.1)</li>
+      </ol>
+      <div class="formula">τ = 975 × P[kW] / N[rpm] [kgf·m],  τ[N·m] = P/ω (ω = 2πN/60)</div>
+      <div class="answer"><strong>답</strong> 34.1 kgf·m</div>
+      <div class="memo"><strong>외울 것</strong> 975 공식으로 바로 kgf·m. N·m로 낸 값은 9.81로 나눠 환산.</div>
+    </article>
+
+    <article class="q" id="q4">
+      <h3>4번 · 단답 · 소방시설 도시기호 4종 명칭</h3>
+      <p class="q-meta">배점 4</p>
+      <p class="q-summary">소방시설 도시기호 명칭: ① 가는 선 위의 흰 원 안에 검은 원 ② 아래로 볼록한 반원 모양 ③ 가로세로 칸이 나뉜 사각형 ④ 원 안에 알파벳 B</p>
+      <ol class="steps">
+        <li>① 감지선</li>
+        <li>② 정온식 스포트형 감지기</li>
+        <li>③ 중계기</li>
+        <li>④ 비상벨</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ① 감지선 ② 정온식 스포트형 감지기 ③ 중계기 ④ 비상벨</div>
+      <div class="memo"><strong>외울 것</strong> 스포트형 감지기 반원 위 가로선: 1개=차동식, 2개=보상식, 없음=정온식.</div>
+    </article>
+
+    <article class="q" id="q5">
+      <h3>5번 · 설치기준 · 거실통로유도등 설치기준(간격·높이)</h3>
+      <p class="q-meta">배점 4</p>
+      <p class="q-summary">거실통로유도등 설치기준 빈칸 ①·②: ① 통로의 굽은 부분과 보행거리를 기준으로 한 설치 간격 ② 바닥면을 기준으로 한 설치 높이</p>
+      <ol class="steps">
+        <li>① 구부러진 모퉁이 및 보행거리 20m마다 설치</li>
+        <li>② 바닥으로부터 높이 1.5m 이상의 위치에 설치 (거실통로에 기둥이 있으면 기둥 부분 바닥 1.5m 이하 가능)</li>
+        <li>거실의 통로가 벽체 등으로 구획된 경우에는 복도통로유도등 설치</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ① 구부러진 모퉁이 및 보행거리 20m마다 ② 바닥으로부터 높이 1.5m 이상</div>
+      <div class="memo"><strong>외울 것</strong> 피난구유도등 1.5m 이상·출입구 상단, 통로유도표지 1m 이하. 거실통로유도등 20m·1.5m 이상.</div>
+    </article>
+
+    <article class="q" id="q6">
+      <h3>6번 · 계산 · 연기감지기 3종 수량·경계구역 수</h3>
+      <p class="q-meta">배점 8</p>
+      <p class="q-summary">천장 높이 3.8m인 내화구조 특정소방대상물에 연기감지기 3종 설치. 실 치수 A 10×7m, B 10×16m, C 20×15m, D 10×15m, E 30×8m. (1) 각 실 최소 감지기 수 (2) 경계구역 수</p>
+      <ol class="steps">
+        <li>3.8m &lt; 4m → 연기감지기 3종 1개당 50m²</li>
+        <li>A 70÷50=1.4→2개 / B 160÷50=3.2→4개 / C 300÷50=6→6개 / D 150÷50=3→3개 / E 240÷50=4.8→5개</li>
+        <li>전체 40m×23m = 920m² → 920÷600 = 1.53 → 2경계구역 (한 변 40m·23m 모두 50m 이하)</li>
+      </ol>
+      <div class="formula">개수 = ceil(면적 / 1개당 면적), 경계구역 = ceil(전체면적 / 600)</div>
+      <div class="answer"><strong>답</strong> (1) A 2개, B 4개, C 6개, D 3개, E 5개 (2) 2경계구역</div>
+      <div class="memo"><strong>외울 것</strong> 연기감지기 1개당 면적: 4m 미만 1·2종 150m², 3종 50m² / 4m 이상 20m 미만 1·2종 75m²(3종 설치 불가). 경계구역 600m² 이하·한 변 50m 이하.</div>
+    </article>
+
+    <article class="q" id="q7">
+      <h3>7번 · 빈칸 · 경계구역 설정기준 6개 빈칸</h3>
+      <p class="q-summary">계단·경사로·엘리베이터 승강로·린넨슈트·파이프 피트·덕트 등 별도 경계구역: 상하 계단 수평거리 (①)m 이하, 계단·경사로 1경계구역 높이 (②)m 이하, 지하층 계단·경사로는 지하층의 층수가 (③)일 경우 제외. 외기에 면해 늘 개방된 차고·주차장·창고 등은 외기 면한 각 부분으로부터 (④)m 미만 범위는 면적 미산입. 스프링클러·물분무등 소화설비 또는 (⑤)의 화재감지장치로 감지기를 설치한 경우 경계구역은 그 방호구역 또는 (⑥)과 동일하게 설정 가능.</p>
+      <ol class="steps">
+        <li>① 5 m</li>
+        <li>② 45 m</li>
+        <li>③ 1개층</li>
+        <li>④ 5 m</li>
+        <li>⑤ 제연설비</li>
+        <li>⑥ 제연구역</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ① 5m ② 45m ③ 1개층 ④ 5m ⑤ 제연설비 ⑥ 제연구역</div>
+      <div class="memo"><strong>외울 것</strong> 5m / 45m / 1개층 / 5m / 제연설비 / 제연구역.</div>
+    </article>
+
+    <article class="q" id="q8">
+      <h3>8번 · 계산 · Δ→Y 등가 저항</h3>
+      <p class="q-summary">△결선으로 접속된 6Ω(a-c), 5Ω(a-b), 4Ω(b-c)을 등가인 Y결선으로 바꿀 때 a, b, c 저항값[Ω]</p>
+      <ol class="steps">
+        <li>세 저항의 합 = 6+5+4 = 15Ω</li>
+        <li>a = 6×5 ÷ 15 = 2Ω</li>
+        <li>b = 5×4 ÷ 15 ≈ 1.33Ω</li>
+        <li>c = 4×6 ÷ 15 = 1.6Ω</li>
+      </ol>
+      <div class="formula">R_a = R_ab·R_ac / (R_ab + R_bc + R_ca)</div>
+      <div class="answer"><strong>답</strong> a 2Ω, b 1.33Ω, c 1.6Ω</div>
+      <div class="memo"><strong>외울 것</strong> Y의 각 저항 = 그 단자에 모이는 △ 저항 두 개의 곱 ÷ 세 저항의 합. (Y→△는 R_ab = (RaRb+RbRc+RcRa)/Rc)</div>
+    </article>
+
+    <article class="q" id="q9">
+      <h3>9번 · 빈칸 · 휴대용 비상조명등 설치기준(거리·용량)</h3>
+      <p class="q-meta">배점 4</p>
+      <p class="q-summary">대규모점포(지하상가·지하역사 제외)와 영화상영관은 보행거리 (①) 이내마다 3개 이상. 지하상가·지하역사는 보행거리 (②) 이내마다 3개 이상. 건전지·충전식 배터리 용량은 (③) 이상 유효하게 사용할 수 있는 것.</p>
+      <ol class="steps">
+        <li>① 50m</li>
+        <li>② 25m</li>
+        <li>③ 20분</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ① 50m ② 25m ③ 20분</div>
+      <div class="memo"><strong>외울 것</strong> 숙박시설·다중이용업소는 객실·영업장마다 1개 이상(외부 설치 시 출입문 손잡이 1m 이내).</div>
+    </article>
+
+    <article class="q" id="q10">
+      <h3>10번 · 서술 · 무선통신보조설비 증폭기·무선중계기 설치기준</h3>
+      <p class="q-summary">무선통신보조설비의 증폭기와 무선중계기 설치기준 4가지</p>
+      <ol class="steps">
+        <li>① 상용전원은 전기가 정상 공급되는 축전지설비·전기저장장치 또는 교류전압의 옥내 간선, 전원까지 배선은 전용, 증폭기 전면에 주 회로 전원 정상 여부를 표시하는 표시등·전압계 설치</li>
+        <li>② 증폭기에는 비상전원을 부착하고 용량은 무선통신보조설비를 유효하게 30분 이상 작동시킬 수 있는 것</li>
+        <li>③ 증폭기·무선중계기는 전파법 제58조의2에 따른 적합성평가를 받은 제품으로 설치하고 임의로 변경하지 말 것</li>
+        <li>④ 디지털 방식의 무전기를 사용하는 데 지장이 없도록 설치할 것</li>
+      </ol>
+      <div class="answer"><strong>답</strong> 위 4가지 (축전지·전기저장장치·옥내 간선 전용배선+전면 표시등·전압계 / 비상전원 30분 이상 / 전파법 제58조의2 적합성평가 제품, 임의 변경 금지 / 디지털 무전기 지장 없도록)</div>
+      <div class="memo"><strong>외울 것</strong> 비상전원 30분 이상. 전파법 제58조의2 적합성평가.</div>
+    </article>
+
+    <article class="q" id="q11">
+      <h3>11번 · 계산 · 유도등 0.5m 하향 시 바닥면 조도</h3>
+      <p class="q-meta">배점 5</p>
+      <p class="q-summary">대형 피난구 유도등을 바닥에서 2m 높이에 점등하면 바닥면 조도가 20lx. 유도등을 0.5m 내려서 설치할 때 바닥면 조도[lx]</p>
+      <ol class="steps">
+        <li>조도는 광원까지 거리의 제곱에 반비례</li>
+        <li>높이 2m → 1.5m: E2 = 20 × (2/1.5)²</li>
+        <li>(2/1.5)² ≈ 1.778 → 20 × 1.778 ≈ 35.56 lx</li>
+      </ol>
+      <div class="formula">E ∝ 1/r²  →  E2 = E1 × (r1/r2)²</div>
+      <div class="answer"><strong>답</strong> 35.56 lx</div>
+      <div class="memo"><strong>외울 것</strong> 거리 제곱 반비례. 아래로 내려 가까워지면 조도는 커짐.</div>
+    </article>
+
+    <article class="q" id="q12">
+      <h3>12번 · 단답 · 정온식 감지선형 감지기 외피 색상별 공칭작동온도</h3>
+      <p class="q-meta">배점 4</p>
+      <p class="q-summary">정온식 감지선형 감지기의 외피 색상(백색·청색·적색)에 따른 공칭작동온도</p>
+      <ol class="steps">
+        <li>백색: 80℃ 미만</li>
+        <li>청색: 80℃ 이상 120℃ 미만</li>
+        <li>적색: 120℃ 이상</li>
+      </ol>
+      <div class="answer"><strong>답</strong> 백색 80℃ 미만 / 청색 80℃ 이상 120℃ 미만 / 적색 120℃ 이상</div>
+      <div class="memo"><strong>외울 것</strong> 백-청-적 = 80 미만 · 80~120 · 120 이상.</div>
+    </article>
+
+    <article class="q" id="q13">
+      <h3>13번 · 단답 · 광전식 공기흡입형 감지기</h3>
+      <p class="q-meta">배점 5</p>
+      <p class="q-summary">(1) 광전식 공기흡입형 감지기의 동작원리 (2) 공기흡입장치는 공기배관망에 설치된 가장 먼 샘플링지점에서 감지부분까지 ( )초 이내에 연기를 이송할 수 있어야 하는지</p>
+      <ol class="steps">
+        <li>(1) 감지기 내부 공기흡입장치로 감시 대상 위치의 공기를 흡입하고, 흡입된 공기에 일정 농도의 연기가 포함되면 광전식 감지부가 감지해 화재신호를 발신</li>
+        <li>(2) 120초 이내</li>
+      </ol>
+      <div class="answer"><strong>답</strong> (1) 공기흡입장치로 흡입한 공기에 일정 농도의 연기가 포함되면 감지 (2) 120초</div>
+      <div class="memo"><strong>외울 것</strong> 가장 먼 샘플링지점 → 감지부까지 120초 이내.</div>
+    </article>
+
+    <article class="q" id="q14">
+      <h3>14번 · 빈칸 · 자동화재탐지설비 용어 9개</h3>
+      <p class="q-meta">배점 9</p>
+      <p class="q-summary">설명에 해당하는 용어 9개: ① 화재신호를 발신·수신·유효하게 제어할 수 있는 구역 ② 감지기·발신기 신호를 받아 수신기로 전송 ③ 화재신호를 시각경보기에 전달해 점멸형태로 경보 ④ 수동누름버튼으로 신호 발신 ⑤ 열·연기·불꽃·연소생성물을 자동 감지 ⑥ 공통신호로 수신해 경보 ⑦ 고유신호로 수신해 경보 ⑧ 공통신호 수신+경보+제어기능 ⑨ 고유신호 수신+경보+제어기능</p>
+      <ol class="steps">
+        <li>① 경계구역</li>
+        <li>② 중계기</li>
+        <li>③ 시각경보장치</li>
+        <li>④ 발신기</li>
+        <li>⑤ 감지기</li>
+        <li>⑥ P형 수신기</li>
+        <li>⑦ R형 수신기</li>
+        <li>⑧ P형 복합식 수신기</li>
+        <li>⑨ R형 복합식 수신기</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ① 경계구역 ② 중계기 ③ 시각경보장치 ④ 발신기 ⑤ 감지기 ⑥ P형 수신기 ⑦ R형 수신기 ⑧ P형 복합식 수신기 ⑨ R형 복합식 수신기</div>
+      <div class="memo"><strong>외울 것</strong> 공통신호=P형, 고유신호=R형, 제어기능 포함=복합식.</div>
+    </article>
+
+    <article class="q" id="q15">
+      <h3>15번 · 계산 · RL·L 직렬 두 가지 회로의 c-d 전위차</h3>
+      <p class="q-meta">배점 8</p>
+      <p class="q-summary">a-b 단자에 220V, 60Hz 교류 인가. 위쪽 가지 6Ω + 인덕턴스 1/(15π)H(그 사이 c점), 아래쪽 가지 8Ω + 인덕턴스 1/(20π)H(그 사이 d점). c점과 d점 사이 전위차[V]</p>
+      <ol class="steps">
+        <li>XL = 2πfL → c: 2π×60×1/(15π) = 8Ω, d: 2π×60×1/(20π) = 6Ω</li>
+        <li>위 가지 I = 220/(6+j8) = 13.2 − j17.6 A → Vc = I×j8 = 140.8 + j105.6 V</li>
+        <li>아래 가지 I = 220/(8+j6) = 17.6 − j13.2 A → Vd = I×j6 = 79.2 + j105.6 V</li>
+        <li>|Vc − Vd| = 140.8 − 79.2 = 61.6V (허수부 상쇄)</li>
+      </ol>
+      <div class="formula">XL = 2πfL, I = V/Z, V_L = I·jXL</div>
+      <div class="answer"><strong>답</strong> 61.6 V</div>
+      <div class="memo"><strong>외울 것</strong> 복소수 계산: 1/(6+j8) = (6−j8)/100, 1/(8+j6) = (8−j6)/100.</div>
+    </article>
+
+    <article class="q" id="q16">
+      <h3>16번 · 설치기준 · 부착높이별 적응성 있는 감지기(20m 이상·15~20m)</h3>
+      <p class="q-meta">배점 7</p>
+      <p class="q-summary">부착높이에 따라 설치할 수 있는 감지기. (1) 부착높이 20m 이상 3가지 (2) 부착높이 15m 이상 20m 미만 4가지</p>
+      <ol class="steps">
+        <li>(1) 불꽃감지기, 광전식 분리형 중 아날로그 방식, 광전식 공기흡입형 중 아날로그 방식</li>
+        <li>(2) 불꽃감지기, 연기복합형, 이온화식 1종, 광전식 1종(스포트형·분리형·공기흡입형)</li>
+      </ol>
+      <div class="answer"><strong>답</strong> (1) 불꽃감지기·광전식 분리형(아날로그)·광전식 공기흡입형(아날로그) (2) 불꽃감지기·연기복합형·이온화식 1종·광전식 1종</div>
+      <div class="memo"><strong>외울 것</strong> 20m 이상은 불꽃 + 광전식 아날로그(분리형·공기흡입형)만. 2026.3.1 시행 NFTC 203 표 2.4.1과 동일.</div>
+    </article>
+
+    <article class="q" id="q17">
+      <h3>17번 · 설치기준 · 피난구유도등 설치장소·높이</h3>
+      <p class="q-meta">배점 7</p>
+      <p class="q-summary">(1) 피난구유도등을 설치하여야 하는 장소 4가지 (2) 피난구의 바닥으로부터 높이 ( )m 이상으로서 출입구에 인접하도록 설치</p>
+      <ol class="steps">
+        <li>① 옥내로부터 직접 지상으로 통하는 출입구 및 그 부속실의 출입구</li>
+        <li>② 직통계단·직통계단의 계단실 및 그 부속실의 출입구</li>
+        <li>③ 제1호·제2호에 따른 출입구에 이르는 복도 또는 통로로 통하는 출입구</li>
+        <li>④ 안전구획된 거실로 통하는 출입구</li>
+        <li>(2) 1.5m 이상</li>
+      </ol>
+      <div class="answer"><strong>답</strong> (1) 위 4가지 (2) 1.5m</div>
+      <div class="memo"><strong>외울 것</strong> 피난구유도등 = 출입구 상단·바닥 1.5m 이상, 출입구에 인접.</div>
+    </article>
+
     <div class="pager">
-      <a href="2024-3.html">← 이전</a>
-      <a href="2025-2.html">다음 →</a>
+      <a href="2024-3.html">← 2024년 3회</a>
+      <a href="2025-2.html">2025년 2회 →</a>
     </div>
   </main>
-  <footer>공개 사이트에는 풀이·공식만 둔다.</footer>
+  <footer>공개 기출 복원 해설 기준 — 실제 시험지와 일부 수치·도면·순서가 다를 수 있다. 수치는 NFTC 203·504 현행 기준이 우선한다. 문제 원문·도면은 올리지 않는다.</footer>
 </body>
 </html>

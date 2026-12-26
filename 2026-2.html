@@ -10,10 +10,11 @@
   <header class="hero">
     <div class="wrap">
       <span class="badge">W6</span>
+      <span class="badge">18문항</span>
       <span class="badge">시행 2026-07-19 (일)</span>
-      <span class="badge">1회독 · 최신 경향</span>
+      <span class="badge">공개 기출 복원</span>
       <h1>2026년 2회 풀이</h1>
-      <p>로컬 PDF(2026년 2회 실기 기출, 예: <code>소방설비기사_전기_실기기출_26년2회.pdf</code>)를 옆에 둔다. 이 페이지는 아직 뼈대만 있다.</p>
+      <p>로컬 PDF <code>소방설비기사_전기_실기기출_26년2회.pdf</code>를 옆에 두고 푼다. 아래는 공개 기출 복원 기준의 풀이 18문항이다. 문제 원문은 올리지 않는다.</p>
     </div>
   </header>
   <nav class="toc">
@@ -26,25 +27,258 @@
     </div>
   </nav>
   <main>
-    <section>
-      <h2>이번 주차(W6 · 2/1 ~ 2/7)에 채움</h2>
-      <p class="stub">PDF를 먼저 시간 재고 풀고, 풀이는 문항 순서대로 이 아래에 넣는다.<br>문제 원문은 올리지 않는다.</p>
+    <section id="source">
+      <h2>복원 기준 · 출처</h2>
+      <div class="warn">공개 기출 복원 기준 — 실제 시험지와 일부 수치·도면·순서가 다를 수 있으며, 개정 전 기준은 각 문항 메모에 표시했습니다.</div>
+      <p class="note">공개 기출 복원 기준 — 기출콕 2026년 2회 18문항 복원/해설(<a href="https://gichulkok.com/sobang-seolbi-gisa-jeongi-silgi/2026-2">https://gichulkok.com/sobang-seolbi-gisa-jeongi-silgi/2026-2</a>, 문항별 2026-2/1 ~ 2026-2/18), 네이버 블로그 '케빈' 2026년 2회 복원 정리(<a href="https://m.blog.naver.com/kevin-111/224353146140">https://m.blog.naver.com/kevin-111/224353146140</a>). 18문항 모두 확보. 배점은 문항 페이지에 표시된 문항만 기재.</p>
     </section>
-    <section>
-      <h2>풀이 넣는 순서</h2>
+
+    <article class="q" id="q1">
+      <h3>1번 · 빈칸 · 비상방송설비 설치기준 빈칸</h3>
+      <p class="q-meta">배점 5</p>
+      <p class="q-summary">비상방송설비 화재안전기술기준의 (가)~(라) ①~⑤ 빈칸: 확성기 음성입력, 음량조정기 배선, 자동 방송 개시 소요시간, 조작부 스위치 설치 높이.</p>
       <ol class="steps">
-        <li>PDF를 옆에 두고 3시간을 재어 끝까지 푼다. 막힌 문항은 표시만 하고 넘긴다.</li>
-        <li>계산 문항은 <a href="index.html#cheatsheet">치트시트</a> 공식 5세트로 검산한다.</li>
-        <li>감지기·설치기준 단답은 <a href="index.html#focus-2026">빈출 6대 영역</a>과 NFTC 203 현행본으로 대조한다.</li>
-        <li>틀린 문항은 <code>article.q</code>에 <strong>별표</strong>를 달고, 3회독 약점 재풀이(<a href="review.html">review.html</a>)로 보낸다.</li>
+        <li>확성기 음성입력: 실외 3W 이상(실내 1W 이상)</li>
+        <li>음량조정기 배선: 3선식</li>
+        <li>기동장치 화재신호 수신 후 방송 자동 개시까지 10초 이하</li>
+        <li>조작부 조작스위치: 바닥으로부터 0.8m 이상 1.5m 이하</li>
       </ol>
-      <p class="note">W6은 2026년 2·3회를 같은 주에 묶어 최신 출제 경향을 본다. 2026년 3회 분석에서 확인된 신출·개정 포인트는 <a href="2026-3.html">2026년 3회</a> 페이지에 정리해 두었다.</p>
-    </section>
+      <div class="answer"><strong>답</strong> ① 3W ② 3선식 ③ 10초 ④ 0.8m ⑤ 1.5m</div>
+      <div class="memo"><strong>외울 것</strong> 실내 1W·실외 3W, 3선식, 10초, 0.8~1.5m. 2026-3 4번과 같은 기준.</div>
+    </article>
+
+    <article class="q" id="q2">
+      <h3>2번 · 계산 · 스프링클러설비용 펌프 전동기 용량[kW]</h3>
+      <p class="q-meta">배점 5</p>
+      <p class="q-summary">분당 유량 2,400L, 양정 100m, 펌프 효율 0.6, 전달계수 1.1일 때 스프링클러설비용 펌프의 전동기 용량[kW].</p>
+      <ol class="steps">
+        <li>유량 2,400L/min = 2.4m³/min = 0.04m³/s</li>
+        <li>P = 9.8 × 0.04 × 100 × 1.1 ÷ 0.6 = 71.87kW</li>
+      </ol>
+      <div class="formula">P = 9.8 Q H K / η [kW] (Q: m³/s, H: m, K: 전달계수, η: 펌프 효율)</div>
+      <div class="answer"><strong>답</strong> 71.87kW</div>
+      <div class="memo"><strong>외울 것</strong> 분당 유량 근사식 P = 0.163 Q H K/η (Q: m³/min)로 풀면 71.72kW로 끝자리가 달라진다 — 9.8×Q(m³/s) 식 권장.</div>
+    </article>
+
+    <article class="q" id="q3">
+      <h3>3번 · 단답 · 옥내소화전설비 비상전원의 종류 3가지</h3>
+      <p class="q-meta">배점 5</p>
+      <p class="q-summary">옥내소화전설비의 비상전원 종류를 3가지 쓰는 문제.</p>
+      <ol class="steps">
+        <li>비상전원 종류: 자가발전설비, 축전지설비, 전기저장장치</li>
+      </ol>
+      <div class="answer"><strong>답</strong> 자가발전설비, 축전지설비, 전기저장장치</div>
+      <div class="memo"><strong>외울 것</strong> '전기저장장치'까지 3가지로 암기.</div>
+    </article>
+
+    <article class="q" id="q4">
+      <h3>4번 · 단답 · 교차회로방식 적용 소화설비 (보기 선택)</h3>
+      <p class="q-meta">배점 5</p>
+      <p class="q-summary">교차회로방식의 정의를 제시하고 [보기](분말소화설비, 이산화탄소소화설비, 건식 스프링클러설비, 일제살수식 스프링클러설비, 옥내소화전설비, 할로겐화합물 및 불활성기체소화설비)에서 교차회로방식을 적용하는 소화설비를 모두 골라 쓰는 문제.</p>
+      <ol class="steps">
+        <li>교차회로방식: 하나의 방호구역에 2 이상의 감지기회로를 두고 동시에 감지될 때 소화설비가 작동하는 방식</li>
+        <li>적용 설비: 분말소화설비, 이산화탄소소화설비, 할로겐화합물 및 불활성기체소화설비, 일제살수식 스프링클러설비</li>
+        <li>건식 스프링클러설비·옥내소화전설비는 감지기회로로 작동하지 않으므로 제외</li>
+      </ol>
+      <div class="answer"><strong>답</strong> 분말소화설비, 이산화탄소소화설비, 할로겐화합물 및 불활성기체소화설비, 일제살수식 스프링클러설비</div>
+      <div class="memo"><strong>외울 것</strong> 건식 스프링클러·옥내소화전은 ✕. 교차회로 감지기는 축적기능이 없는 것으로 설치.</div>
+    </article>
+
+    <article class="q" id="q5">
+      <h3>5번 · 계산 · P형 수신기 감지기회로 평상시 감시전류·동작 시 전류</h3>
+      <p class="q-meta">배점 5</p>
+      <p class="q-summary">종단저항 10kΩ, 릴레이저항 750Ω, 배선저항 50Ω, 회로전압 DC 24V일 때 (1) 평상시 감시전류 (2) 감지기 동작 시 전류.</p>
+      <ol class="steps">
+        <li>평상시: 감지기 접점이 열려 종단저항·릴레이저항·배선저항이 직렬 → I = 24 ÷ (10,000 + 750 + 50) = 24 ÷ 10,800 = 0.00222A = 2.22mA</li>
+        <li>동작 시: 접점이 닫혀 종단저항이 단락 → I = 24 ÷ (750 + 50) = 0.03A = 30mA</li>
+      </ol>
+      <div class="formula">I = V / R</div>
+      <div class="answer"><strong>답</strong> (1) 2.22mA (2) 30mA</div>
+      <div class="memo"><strong>외울 것</strong> 평상시 10kΩ 포함, 동작 시 종단저항 제외.</div>
+    </article>
+
+    <article class="q" id="q6">
+      <h3>6번 · 설치기준 · 피난구유도등 (설치장소·높이·표시면 색상)</h3>
+      <p class="q-meta">배점 5</p>
+      <p class="q-summary">피난구유도등의 (1) 설치 장소 3가지(법령 용어대로) (2) 설치 높이 (3) 표시면 바탕색·문자색.</p>
+      <ol class="steps">
+        <li>설치 장소: 옥내로부터 직접 지상으로 통하는 출입구 및 그 부속실의 출입구 / 직통계단, 직통계단의 계단실 및 그 부속실의 출입구 / 출입구에 이르는 복도 또는 통로로 통하는 출입구 / 안전구획된 거실로 통하는 출입구 중 3가지</li>
+        <li>설치 높이: 1.5m 이상</li>
+        <li>표시면: 녹색 바탕에 백색 문자</li>
+      </ol>
+      <div class="answer"><strong>답</strong> (1) 옥내로부터 직접 지상으로 통하는 출입구 및 그 부속실의 출입구, 직통계단·직통계단의 계단실 및 그 부속실의 출입구, 출입구에 이르는 복도 또는 통로로 통하는 출입구, 안전구획된 거실로 통하는 출입구 중 3가지 (2) 1.5m 이상 (3) 바탕 녹색, 문자 백색</div>
+      <div class="memo"><strong>외울 것</strong> 피난구유도등 1.5m 이상 / 통로유도등 1m 이하.</div>
+    </article>
+
+    <article class="q" id="q7">
+      <h3>7번 · 빈칸 · 광전식 감지기 작동원리 빈칸</h3>
+      <p class="q-meta">배점 4</p>
+      <p class="q-summary">[보기](증가, 감소, 일정, 산란광, 감광, 차동)에서 골라 광전식 스포트형·분리형 감지기의 수광량 변화와 검출방식 빈칸 완성.</p>
+      <ol class="steps">
+        <li>광전식 스포트형: 연기에 의해 수광부 수광량이 증가 → 산란광식</li>
+        <li>광전식 분리형: 연기에 의해 수광량이 감소 → 감광식</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ① 증가 ② 산란광 ③ 감소 ④ 감광</div>
+      <div class="memo"><strong>외울 것</strong> 스포트형=산란광식(수광량 증가), 분리형=감광식(수광량 감소).</div>
+    </article>
+
+    <article class="q" id="q8">
+      <h3>8번 · 빈칸 · 열전대식 차동식 분포형 감지기 (명칭·설치기준)</h3>
+      <p class="q-meta">배점 8</p>
+      <p class="q-summary">열전대식 차동식 분포형 감지기 그림의 (가)(나) 명칭과 설치기준 빈칸 6개.</p>
+      <ol class="steps">
+        <li>(가) 검출부, (나) 열전대부</li>
+        <li>열전대부: 감지구역 바닥면적 18m²마다 1개 이상(주요구조부가 내화구조이면 22m²마다)</li>
+        <li>바닥면적이 72m²(내화구조 88m²) 이하이면 4개 이상</li>
+        <li>하나의 검출부에 접속하는 열전대부는 20개 이하</li>
+      </ol>
+      <div class="answer"><strong>답</strong> (가) 검출부, (나) 열전대부 / ① 18m² ② 내화구조 ③ 22m² ④ 72m² ⑤ 88m² ⑥ 20개</div>
+      <div class="memo"><strong>외울 것</strong> 18·22 / 72·88 / 20 — 내화구조는 면적이 커진다.</div>
+    </article>
+
+    <article class="q" id="q9">
+      <h3>9번 · 계산 · 경동선 저항 온도상승 계산</h3>
+      <p class="q-meta">배점 4</p>
+      <p class="q-summary">20℃에서 100Ω, 저항온도계수 0.00393인 경동선이 100℃로 상승했을 때 저항값[Ω].</p>
+      <ol class="steps">
+        <li>R2 = R1 [1 + α(t2 − t1)]</li>
+        <li>= 100 × [1 + 0.00393 × (100 − 20)] = 100 × 1.3144 = 131.44Ω</li>
+      </ol>
+      <div class="formula">R2 = R1 [1 + α(t2 − t1)]</div>
+      <div class="answer"><strong>답</strong> 131.44Ω</div>
+      <div class="memo"><strong>외울 것</strong> Δt = 100 − 20 = 80℃.</div>
+    </article>
+
+    <article class="q" id="q10">
+      <h3>10번 · 계산 · 통로유도등 필요 개수 (도면, 10m 격자)</h3>
+      <p class="q-summary">사무실 용도 건축물 복도 평면도(격자 한 칸 10m)에서 통로유도등의 최소 필요 개수를 구하는 문제.</p>
+      <ol class="steps">
+        <li>복도통로유도등은 복도의 구부러진 모퉁이와 보행거리 20m마다(바닥으로부터 1m 이하) 설치</li>
+        <li>직선 복도마다 ceil(길이/20 − 1): 50m→2개, 40m→1개, 30m→1개</li>
+        <li>50m 복도 4곳 × 2 = 8개, 40m 복도 1개, 30m 복도 2곳 × 1 = 2개 → 직선부 11개</li>
+        <li>교차점 2곳 × 1 = 2개 → 모두 13개</li>
+      </ol>
+      <div class="formula">직선부 개수 = ceil(L/20 − 1), 교차점·굽는 곳마다 1개</div>
+      <div class="answer"><strong>답</strong> 13개</div>
+      <div class="memo"><strong>외울 것</strong> 보행거리 20m마다 + 모퉁이·교차점.</div>
+    </article>
+
+    <article class="q" id="q11">
+      <h3>11번 · 단답 · 유도등 비상전원 (종류·용량)</h3>
+      <p class="q-meta">배점 4</p>
+      <p class="q-summary">유도등 비상전원의 (1) 종류 (2) 11층 이상 층 또는 지하층·무창층의 도매시장·소매시장·여객자동차터미널·지하역사·지하상가인 경우 유효 작동 시간.</p>
+      <ol class="steps">
+        <li>비상전원 종류: 축전지</li>
+        <li>해당 대상: 60분 이상 (평상시 20분 이상)</li>
+      </ol>
+      <div class="answer"><strong>답</strong> (1) 축전지 (2) 60분 이상</div>
+      <div class="memo"><strong>외울 것</strong> 평상시 20분, 11층 이상·지하층·무창층의 특정 용도는 60분.</div>
+    </article>
+
+    <article class="q" id="q12">
+      <h3>12번 · 빈칸 · 자동화재속보설비 설치대상·설치 제외</h3>
+      <p class="q-summary">자동화재속보설비를 설치해야 하는 특정소방대상물의 빈칸 ①~④와 설치하지 않을 수 있는 경우를 쓰는 문제.</p>
+      <ol class="steps">
+        <li>① 노유자 생활시설</li>
+        <li>② 수련시설(숙박시설이 있는 것만), ③ 바닥면적 500m² 이상인 층이 있는 것</li>
+        <li>④ 판매시설 중 전통시장</li>
+        <li>설치 제외: 방재실 등 화재수신기가 설치된 장소에 24시간 화재를 감시할 수 있는 사람이 근무하는 경우</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ① 노유자 ② 수련시설 ③ 500m² ④ 전통시장 / 설치하지 않을 수 있는 경우: 방재실 등 화재수신기가 설치된 장소에 24시간 화재를 감시할 수 있는 사람이 근무하는 경우</div>
+      <div class="memo"><strong>외울 것</strong> '24시간 화재 상시 감시 인력'이 제외 요건.</div>
+    </article>
+
+    <article class="q" id="q13">
+      <h3>13번 · 시퀀스 · 예비전원 절환 시퀀스 (인터록·열동계전기)</h3>
+      <p class="q-meta">배점 5</p>
+      <p class="q-summary">상용전원·예비전원 번갈아 운전하는 시퀀스에서 MC1 여자 중 MC2 동작을 막는 접점, 회로 이름, 과부하 보호 기기를 쓰는 문제.</p>
+      <ol class="steps">
+        <li>MC2 코일 회로에 직렬로 넣는 MC1의 접점: b접점</li>
+        <li>서로 상대의 b접점으로 동시 동작을 막는 회로: 인터록</li>
+        <li>전동기 과부하 보호 기기: 열동계전기(THR)</li>
+      </ol>
+      <div class="answer"><strong>답</strong> (1) b접점 (2) 인터록 (3) 열동계전기(THR)</div>
+      <div class="memo"><strong>외울 것</strong> 인터록 = 상대 MC의 b접점을 코일 회로에 직렬.</div>
+    </article>
+
+    <article class="q" id="q14">
+      <h3>14번 · 설치기준 · 자동방화셔터 설치기준 3가지</h3>
+      <p class="q-summary">자동방화셔터의 설치기준을 3가지 쓰는 문제(전동방식·수동방식으로 개폐할 수 있는 요건은 제외).</p>
+      <ol class="steps">
+        <li>피난이 가능한 60분+ 방화문 또는 60분 방화문으로부터 3m 이내에 별도로 설치</li>
+        <li>불꽃감지기 또는 연기감지기 중 하나와 열감지기를 설치</li>
+        <li>불꽃이나 연기를 감지한 경우 일부 폐쇄되는 구조</li>
+        <li>열을 감지한 경우 완전 폐쇄되는 구조</li>
+      </ol>
+      <div class="answer"><strong>답</strong> 예: ① 피난이 가능한 60분+ 방화문 또는 60분 방화문으로부터 3m 이내에 별도로 설치 ② 불꽃감지기 또는 연기감지기 중 하나와 열감지기를 설치 ③ 불꽃·연기 감지 시 일부 폐쇄 구조 ④ 열 감지 시 완전 폐쇄 구조</div>
+      <div class="memo"><strong>외울 것</strong> 전동·수동 개폐 요건은 문제에서 제외. '일부 폐쇄(불꽃·연기) / 완전 폐쇄(열)'.</div>
+    </article>
+
+    <article class="q" id="q15">
+      <h3>15번 · 계산 · 비내화구조 차동식 스포트형 1종 감지기 수량·경계구역</h3>
+      <p class="q-meta">배점 7</p>
+      <p class="q-summary">비내화구조 건물, 차동식 스포트형 1종 감지기, 천장 높이 3.8m. 평면도 A~E실의 감지기 개수와 건물 전체의 경계구역 수.</p>
+      <ol class="steps">
+        <li>비내화구조·부착높이 4m 미만 차동식 스포트형 1종: 1개당 50m²</li>
+        <li>A 10×7=70 → 70÷50=1.4 → 2개</li>
+        <li>B 10×16=160 → 3.2 → 4개</li>
+        <li>C 20×15=300 → 6개</li>
+        <li>D 10×15=150 → 3개</li>
+        <li>E 30×8=240 → 4.8 → 5개</li>
+        <li>전체 면적 (10+20+10)×(7+8+8) = 920m² → 920÷600 = 1.53 → 2개 경계구역</li>
+      </ol>
+      <div class="formula">감지기 수 = ceil(실면적/50), 경계구역 수 = ceil(전체면적/600)</div>
+      <div class="answer"><strong>답</strong> A실 2개, B실 4개, C실 6개, D실 3개, E실 5개 / 건물 전체 경계구역 2개</div>
+      <div class="memo"><strong>외울 것</strong> 실별 개수는 올림, 경계구역은 층 전체 면적으로 계산.</div>
+    </article>
+
+    <article class="q" id="q16">
+      <h3>16번 · 계산 · 내화구조 건물 감지기 수량 (층고·반자 조건)</h3>
+      <p class="q-meta">배점 7</p>
+      <p class="q-summary">내화구조 지하 1층·지상 5층, 층고 4.3m, 천장~반자 0.5m, 각 실 반자 설치. (가)실 차동식 스포트형 2종, (나)실 연기감지기 2종, (다)실 정온식 스포트형 1종, 복도 연기감지기 2종의 각 설치 개수.</p>
+      <ol class="steps">
+        <li>반자 높이 = 4.3 − 0.5 = 3.8m → 4m 미만</li>
+        <li>내화구조 4m 미만 1개당 면적: 차동식 스포트형 2종 70m², 연기감지기 2종 150m², 정온식 스포트형 1종 60m²</li>
+        <li>(가) 10×13=130 → 130÷70=1.86 → 2개</li>
+        <li>(나) 12×13=156 → 156÷150=1.04 → 2개</li>
+        <li>(다) (9+5)×13=182 → 182÷60=3.03 → 4개</li>
+        <li>복도 연기감지기: 10+12+9=31m → 31÷30=1.03 → 2개</li>
+      </ol>
+      <div class="formula">개수 = ceil(면적 / 1개당 면적), 복도 = ceil(길이/30)</div>
+      <div class="answer"><strong>답</strong> (가)실 2개, (나)실 2개, (다)실 4개, 복도 2개</div>
+      <div class="memo"><strong>외울 것</strong> 층고 4.3m에서 반자 사이 0.5m를 빼야 부착높이 3.8m(4m 미만)이 된다. 복도 연기감지기는 보행거리 30m마다.</div>
+    </article>
+
+    <article class="q" id="q17">
+      <h3>17번 · 단답 · 금속관 배선 설치 가능 장소 ○/× 표시</h3>
+      <p class="q-meta">배점 7</p>
+      <p class="q-summary">표의 배선 장소 7곳(옥내 노출/은폐, 점검 가능/불가능, 건조/습기, 옥측·옥외 우선내/우선외)에 금속관 배선 시설 가능 여부를 ○/×로 표시하는 문제.</p>
+      <ol class="steps">
+        <li>금속관 배선은 관이 전선을 기계적으로 보호하고 습기에도 견디므로 모든 장소에 시설 가능</li>
+        <li>① ~ ⑦ 모두 ○</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ① ○ ② ○ ③ ○ ④ ○ ⑤ ○ ⑥ ○ ⑦ ○ (모두 ○)</div>
+      <div class="memo"><strong>외울 것</strong> 금속관 배선은 옥내 노출·은폐(점검 가능/불가능), 건조·습기, 옥측·옥외 우선내·우선외 모두 가능(합성수지관·가요전선관과 비교해 암기).</div>
+    </article>
+
+    <article class="q" id="q18">
+      <h3>18번 · 서술 · 수신기 예비전원 (축전지 종류·예비전원시험 목적)</h3>
+      <p class="q-meta">배점 6</p>
+      <p class="q-summary">자동화재탐지설비 수신기의 (1) 예비전원용 축전지 종류 2가지 (2) 예비전원시험의 목적 2가지.</p>
+      <ol class="steps">
+        <li>축전지: 원통밀폐형 니켈카드뮴 축전지, 무보수 밀폐형 연축전지</li>
+        <li>목적 ①: 상용전원·비상전원 정전 시 자동으로 예비전원으로 절환되고 복구 시 자동으로 상용전원으로 복귀하는지 확인</li>
+        <li>목적 ②: 예비전원의 전압·용량이 규정에 적합하고 예비전원으로 수신기의 경보·표시등이 정상 동작하는지 확인</li>
+      </ol>
+      <div class="answer"><strong>답</strong> (1) 원통밀폐형 니켈카드뮴 축전지, 무보수 밀폐형 연축전지 (2) ① 정전 시 예비전원 자동 절환·복구 시 자동 복귀 확인 ② 예비전원 전압·용량 적합 및 경보·표시등 정상 동작 확인</div>
+      <div class="memo"><strong>외울 것</strong> 축전지 2종류 + 시험 목적 2가지 단골.</div>
+    </article>
+
     <div class="pager">
       <a href="2026-1.html">← 2026년 1회</a>
       <a href="2026-3.html">2026년 3회 →</a>
     </div>
   </main>
-  <footer>공개 사이트에는 풀이·공식만 둔다.</footer>
+  <footer>공개 기출 복원 해설 기준 — 실제 시험지와 일부 수치·도면·순서가 다를 수 있다. 수치는 NFTC 203·504 현행 기준이 우선한다. 문제 원문·도면은 올리지 않는다.</footer>
 </body>
 </html>

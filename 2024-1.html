@@ -10,29 +10,276 @@
   <header class="hero">
     <div class="wrap">
       <span class="badge">W2</span>
+      <span class="badge">18문항</span>
       <span class="badge">시행 2024-04-27</span>
+      <span class="badge">공개 기출 복원</span>
       <h1>2024년 1회 풀이</h1>
-      <p>로컬 PDF <code>2024 소방설비기사(전기) 1회 실기.pdf</code>를 옆에 둔다. 이 페이지는 아직 뼈대만 있다.</p>
+      <p>로컬 PDF <code>2024 소방설비기사(전기) 1회 실기.pdf</code>를 옆에 두고 푼다. 아래는 공개 기출 복원 기준의 풀이 18문항이다. 문제 원문은 올리지 않는다.</p>
     </div>
   </header>
   <nav class="toc">
     <div class="wrap">
       <a href="index.html">목차</a>
       <a href="index.html#cheatsheet">치트시트</a>
+      <a href="index.html#focus-2026">빈출 6대 영역</a>
       <a href="2023-1.html">2023-1</a>
       <a class="here" href="2024-1.html">2024년 1회</a>
     </div>
   </nav>
   <main>
-    <section>
-      <h2>이번 주차에 채움</h2>
-      <p class="stub">PDF를 먼저 풀고, 풀이는 이 회차 주차에 문항 순서대로 넣는다.<br>문제 원문은 올리지 않는다.</p>
+    <section id="source">
+      <h2>복원 기준 · 출처</h2>
+      <div class="warn">공개 기출 복원 기준 — 실제 시험지와 일부 수치·도면·순서가 다를 수 있으며, 개정 전 기준은 각 문항 메모에 표시했습니다.</div>
+      <p class="note">공개 기출 복원 기준. 18문항 전부 확보. 출처: 기출콕 <a href="https://gichulkok.com/sobang-seolbi-gisa-jeongi-silgi/2024-1">https://gichulkok.com/sobang-seolbi-gisa-jeongi-silgi/2024-1</a> (문항별 1~18 페이지, 정답·해설), 다산에듀 2026 기출문제집 미리보기 <a href="https://www.dasanebook.com/library/book/926/trial">https://www.dasanebook.com/library/book/926/trial</a> (2024년 제1회 1~10번 원문·배점·정답), ybgray 티스토리 <a href="https://ybgray.tistory.com/entry/%EC%86%8C%EB%B0%A9%EC%84%A4%EB%B9%84%EA%B8%B0%EC%82%AC%EC%A0%84%EA%B8%B0-%EC%8B%A4%EA%B8%B0-2024%EB%85%84-1%ED%9A%8C-%EA%B8%B0%EC%B6%9C%EB%AC%B8%EC%A0%9C-%ED%95%B4%EC%84%A4">https://ybgray.tistory.com/entry/소방설비기사전기-실기-2024년-1회-기출문제-해설</a> (교차 확인). 1~10번 배점은 다산에듀 기출문제집 표기 기준, 11~18번 배점은 기출콕 표기 기준. 문항 순서는 기출콕 복원 순서 기준(ybgray는 5~17번 순서가 조금 다름).</p>
     </section>
+
+    <article class="q" id="q1">
+      <h3>1번 · 계산 · 연축전지 반응식·공칭전압·충전방식·축전지 용량</h3>
+      <p class="q-meta">배점 8</p>
+      <p class="q-summary">(1) PbO2+2H2SO4+Pb → ( )+2H2O+PbSO4 빈칸 (2) 연축전지·알칼리축전지 공칭전압 (3) 충전기·축전지·부하를 나란히 묶어 상시 만충으로 두는 충전방식 (4) 200V 비상조명 60W 100개+30W 70개, 연축전지 HS형 100cell, 방전 30분, 최저온도 5℃, 최저허용전압 195V, K=1.2, L=0.8일 때 필요 용량.</p>
+      <ol class="steps">
+        <li>방전 생성물은 황산납(PbSO4).</li>
+        <li>공칭전압: 연축전지 2V/cell, 알칼리축전지 1.2V/cell.</li>
+        <li>충전기·축전지·부하를 병렬로 묶어 늘 만충 상태로 두는 방식 = 부동충전방식.</li>
+        <li>부하전력 P = 60×100 + 30×70 = 8,100W → I = 8,100/200 = 40.5A.</li>
+        <li>C = K·I / L = 1.2 × 40.5 / 0.8 = 60.75Ah.</li>
+      </ol>
+      <div class="formula">I = P/V, C = K·I / L (= (1/L)ΣKI)</div>
+      <div class="answer"><strong>답</strong> ① PbSO4 ② 연축전지 2V/cell, 알칼리축전지 1.2V/cell ③ 부동충전방식 ④ 60.75Ah</div>
+      <div class="memo"><strong>외울 것</strong> 보수율 L로 나누고 용량환산시간계수 K를 곱한다. 부동충전(상시 만충·병렬) vs 부하전환·세류충전 구분.</div>
+    </article>
+
+    <article class="q" id="q2">
+      <h3>2번 · 계산 · 광속법 조도 계산 — 조명기구 1개당 광속</h3>
+      <p class="q-meta">배점 4</p>
+      <p class="q-summary">가로 20m·세로 15m 방재센터, 같은 조명기구 40개, 평균조도 100lx, 조명율 50%, 유지율 85%. 조명기구 1개가 내야 하는 광속[lm].</p>
+      <ol class="steps">
+        <li>바닥면적 A = 20×15 = 300㎡, 필요한 도달 광속 = E·A = 100×300 = 30,000lm.</li>
+        <li>조명율 U·유지율 M = 0.5×0.85 = 0.425 → 전체 총광속 = 30,000/0.425 = 70,588lm.</li>
+        <li>기구당 F = E·A/(U·M·N) = 30,000/(0.5×0.85×40) = 1,764.7lm.</li>
+      </ol>
+      <div class="formula">N = E·A/(F·U·M) → F = E·A/(U·M·N)</div>
+      <div class="answer"><strong>답</strong> 1,764.7 lm (약 1,764lm)</div>
+      <div class="memo"><strong>외울 것</strong> 유지율 M(감광보상율 D=1/M). 광속법 공식은 숫자 조건만 바꿔 반복 출제.</div>
+    </article>
+
+    <article class="q" id="q3">
+      <h3>3번 · 단답 · 부착높이 15m 이상 20m 미만 설치 가능 감지기</h3>
+      <p class="q-meta">배점 4</p>
+      <p class="q-summary">부착높이 15m 이상 20m 미만 장소에 설치할 수 있는 감지기 4가지.</p>
+      <ol class="steps">
+        <li>① 이온화식 1종 ② 광전식 1종(스포트형·분리형·공기흡입형) ③ 연기복합형 ④ 불꽃감지기.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ① 이온화식 1종 ② 광전식 1종 ③ 연기복합형 ④ 불꽃감지기</div>
+      <div class="memo"><strong>외울 것</strong> 2026.3.1 시행 NFTC 203 개정으로 부착높이별 감지기 표가 바뀐 부분이 있으니 최신 기준 대조. 20m 이상은 불꽃+광전식 아날로그(분리형·공기흡입형)만.</div>
+    </article>
+
+    <article class="q" id="q4">
+      <h3>4번 · 계산 · 저수조 양수 시간</h3>
+      <p class="q-meta">배점 4</p>
+      <p class="q-summary">지상 10m 높이 1,000㎥ 저수조. 펌프효율 80%, 여유계수 1.2, 전동기 용량 15kW. 가득 채우는 시간(분, 소수점 버림).</p>
+      <ol class="steps">
+        <li>P = K·9.8·Q·H/η → 15kW = 1.2×9.8×Q×10/0.8.</li>
+        <li>Q = 15×0.8/(1.2×9.8×10) = 0.10204㎥/s.</li>
+        <li>t = 1,000/0.10204 ≈ 9,800s ÷ 60 = 163.33분 → 소수점 버림 163분.</li>
+      </ol>
+      <div class="formula">P = K·9.8·Q·H/η (또는 P = 0.163·Q[min]·H·K/η [kW])</div>
+      <div class="answer"><strong>답</strong> 163분</div>
+      <div class="memo"><strong>외울 것</strong> 단위: Q[㎥/s]면 9.8, Q[㎥/min]이면 0.163. 소수점 이하 버림 요구 확인.</div>
+    </article>
+
+    <article class="q" id="q5">
+      <h3>5번 · 시퀀스 · 타이머 2개 반복 시퀀스 동작 순서</h3>
+      <p class="q-meta">배점 6</p>
+      <p class="q-summary">PB를 누르고 있는 동안 X1, T1(1초), X2, T2(2초), PL의 동작을 시간 흐름으로 설명. PB–X1 코일, X1-a·X2-b 직렬–T1, (T1-a ∥ X2-a)·T2-b–X2, X2-a–T2 코일·PL.</p>
+      <ol class="steps">
+        <li>PB를 누르면 X1 여자(X1은 자기유지 없음 → 누르는 동안만 여자).</li>
+        <li>X1-a 닫힘, X2-b를 거쳐 T1 여자 → 1초 뒤 T1-a 닫힘 → T2-b를 거쳐 X2 여자, T2 시간측정 시작.</li>
+        <li>X2 여자로 X2-b 열림 → T1 소자. X2-a로 자기유지.</li>
+        <li>T2가 2초 세어 T2-b 열면 X2 소자 → T2·PL 소자 → 회로 초기 상태로 복귀(반복).</li>
+      </ol>
+      <div class="answer"><strong>답</strong> PB 누르는 동안 X1 계속 여자, T1은 1초 여자 후 소자, X2·T2·PL은 2초 여자 → 1초 소자 반복</div>
+      <div class="memo"><strong>외울 것</strong> 타이머 a접점=한시동작 후 닫힘, b접점=한시동작 후 열림. X2가 여자되면 X2-b가 T1을 끊는다.</div>
+    </article>
+
+    <article class="q" id="q6">
+      <h3>6번 · 빈칸 · 누전경보기 등급 설치 기준 빈칸</h3>
+      <p class="q-meta">배점 6</p>
+      <p class="q-summary">경계전로 정격전류 60A 초과→1급, 60A 이하→1급 또는 2급, 60A 초과 경계전로가 60A 이하 분기회로로 나뉘면 분기회로마다 2급 설치 시 1급 설치로 봄.</p>
+      <ol class="steps">
+        <li>정격전류 60A 초과 전로: 1급 누전경보기.</li>
+        <li>60A 이하 전로: 1급 또는 2급.</li>
+        <li>60A 초과 경계전로의 분기회로(각 60A 이하)마다 2급을 달면 1급을 단 것으로 본다.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ① 60A ② 1급 ③ 2급</div>
+      <div class="memo"><strong>외울 것</strong> 60A 기준 하나만 기억. '초과=1급, 이하=1급 또는 2급, 분기 2급=1급 간주'.</div>
+    </article>
+
+    <article class="q" id="q7">
+      <h3>7번 · 단답 · 비상콘센트 전선 용량·표시등 색·절연저항 판정</h3>
+      <p class="q-meta">배점 6</p>
+      <p class="q-summary">(1) 전용회로에 비상콘센트 7개일 때 전선 용량은 몇 개분 이상 (2) 보호함 상부 표시등 색 (3) 500V 절연저항계로 전원부–외함 30㏁ 측정 시 적합 여부와 이유.</p>
+      <ol class="steps">
+        <li>전용회로당 비상콘센트 10개 이하, 전선 용량은 3개 이상인 경우 3개분 공급용량의 합 이상 → 3개분.</li>
+        <li>보호함 상부 표시등은 적색.</li>
+        <li>전원부–외함 절연저항은 500V 측정 시 20㏁ 이상이면 적합 → 30㏁은 적합.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> (1) 3개분 (2) 적색 (3) 적합하다 — 20㏁ 이상이므로</div>
+      <div class="memo"><strong>외울 것</strong> 10개 이하·3개분·적색·20㏁ 이상. 옥내소화전함과 접속 시 표시등 겸용 가능.</div>
+    </article>
+
+    <article class="q" id="q8">
+      <h3>8번 · 빈칸 · 단독경보형감지기 설치기준 빈칸</h3>
+      <p class="q-meta">배점 5</p>
+      <p class="q-summary">실마다 설치, 150㎡ 초과 시 150㎡마다 (①) 이상. 계단실은 최상층 (②) 천장. (③) 주전원 제품은 건전지 주기 교환. 상용전원 제품의 (④)는 제품검사 합격품.</p>
+      <ol class="steps">
+        <li>150㎡마다 1개 이상.</li>
+        <li>계단실은 최상층 계단실 천장.</li>
+        <li>건전지 주전원은 주기적으로 교환, 상용전원 제품의 2차전지는 제품검사 합격품.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ① 1개 ② 계단실 ③ 건전지 ④ 2차전지</div>
+      <div class="memo"><strong>외울 것</strong> 150㎡·1개·계단실 최상층·건전지·2차전지.</div>
+    </article>
+
+    <article class="q" id="q9">
+      <h3>9번 · 단답 · 진리표로 논리소자 명칭 판별</h3>
+      <p class="q-meta">배점 7</p>
+      <p class="q-summary">두 입력 A·B의 진리표에서 논리소자 AND 옆 ①~⑦ 열의 명칭과 출력(진리표)을 모두 완성한다(①~⑦은 각각 세로가 모두 맞아야 정답).</p>
+      <ol class="steps">
+        <li>① (1,1)만 0 → NAND.</li>
+        <li>② 입력 중 1이면 1 → OR.</li>
+        <li>③ (0,0)만 1 → NOR.</li>
+        <li>⑦ (1,1)만 1 → AND.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> 명칭: ① NAND ② OR ③ NOR ④ NOR ⑤ OR ⑥ NAND ⑦ AND / 진리표(0,0)·(0,1)·(1,0)·(1,1) 순: ① 1,1,1,0 ② 0,1,1,1 ③ 1,0,0,0 ④ 1,0,0,0 ⑤ 0,1,1,1 ⑥ 1,1,1,0 ⑦ 0,0,0,1</div>
+      <div class="memo"><strong>외울 것</strong> 진리표 판별: 1의 개수·위치로 본다. ④ XOR, ⑤ XNOR 등과 섞지 않기.</div>
+    </article>
+
+    <article class="q" id="q10">
+      <h3>10번 · 빈칸 · 비상콘센트 전원·플러그접속기 빈칸</h3>
+      <p class="q-meta">배점 3</p>
+      <p class="q-summary">전원회로 (①) 단상교류·공급용량 (②) 이상, 플러그접속기는 KS C 8305에 따른 (③), 그 (④)에 접지.</p>
+      <ol class="steps">
+        <li>단상교류 220V, 1.5kVA 이상.</li>
+        <li>접지형 2극 플러그접속기.</li>
+        <li>칼받이의 접지극에 접지공사.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ① 단상교류 220V ② 1.5kVA ③ 접지형 2극 ④ 칼받이의 접지극</div>
+      <div class="memo"><strong>외울 것</strong> 220V·1.5kVA·접지형 2극·칼받이 접지극.</div>
+    </article>
+
+    <article class="q" id="q11">
+      <h3>11번 · 설치기준 · 3로 스위치 2개 배선 방법</h3>
+      <p class="q-meta">배점 5</p>
+      <p class="q-summary">전원과 조명 사이에 3로 스위치 2개를 설치해 어느 쪽에서도 점등·소등되게 하는 배선 방법 설명.</p>
+      <ol class="steps">
+        <li>전원 두 선 중 한 선을 한쪽 3로 스위치 공통 단자에 접속.</li>
+        <li>두 3로 스위치의 나머지 두 전환 단자끼리 두 가닥으로 연결.</li>
+        <li>다른 쪽 3로 스위치 공통 단자에서 조명을 거쳐 전원의 다른 선으로 연결.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> 한쪽 공통단자에 전원 한 선, 두 스위치의 전환단자 2개끼리 2가닥 연결, 다른 쪽 공통단자–조명–전원 다른 선</div>
+      <div class="memo"><strong>외울 것</strong> 3로 스위치 = 공통단자 1 + 전환단자 2. 두 전환단자끼리 2가닥이 핵심.</div>
+    </article>
+
+    <article class="q" id="q12">
+      <h3>12번 · 빈칸 · 공기관식 차동식 분포형 감지기 설치기준 빈칸</h3>
+      <p class="q-summary">(1) 공기관 상호간 거리 일반구조 (①)·내화구조 (②) (2) 검출부 1개당 공기관 길이 (③) (3) 검출부 설치 위치 (④) (4) 감지구역마다 공기관 노출 부분 길이 (⑤).</p>
+      <ol class="steps">
+        <li>일반구조 6m 이하, 내화구조 9m 이하.</li>
+        <li>검출부당 공기관 100m 이하.</li>
+        <li>검출부는 바닥 0.8m 이상 1.5m 이하.</li>
+        <li>노출 부분은 감지구역마다 20m 이상.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ① 6m ② 9m ③ 100m ④ 바닥으로부터 0.8m 이상 1.5m 이하 ⑤ 20m</div>
+      <div class="memo"><strong>외울 것</strong> 6·9·100·0.8~1.5·20. 2024-2 4번에 관련 도면·두께(0.3mm)·바깥지름(1.9mm)·중공동관·경사 5°가 또 나옴.</div>
+    </article>
+
+    <article class="q" id="q13">
+      <h3>13번 · 서술 · 비화재보 방지대책 4가지</h3>
+      <p class="q-meta">배점 6</p>
+      <p class="q-summary">비화재보를 줄이기 위한 방지대책 4가지.</p>
+      <ol class="steps">
+        <li>축적기능이 있는 수신기 설치.</li>
+        <li>주위 환경에 적응성이 있는 감지기 설치.</li>
+        <li>일과성 비화재보 방지기능이 있는 감지기 설치.</li>
+        <li>절연저항이 불량한 선로 교체.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ① 축적기능 수신기 ② 환경 적응성 감지기 ③ 일과성 비화재보 방지기능 감지기 ④ 절연불량 선로 교체</div>
+      <div class="memo"><strong>외울 것</strong> 원인(설비 결함·유지관리 불량·실수/고의)은 2024-1 ybgray 16번에 함께 출제됨.</div>
+    </article>
+
+    <article class="q" id="q14">
+      <h3>14번 · 설치기준 · 누전경보기 전원부 기준 3가지</h3>
+      <p class="q-meta">배점 5</p>
+      <p class="q-summary">누전경보기 전원에 대한 기준 3가지.</p>
+      <ol class="steps">
+        <li>분전반에서 전용회로, 각 극에 개폐기 및 15A 이하 과전류차단기(배선용차단기는 20A 이하·각 극 개폐 가능한 것).</li>
+        <li>분기 시 다른 차단기에 의해 전원이 차단되지 않게.</li>
+        <li>개폐기에는 누전경보기용 표지.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ① 전용회로·각 극 개폐기 및 15A 이하 과전류차단기(배선용 20A 이하) ② 분기 시 다른 차단기로 차단되지 않게 ③ 개폐기에 누전경보기용 표지</div>
+      <div class="memo"><strong>외울 것</strong> 15A 이하(배선용 차단기 20A 이하) 숫자 구분.</div>
+    </article>
+
+    <article class="q" id="q15">
+      <h3>15번 · 단답 · 우선경보 대상 층 (지하3층·지상11층)</h3>
+      <p class="q-summary">지하 3층·지상 11층 자탐 설치 건물. 각 층 화재 시 우선 경보해야 하는 층(경보 대상은 지상 7층~지하 3층).</p>
+      <ol class="steps">
+        <li>지상 2층 이상 화재: 발화층 + 직상 4개층.</li>
+        <li>지상 1층 화재: 발화층 + 직상 4개층 + 지하층 전부.</li>
+        <li>지하층 화재: 발화층 + 직상층(지하1층 화재면 지상 1층) + 나머지 지하층 전부.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> 3층 화재: 3~7층 / 2층 화재: 2~6층 / 1층 화재: 1~5층+지하1~3층 / 지하1층 화재: 지하1~3층+1층 / 지하2층 화재: 지하2·1·3층 / 지하3층 화재: 지하3·2·1층</div>
+      <div class="memo"><strong>외울 것</strong> 우선경보: 2층 이상=발화층+직상 4개층, 1층=+지하 전부, 지하=발화층+직상층+나머지 지하.</div>
+    </article>
+
+    <article class="q" id="q16">
+      <h3>16번 · 시퀀스 · 지구음향장치 정지 결선도</h3>
+      <p class="q-meta">배점 6</p>
+      <p class="q-summary">비상방송 시 자탐 지구경종이 울리지 않도록 하는 미완성 결선. PB-on·LS(X1 여자·자기유지)→지구경종, 전환스위치 비상방송 쪽→X2 여자→경종 정지, PB-off→X1 소자.</p>
+      <ol class="steps">
+        <li>PB-on, LS, X1-a를 서로 병렬로 연결하고 공통점에서 PB-off b접점을 거쳐 X1 코일로.</li>
+        <li>X1-a와 X2-b를 직렬로 지구경종 B에 연결.</li>
+        <li>자탐↔비상방송 전환스위치를 X2 코일에 연결.</li>
+        <li>비상방송 전환 시 X2 여자 → X2-b 열림 → 지구경종 정지.</li>
+      </ol>
+      <div class="formula">X1 = (PB-on ∥ LS ∥ X1-a) · PB-off-b / 경종 = X1-a · X2-b</div>
+      <div class="answer"><strong>답</strong> PB-on·LS·X1-a 병렬 → PB-off b접점 → X1 코일 / X1-a·X2-b 직렬 → 지구경종 / 전환스위치 → X2 코일</div>
+      <div class="memo"><strong>외울 것</strong> 자기유지 a접점은 기동 버튼·스위치와 병렬. 경종 회로에 상대(X2) b접점 직렬.</div>
+    </article>
+
+    <article class="q" id="q17">
+      <h3>17번 · 설치기준 · 종단저항 설치기준 4가지</h3>
+      <p class="q-meta">배점 5</p>
+      <p class="q-summary">종단저항을 어디에 어떻게 다는지(도통시험 염두) 설치기준 4가지.</p>
+      <ol class="steps">
+        <li>점검 및 관리가 쉬운 장소에 설치.</li>
+        <li>전용함을 설치하는 경우 설치 높이를 바닥에서 1.5m 이내.</li>
+        <li>감지기회로의 끝부분에 설치.</li>
+        <li>종단감지기에 설치하면 구별이 쉽도록 감지기 기판 및 외부에 별도 표시.</li>
+      </ol>
+      <div class="answer"><strong>답</strong> ① 점검·관리 쉬운 장소 ② 전용함 시 바닥 1.5m 이내 ③ 감지기회로 끝부분 ④ 종단감지기 설치 시 기판·외부 별도 표시</div>
+      <div class="memo"><strong>외울 것</strong> 2024-2 1번에 같은 종단저항 기준이 다시 출제(빈칸).</div>
+    </article>
+
+    <article class="q" id="q18">
+      <h3>18번 · 계산 · 유도전동기 동기속도와 슬립</h3>
+      <p class="q-meta">배점 5</p>
+      <p class="q-summary">4극, 60Hz 유도전동기. (1) 동기속도 (2) 회전수 1730rpm일 때 슬립[%].</p>
+      <ol class="steps">
+        <li>Ns = 120f/P = 120×60/4 = 1,800rpm.</li>
+        <li>s = (Ns − N)/Ns × 100 = (1,800−1,730)/1,800 × 100 = 3.89%.</li>
+      </ol>
+      <div class="formula">Ns = 120f/P, s = (Ns − N)/Ns × 100</div>
+      <div class="answer"><strong>답</strong> (1) 1,800rpm (2) 3.89%</div>
+      <div class="memo"><strong>외울 것</strong> 120f/P의 120(60×2). 슬립은 분모가 동기속도.</div>
+    </article>
+
     <div class="pager">
-      <a href="2023-4.html">← 이전</a>
-      <a href="2024-2.html">다음 →</a>
+      <a href="2023-4.html">← 2023년 4회</a>
+      <a href="2024-2.html">2024년 2회 →</a>
     </div>
   </main>
-  <footer>공개 사이트에는 풀이·공식만 둔다.</footer>
+  <footer>공개 기출 복원 해설 기준 — 실제 시험지와 일부 수치·도면·순서가 다를 수 있다. 수치는 NFTC 203·504 현행 기준이 우선한다. 문제 원문·도면은 올리지 않는다.</footer>
 </body>
 </html>
