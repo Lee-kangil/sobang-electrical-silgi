@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026년 3회 풀이 — 소방설비기사 전기 실기</title>
+  <link rel="stylesheet" href="common.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <span class="badge">W6</span>
+      <span class="badge">시행 2026-11-07 (토)</span>
+      <span class="badge">18문항 · 60점 합격</span>
+      <span class="badge">신출 체크리스트</span>
+      <h1>2026년 3회 풀이</h1>
+      <p>로컬 PDF(2026년 3회 실기 기출, 예: <code>소방설비기사_전기_실기기출_26년3회.pdf</code>)를 옆에 두고 푼다. 이 페이지에는 <strong>확인된 출제 경향과 개정·신출 체크리스트</strong>만 둔다. 문제 원문은 올리지 않는다.</p>
+    </div>
+  </header>
+  <nav class="toc">
+    <div class="wrap">
+      <a href="index.html">목차</a>
+      <a href="index.html#cheatsheet">치트시트</a>
+      <a href="index.html#focus-2026">빈출 6대 영역</a>
+      <a href="2023-1.html">2023-1</a>
+      <a class="here" href="2026-3.html">2026년 3회</a>
+    </div>
+  </nav>
+  <main>
+    <section>
+      <h2>출제 경향 요약 — 2026-11-07 시험</h2>
+      <p class="note">공개 분석(모아바) 기준: 총 <strong>18문항</strong> 가운데 <strong>기출 10문항 + 변형·신출 8문항</strong>, 체감 난이도 '상'. 기출 10문항을 모두 맞혀도 <strong>50~58점 선</strong>이라, 합격권 60점을 넘으려면 아래 신출·개정 포인트가 필요하다.</p>
+      <table>
+        <thead>
+          <tr><th>파트</th><th>배점</th><th>다뤄진 주제 (분석 기준)</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>자동화재탐지설비</td><td>23점</td><td>중계기 설치기준, 연기감지기 설치면적·설치거리, 정온식 스포트형 1종 수량 산정, <strong>감지기 설치기준 · 2026.3.1 개정 NFTC 203</strong></td></tr>
+          <tr><td>말문제(비상전원·경보·방송)</td><td>19점</td><td>비상조명등 예비전원·비상전원 용량, 비상경보설비 발신기·단독경보형 감지기 설치기준, 비상콘센트설비 비상전원 설치 제외, 비상방송설비 설치기준</td></tr>
+          <tr><td>계산</td><td>16점</td><td>3상 평행부하 1선 단선 시 소비전력비, 3상 유도전동기 1차입력·2차효율·2차동손, 변류기(CT) 명칭·용도</td></tr>
+          <tr><td>시퀀스</td><td>12점</td><td>타이머 교대운전 시퀀스, 배타적 논리합(XOR) 논리식·유접점·타임차트·진리표</td></tr>
+          <tr><td>무선통신보조설비</td><td>11점</td><td>누설동축케이블 표시기호(<code>LCX-FR-SS-20D-14-6</code>) 해석, 무반사 종단저항</td></tr>
+          <tr><td>자체점검 <em>(신출)</em></td><td>8점</td><td>작동점검·종합점검의 정의, 점검 장비</td></tr>
+          <tr><td>소방시설법 <em>(신출)</em></td><td>6점</td><td>비상경보설비·비상방송설비 설치 면제 기준</td></tr>
+          <tr><td>공사</td><td>5점</td><td>옥내소화전 전원선 내화배선 등 시공기준</td></tr>
+        </tbody>
+      </table>
+      <p class="note">2026년 3회는 자동화재탐지설비(23점)와 말문제(19점)에만 42점이 걸렸다. <strong>자탐·말문제 단답을 먼저 단단히</strong> 하고, 계산·시퀀스 신출은 한 번 손으로 써 보면 충분하다.</p>
+    </section>
+
+    <section>
+      <h2>신출·개정 체크리스트</h2>
+
+      <h3 id="nftc203">1. 2026.3.1 개정 NFTC 203 — 감지기 설치기준</h3>
+      <p>국립소방연구원공고 제2026-10호, 2026. 3. 1. 시행. 옛 기출 해설 대신 <a href="https://nftc.nfire.go.kr">nftc.nfire.go.kr</a>·<a href="https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000275086&amp;chrClsCd=010202&amp;lsId=83630">국가법령정보센터 현행본</a>으로 대조한다.</p>
+      <table>
+        <thead>
+          <tr><th>조항</th><th>2026.3.1 개정 내용</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>2.4.2.6 <em>(신설)</em></td><td><strong>전기자동차 충전구역(지하주차장에 한함)</strong>에는 <strong>연기감지기</strong>를 설치하며, 이 경우 <strong>아날로그 방식</strong>으로 한다.</td></tr>
+          <tr><td>2.4.3.2 <em>단서 신설</em></td><td>지하주차장 감지기는 <strong>보의 깊이 30 cm 이상</strong>이고 <strong>보와 보 사이 내측면 간 거리가 바닥~보가 설치된 천장까지 수직 높이의 40 % 이상</strong>이면 <strong>보로 구획된 부분마다 1개 이상</strong> 설치한다.</td></tr>
+          <tr><td>소방청 개정 안내</td><td>리튬1차전지 공장의 작업실·보관실·충전실에는 <strong>시각경보장치</strong>를 설치한다 (세부 문구는 최신 원문 확인).</td></tr>
+        </tbody>
+      </table>
+      <div class="warn">표 2.4.3.5 스포트형 감지기 설치면적(치트시트 표)과 연기감지기 보행거리 30 m(3종 20 m)·수직거리 15 m(3종 10 m)는 이번 개정에서 바뀌지 않았다. 다만 시험 전 원문으로 숫자를 한 번 더 확인한다.</div>
+
+      <h3 id="exemption">2. 소방시설법 설치 면제 기준 — 비상경보·비상방송</h3>
+      <p>「소방시설 설치 및 관리에 관한 법률 시행령」 별표 5(제14조 관련). 핵심 원리는 <strong>“더 상위 설비를 갖추면 하위 설비는 그 유효범위에서 면제”</strong>.</p>
+      <table>
+        <thead>
+          <tr><th>면제되는 소방시설</th><th>설치 면제 기준</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>비상경보설비</td><td>단독경보형 감지기를 <strong>2개 이상 연동</strong>하여 설치한 경우</td></tr>
+          <tr><td>비상경보설비 · 단독경보형 감지기</td><td><strong>자동화재탐지설비 또는 화재알림설비</strong>를 화재안전기준에 적합하게 설치한 경우</td></tr>
+          <tr><td>비상방송설비</td><td><strong>자동화재탐지설비 또는 비상경보설비와 같은 수준 이상의 음향</strong>을 발하는 장치를 부설한 방송설비를 화재안전기준에 적합하게 설치한 경우</td></tr>
+          <tr><td>자동화재탐지설비 <em>(참고)</em></td><td>자탐의 기능(감지·수신·경보기능)과 성능을 가진 <strong>화재알림설비·스프링클러설비·물분무등소화설비</strong>를 화재안전기준에 적합하게 설치한 경우</td></tr>
+          <tr><td>자동화재속보설비 <em>(참고)</em></td><td><strong>화재알림설비</strong>를 화재안전기준에 적합하게 설치한 경우</td></tr>
+        </tbody>
+      </table>
+
+      <h3 id="selfcheck">3. 소방시설 자체점검 — 작동점검 vs 종합점검, 점검 장비</h3>
+      <p>「소방시설 설치 및 관리에 관한 법률 시행규칙」 별표 3(제20조 관련).</p>
+      <table>
+        <thead>
+          <tr><th>구분</th><th>정의</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>작동점검</strong></td><td>소방시설등을 <strong>인위적으로 조작</strong>하여 정상적으로 작동하는지 소방청장이 정하여 고시하는 <strong>작동점검표</strong>에 따라 점검</td></tr>
+          <tr><td><strong>종합점검</strong></td><td>작동점검을 <strong>포함</strong>하여, 설비별 <strong>주요 구성 부품의 구조기준</strong>이 화재안전기준과 「건축법」 등 관련 법령에서 정하는 기준에 적합한지 <strong>종합점검표</strong>에 따라 점검<br>— <em>최초점검</em>: 소방시설이 신설된 경우 건축물을 사용할 수 있게 된 날부터 <strong>60일 이내</strong> / <em>그 밖의 종합점검</em>: 최초점검을 제외한 종합점검</td></tr>
+        </tbody>
+      </table>
+      <table>
+        <thead>
+          <tr><th>소방시설</th><th>점검 장비</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>모든 소방시설</td><td>방수압력측정계, 절연저항계(절연저항측정기), 전류전압측정계</td></tr>
+          <tr><td>소화기구</td><td>저울</td></tr>
+          <tr><td>옥내소화전설비 · 옥외소화전설비</td><td>소화전밸브압력계</td></tr>
+          <tr><td>스프링클러설비 · 포소화설비</td><td>헤드결합렌치(볼트·너트·나사 등을 죄거나 푸는 공구)</td></tr>
+          <tr><td>이산화탄소·분말·할론·할로겐화합물 소화설비</td><td>검량계, 기동관누설시험기, 소화약제 저장량을 측정할 수 있는 점검기구 등</td></tr>
+          <tr><td>자동화재탐지설비 · 시각경보장치</td><td>열감지기시험기, 연감지기시험기, 공기주입시험기, 감지기시험기 연장막대, 음량계</td></tr>
+          <tr><td>누전경보기</td><td>누전계 (누전전류 측정용)</td></tr>
+          <tr><td>무선통신보조설비</td><td>무선통신시험용기</td></tr>
+          <tr><td>제연설비</td><td>풍속풍압계, 폐쇄력측정기, 차압계(압력차 측정기)</td></tr>
+          <tr><td>통로유도등 · 비상조명등</td><td>조도계(밝기 측정기, 최소눈금 0.1 lx 이하인 것)</td></tr>
+        </tbody>
+      </table>
+      <p class="note">정의·장비는 <a href="https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylBrNo=00&amp;bylCls=BE&amp;bylNo=0003&amp;lsNm=%EC%86%8C%EB%B0%A9%EC%8B%9C%EC%84%A4+%EC%84%A4%EC%B9%98+%EB%B0%8F+%EA%B4%80%EB%A6%AC%EC%97%90+%EA%B4%80%ED%95%9C+%EB%B2%95%EB%A5%A0+%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99">시행규칙 별표 3</a> 원문으로 확인한 요약이다. 같은 내용을 <a href="review.html">약점 재풀이</a> 페이지에도 체크리스트로 두었다.</p>
+
+      <h3 id="rest">4. 나머지 신출·변형 체크리스트</h3>
+      <ul class="tight">
+        <li><strong>무선통신보조설비</strong> — 표시기호 <code>LCX-FR-SS-20D-14-6</code> 해석(누설동축케이블), 무반사 종단저항, <code>DC 500 V</code> 절연저항 기준 (NFTC 504 대조)</li>
+        <li><strong>계산</strong> — 3상 평행부하 1선 단선 시 소비전력비(Δ↔Y·전력비), 3상 유도전동기 1차입력·2차효율·2차동손, 변류기(CT) 명칭·용도</li>
+        <li><strong>시퀀스</strong> — 타이머 교대운전, XOR(배타적 논리합) 논리식·유접점·타임차트·진리표</li>
+        <li><strong>말문제</strong> — 비상조명등 예비전원·비상전원 용량, 비상경보설비 발신기·단독경보형 감지기 설치기준, 비상콘센트설비 비상전원 설치 제외, 비상방송설비 설치기준</li>
+        <li><strong>공사</strong> — 옥내소화전설비 전원선 내화배선 등 시공기준</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>문항별 풀이 자리</h2>
+      <p class="stub">PDF를 먼저 시간 재고 푼 뒤, 문항 순서대로 <code>article.q</code>로 이 아래에 넣는다.<br>문제 원문은 올리지 않는다.</p>
+    </section>
+
+    <div class="pager">
+      <a href="2026-2.html">← 2026년 2회</a>
+      <a href="review.html">약점 재풀이 →</a>
+    </div>
+  </main>
+  <footer>출처: NFTC 203(2026.3.1 시행, 국립소방연구원공고 제2026-10호) · 소방시설법 시행령 별표 5 · 시행규칙 별표 3 · 모아바 2026년 3회 출제 경향 분석. 문제 원문은 올리지 않는다.</footer>
+</body>
+</html>

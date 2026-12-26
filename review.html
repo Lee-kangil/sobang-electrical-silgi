@@ -3,41 +3,122 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>W10 약점 재풀이 — 소방설비기사 전기 실기</title>
+  <title>약점 재풀이 · 2027-04-18 — 소방설비기사 전기 실기</title>
   <link rel="stylesheet" href="common.css">
 </head>
 <body>
   <header class="hero">
     <div class="wrap">
-      <span class="badge">W10</span>
-      <h1>약점 재풀이 + NFTC</h1>
-      <p>새 이론을 넣지 않는다. 틀린 문항만 다시 쓰고 수치를 법령에서 확인한다.</p>
+      <span class="badge">W12~W15</span>
+      <span class="badge">파이널 W16</span>
+      <span class="badge">시험 2027-04-18 (일)</span>
+      <h1>약점 재풀이 + NFTC 203 · 면제 기준 · 자체점검</h1>
+      <p>새 이론을 넣지 않는다. 2023~2026 12회분에서 틀린 문항만 다시 쓰고, 2026.3.1 개정 수치를 법령에서 확인한다.</p>
+      <p>원서접수 <strong>2027-03-22(월) 10:00 ~ 03-25(목) 18:00</strong> (W13) · 필기 면제 만료 <strong>2027-06-11</strong></p>
     </div>
   </header>
   <nav class="toc">
     <div class="wrap">
       <a href="index.html">목차</a>
       <a href="index.html#cheatsheet">치트시트</a>
-      <a href="2025-3.html">2025-3</a>
-      <a class="here" href="review.html">W10</a>
+      <a href="index.html#focus-2026">빈출 6대 영역</a>
+      <a href="2026-3.html">2026-3</a>
+      <a class="here" href="review.html">약점 재풀이</a>
     </div>
   </nav>
   <main>
     <section>
-      <h2>이번 주에 할 일</h2>
+      <h2>이번 주(W12~W16)에 할 일</h2>
       <ol>
-        <li>9회 풀이에서 틀린 계산만 빈 종이에 다시 쓴다. 전압강하·축전지·펌프·충전전류.</li>
-        <li>단답 수치는 치트시트만 보고 외운다. 새 항목을 추가하지 않는다.</li>
-        <li>시퀀스는 자기유지(기동 병렬·정지 직렬·MC-a)만 그린다.</li>
-        <li><a href="https://nftc.nfire.go.kr">nftc.nfire.go.kr</a>에서 NFTC 203·504 숫자만 대조한다.</li>
+        <li>12회분(2023-1 ~ 2026-3) 풀이에서 틀린 계산만 빈 종이에 다시 쓴다. 전압강하·축전지·펌프·충전전류.</li>
+        <li>단답 수치는 <a href="index.html#cheatsheet">치트시트</a>만 보고 외운다. 새 항목을 추가하지 않는다.</li>
+        <li>시퀀스는 빈출 5패턴(자기유지·양수펌프 FS·소화펌프 PS·타이머 교대운전·유접점↔무접점 XOR)만 해설 없이 그린다.</li>
+        <li><a href="https://nftc.nfire.go.kr">nftc.nfire.go.kr</a>에서 NFTC 203·504 숫자만 대조한다. 2026.3.1 개정 감지기 기준 포함.</li>
+        <li>약점 회전: W12 2023년 → W13 2024년 → W14 2025년 → W15 2026년, <strong>W16(4/12~4/17)은 모의 쓰기 2회(각 3시간) + 치트시트 백지 인출</strong>.</li>
       </ol>
-      <p class="note">시험은 10.24부터. 고난도 전기이론 한 문제는 버려도 된다. 단답 수치 + 자기유지 + 전압강하에서 60점을 고정한다.</p>
+      <p class="note">시험은 <strong>2027-04-18(일)</strong>. 고난도 전기이론 한 문제는 버려도 된다. 단답 수치 + 자기유지 + 전압강하에서 60점을 고정하고, 2026.3.1 개정·설치 면제·자체점검 신출로 10점을 얹는다.</p>
     </section>
+
+    <section>
+      <h2>2026.3.1 개정 NFTC 203 — 감지기 설치기준</h2>
+      <p>국립소방연구원공고 제2026-10호, 2026. 3. 1. 시행. 옛 기출 해설과 다른 부분만 표시한다.</p>
+      <table>
+        <thead>
+          <tr><th>조항</th><th>개정 내용</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>2.4.2.6 <em>(신설)</em></td><td><strong>전기자동차 충전구역(지하주차장에 한함)</strong>에는 <strong>연기감지기</strong>를 설치하며, 이 경우 <strong>아날로그 방식</strong>으로 한다.</td></tr>
+          <tr><td>2.4.3.2 <em>단서 신설</em></td><td>지하주차장 감지기는 <strong>보의 깊이 30 cm 이상</strong>이고 <strong>보와 보 사이 내측면 간 거리가 바닥~보가 설치된 천장까지 수직 높이의 40 % 이상</strong>이면 <strong>보로 구획된 부분마다 1개 이상</strong> 설치한다.</td></tr>
+          <tr><td>소방청 개정 안내</td><td>리튬1차전지 공장의 작업실·보관실·충전실에는 <strong>시각경보장치</strong> 설치 (세부 문구는 최신 원문 확인).</td></tr>
+        </tbody>
+      </table>
+      <div class="warn">표 2.4.3.5 스포트형 감지기 설치면적과 연기감지기 보행거리 30 m(3종 20 m)·수직거리 15 m(3종 10 m)는 이번 개정에서 바뀌지 않았다. 시험 전 <a href="https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000275086&amp;chrClsCd=010202&amp;lsId=83630">NFTC 203 현행본</a>으로 숫자를 한 번 더 확인한다.</div>
+    </section>
+
+    <section>
+      <h2>소방시설법 설치 면제 기준 — 비상경보·비상방송</h2>
+      <p>「소방시설 설치 및 관리에 관한 법률 시행령」 별표 5(제14조 관련). <strong>“상위 설비를 갖추면 하위 설비는 그 유효범위에서 면제”</strong>.</p>
+      <table>
+        <thead>
+          <tr><th>면제되는 소방시설</th><th>설치 면제 기준</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>비상경보설비</td><td>단독경보형 감지기를 <strong>2개 이상 연동</strong>하여 설치한 경우</td></tr>
+          <tr><td>비상경보설비 · 단독경보형 감지기</td><td><strong>자동화재탐지설비 또는 화재알림설비</strong>를 화재안전기준에 적합하게 설치한 경우</td></tr>
+          <tr><td>비상방송설비</td><td><strong>자동화재탐지설비 또는 비상경보설비와 같은 수준 이상의 음향</strong>을 발하는 장치를 부설한 방송설비를 화재안전기준에 적합하게 설치한 경우</td></tr>
+          <tr><td>자동화재탐지설비 <em>(참고)</em></td><td>자탐의 기능(감지·수신·경보기능)과 성능을 가진 <strong>화재알림설비·스프링클러설비·물분무등소화설비</strong>를 설치한 경우</td></tr>
+          <tr><td>자동화재속보설비 <em>(참고)</em></td><td><strong>화재알림설비</strong>를 설치한 경우</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>소방시설 자체점검 — 작동·종합 정의 &amp; 점검 장비</h2>
+      <p>「소방시설 설치 및 관리에 관한 법률 시행규칙」 별표 3(제20조 관련).</p>
+      <table>
+        <thead>
+          <tr><th>구분</th><th>정의</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>작동점검</strong></td><td>소방시설등을 <strong>인위적으로 조작</strong>하여 정상적으로 작동하는지 <strong>작동점검표</strong>에 따라 점검</td></tr>
+          <tr><td><strong>종합점검</strong></td><td>작동점검을 <strong>포함</strong>하여, 설비별 <strong>주요 구성 부품의 구조기준</strong>이 화재안전기준과 「건축법」 등 관련 법령에 적합한지 <strong>종합점검표</strong>에 따라 점검. <em>최초점검</em>은 건축물 사용가능일부터 <strong>60일 이내</strong>, 나머지는 <em>그 밖의 종합점검</em></td></tr>
+        </tbody>
+      </table>
+      <table>
+        <thead>
+          <tr><th>소방시설</th><th>점검 장비</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>모든 소방시설</td><td>방수압력측정계, 절연저항계(절연저항측정기), 전류전압측정계</td></tr>
+          <tr><td>소화기구</td><td>저울</td></tr>
+          <tr><td>옥내소화전설비 · 옥외소화전설비</td><td>소화전밸브압력계</td></tr>
+          <tr><td>스프링클러설비 · 포소화설비</td><td>헤드결합렌치</td></tr>
+          <tr><td>이산화탄소·분말·할론·할로겐화합물 소화설비</td><td>검량계, 기동관누설시험기, 소화약제 저장량을 측정할 수 있는 점검기구 등</td></tr>
+          <tr><td>자동화재탐지설비 · 시각경보장치</td><td>열감지기시험기, 연감지기시험기, 공기주입시험기, 감지기시험기 연장막대, 음량계</td></tr>
+          <tr><td>누전경보기</td><td>누전계 (누전전류 측정용)</td></tr>
+          <tr><td>무선통신보조설비</td><td>무선통신시험용기</td></tr>
+          <tr><td>제연설비</td><td>풍속풍압계, 폐쇄력측정기, 차압계(압력차 측정기)</td></tr>
+          <tr><td>통로유도등 · 비상조명등</td><td>조도계(최소눈금 0.1 lx 이하인 것)</td></tr>
+        </tbody>
+      </table>
+      <p class="note">원문: <a href="https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?bylBrNo=00&amp;bylCls=BE&amp;bylNo=0003&amp;lsNm=%EC%86%8C%EB%B0%A9%EC%8B%9C%EC%84%A4+%EC%84%A4%EC%B9%98+%EB%B0%8F+%EA%B4%80%EB%A6%AC%EC%97%90+%EA%B4%80%ED%95%9C+%EB%B2%95%EB%A5%A0+%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99">시행규칙 별표 3</a> · <a href="https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&amp;chrClsCd=010202&amp;efYd=20260324&amp;lsiSeq=284781&amp;urlMode=lsInfoP">시행령 별표 5</a></p>
+    </section>
+
+    <section>
+      <h2>남은 신출 체크 — 무선통신보조설비 · 절연저항</h2>
+      <ul class="tight">
+        <li>표시기호 <code>LCX-FR-SS-20D-14-6</code> 해석 (누설동축케이블, 2026-3 출제)</li>
+        <li>무반사 종단저항의 역할</li>
+        <li><code>DC 500 V</code> 절연저항 기준 — NFTC 504 원문 대조</li>
+      </ul>
+      <p class="stub">약점 별표 문항 재풀이는 이 아래에 회차별로 적는다.<br>문제 원문은 올리지 않는다.</p>
+    </section>
+
     <div class="pager">
-      <a href="2025-3.html">← 2025년 3회</a>
+      <a href="2026-3.html">← 2026년 3회</a>
       <a href="index.html">목차</a>
     </div>
   </main>
-  <footer>보드 일정(원서·시험·발표)은 대시보드 달력 04로 본다.</footer>
+  <footer>보드 일정(원서·시험·발표)은 대시보드 달력 04로 본다. 수치는 시험 직전 nftc.nfire.go.kr · law.go.kr 현행본으로 대조한다.</footer>
 </body>
 </html>
